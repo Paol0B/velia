@@ -1,0 +1,12 @@
+# A bpffs instance of its own for velia-helper's pinned split tunneling
+# guard and its map. /sys/fs/bpf is mode 0700 for root, which the service
+# (user velia-helper, CAP_NET_ADMIN CAP_BPF only) cannot pass; this one is
+# handed to it by velia-helper.service.
+[Unit]
+Description=Velia: bpffs for the split tunneling guard
+
+[Mount]
+What=bpf
+Where=/run/velia/bpf
+Type=bpf
+Options=mode=0700,nosuid,nodev,noexec

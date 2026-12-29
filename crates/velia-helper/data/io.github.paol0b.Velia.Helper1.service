@@ -1,0 +1,6 @@
+# D-Bus activation of velia-helper on the system bus, through systemd only.
+[D-BUS Service]
+Name=io.github.paol0b.Velia.Helper1
+Exec=/bin/false
+User=velia-helper
+SystemdService=velia-helper.service

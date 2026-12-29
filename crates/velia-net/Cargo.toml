@@ -1,0 +1,37 @@
+[package]
+name = "velia-net"
+description = "Velia's WireGuard tunnel over NetworkManager: in-memory profiles, activation and discovery"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base64 = { version = "0.23.1", default-features = false, features = ["std"] }
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["time"] }
+# A debug line for each active connection the scan skips.
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy"] }
+zeroize = "1.9.1"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt"] }
+x25519-dalek = { version = "2.0.1", features = ["static_secrets"] }
+tempfile = "3.27.0"
+# The fwmark copy in the Helper1 contract.
+velia-dbus = { path = "../velia-dbus" }
+# A private bus and a fake NetworkManager for the Wi-Fi.
+velia-testkit = { path = "../velia-testkit" }
+
+[[test]]
+name = "nm_wireguard"
+
+[[test]]
+name = "nm_protun"
+
+[[test]]
+name = "system_events"

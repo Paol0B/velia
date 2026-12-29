@@ -1,0 +1,36 @@
+[package]
+name = "velia-cli"
+description = "Terminal client of velia-daemon: login, servers, connect, status and logout"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "velia-cli"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6.7", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+ipnet = { version = "2.12.2", default-features = false, features = ["std"] }
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+rand = { version = "0.10.3", default-features = false, features = ["thread_rng"] }
+rpassword = "7.4.0"
+secrecy = "0.10.3"
+socket2 = { version = "0.6.5", features = ["all"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "time"] }
+velia-captcha = { path = "../velia-captcha" }
+velia-core = { path = "../velia-core" }
+velia-dbus = { path = "../velia-dbus" }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+# `test-util`: the paused clock of the tests of the wait of `run`.
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "test-util", "time"] }
+velia-api = { path = "../velia-api", features = ["insecure-test-transport"] }
+velia-daemon = { path = "../velia-daemon" }
+velia-net = { path = "../velia-net" }
+velia-testkit = { path = "../velia-testkit" }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }

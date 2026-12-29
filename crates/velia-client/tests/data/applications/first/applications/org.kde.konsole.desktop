@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Konsole
+Name[it]=Konsole IT
+Icon=utilities-terminal
+Exec=konsole
+
+[Desktop Action NewWindow]
+Name=Zzz action name

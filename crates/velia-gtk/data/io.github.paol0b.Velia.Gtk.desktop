@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Velia (GNOME)
+GenericName=VPN Client
+GenericName[it]=Client VPN
+Comment=Connect to Proton VPN with an unofficial client
+Comment[it]=Collegati a Proton VPN con un client non ufficiale
+Exec=velia-gtk
+Icon=io.github.paol0b.Velia.Gtk
+Terminal=false
+Categories=GNOME;GTK;Network;
+Keywords=VPN;Privacy;Security;Proton;WireGuard;
+Keywords[it]=VPN;Privacy;Sicurezza;Proton;WireGuard;
+StartupNotify=true

@@ -1,0 +1,40 @@
+/* What the style classes of libadwaita do not cover. */
+
+/* A location has the height of the rows of the other boxed lists. */
+.location {
+  min-height: 38px;
+  padding: 6px 12px;
+}
+
+/* The icon of a profile, in the color the profile has. */
+.profile {
+  min-width: 32px;
+  min-height: 32px;
+  border-radius: 9999px;
+  color: white;
+  background-color: var(--accent-bg-color);
+}
+
+.profile.blue {
+  background-color: var(--accent-blue);
+}
+
+.profile.purple {
+  background-color: var(--accent-purple);
+}
+
+.profile.green {
+  background-color: var(--accent-green);
+}
+
+.profile.red {
+  background-color: var(--accent-red);
+}
+
+.profile.orange {
+  background-color: var(--accent-orange);
+}
+
+.profile.yellow {
+  background-color: var(--accent-yellow);
+}

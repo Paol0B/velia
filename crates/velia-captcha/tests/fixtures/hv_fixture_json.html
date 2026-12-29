@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture (WebView2 JSON delivery)</title>
+<!-- WebView2 hands the host the message as JSON (WebMessageAsJson), so a value that
+     JSON drops, like a function, does not stop the message. window.postMessage would
+     throw DataCloneError on it. -->
+<script>
+  window.chrome.webview.postMessage({
+    type: "pm_captcha",
+    token: "fixture-token",
+    height: 400,
+    onDone: function () {}
+  });
+</script>

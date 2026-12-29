@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture: refused requests</title>
+<body>
+<!-- Each JavaScript dialog is refused at once (an unanswered alert would
+     block the page), a new window gives null, a download goes nowhere, and a
+     permission request is denied: only then does the token go out. -->
+<script>
+  alert("a");
+  var confirmed = confirm("b");
+  var prompted = prompt("c", "d");
+  var opened = window.open("https://vpn-api.proton.me/");
+  var link = document.createElement("a");
+  link.href = "data:text/plain,x";
+  link.download = "x.txt";
+  document.body.appendChild(link);
+  link.click();
+  function done(allowed) {
+    var refused = !confirmed && prompted === null && !opened && !allowed;
+    window.chrome.webview.postMessage({
+      type: "pm_captcha",
+      token: refused ? "fixture-token" : "something-was-allowed",
+      height: 400
+    });
+  }
+  navigator.geolocation.getCurrentPosition(function () { done(true); }, function () { done(false); });
+</script>
+</body>

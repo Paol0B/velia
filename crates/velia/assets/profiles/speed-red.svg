@@ -1,0 +1,28 @@
+<!-- win-app src/Client/Common/ProtonVPN.Client.Common.UI/Assets/Icons/Profiles/SpeedProfileIcon.xaml, commit bd8380fe92c2b07f07ee6e48858307f12780fcb9, GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 24">
+  <defs>
+    <linearGradient id="darkgradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.4" stop-color="#720808" stop-opacity="0"/>
+      <stop offset="1" stop-color="#720808" stop-opacity="0.706"/>
+    </linearGradient>
+    <linearGradient id="lightdarkgradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#720808" stop-opacity="0.471"/>
+      <stop offset="0.5" stop-color="#720808" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFA0A0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFA0A0" stop-opacity="0.314"/>
+    </linearGradient>
+    <linearGradient id="lightgradient" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#FFA0A0" stop-opacity="0.471"/>
+      <stop offset="1" stop-color="#FFA0A0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M18.1689 12.3977L27.4462 0.320441C27.9651 -0.355109 29.0436 0.12307 28.8886 0.959993L27.5656 8.10449C27.4734 8.60215 27.8564 9.06123 28.3637 9.06123H35.1868C35.8722 9.06123 36.249 9.85626 35.8141 10.3847L24.8546 23.7007C24.3192 24.3512 23.2678 23.8562 23.4309 23.0304L25.0831 14.666C25.182 14.1657 24.798 13.6998 24.2868 13.6998H18.8131C18.1404 13.6998 17.7597 12.9304 18.1689 12.3977Z" fill="#C93333" />
+  <path d="M18.1689 12.3977L27.4462 0.320441C27.9651 -0.355109 29.0436 0.12307 28.8886 0.959993L27.5656 8.10449C27.4734 8.60215 27.8564 9.06123 28.3637 9.06123H35.1868C35.8722 9.06123 36.249 9.85626 35.8141 10.3847L24.8546 23.7007C24.3192 24.3512 23.2678 23.8562 23.4309 23.0304L25.0831 14.666C25.182 14.1657 24.798 13.6998 24.2868 13.6998H18.8131C18.1404 13.6998 17.7597 12.9304 18.1689 12.3977Z" fill="url(#darkgradient)" />
+  <path d="M18.1689 12.3977L27.4462 0.320441C27.9651 -0.355109 29.0436 0.12307 28.8886 0.959993L27.5656 8.10449C27.4734 8.60215 27.8564 9.06123 28.3637 9.06123H35.1868C35.8722 9.06123 36.249 9.85626 35.8141 10.3847L24.8546 23.7007C24.3192 24.3512 23.2678 23.8562 23.4309 23.0304L25.0831 14.666C25.182 14.1657 24.798 13.6998 24.2868 13.6998H18.8131C18.1404 13.6998 17.7597 12.9304 18.1689 12.3977Z" fill="url(#lightgradient)" />
+  <rect x="7" y="3" width="14" height="2" rx="1" ry="1" fill="#C93333" />
+  <rect x="1" y="11" width="14" height="2" rx="1" ry="1" fill="#C93333" />
+  <rect x="7" y="19" width="13" height="2" rx="1" ry="1" fill="#C93333" />
+  <rect x="7" y="3" width="14" height="2" rx="1" ry="1" fill="url(#lightdarkgradient)" />
+  <rect x="1" y="11" width="14" height="2" rx="1" ry="1" fill="url(#lightdarkgradient)" />
+  <rect x="7" y="19" width="13" height="2" rx="1" ry="1" fill="url(#lightdarkgradient)" />
+</svg>

@@ -1,0 +1,23 @@
+[package]
+name = "velia-core"
+description = "Velia's shared core: app id, Proton server model and server selection"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base64 = { version = "0.23.1", default-features = false, features = ["std"] }
+ipnet = { version = "2.12.2", default-features = false, features = ["std"] }
+rand = { version = "0.10.3", default-features = false }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["raw_value"] }
+thiserror = "2.0.21"
+toml = { version = "1.2.1", default-features = false, features = ["parse", "display", "serde"] }
+
+[dev-dependencies]
+rand = { version = "0.10.3", default-features = false, features = ["std_rng"] }
+
+[[test]]
+name = "parse_speed"

@@ -1,0 +1,2 @@
+2026-11-15T10:00:01+01:00 host velia-daemon[1]: connected to 203.0.113.9 as velia-test@example.org
+2026-11-15T10:00:02+01:00 host velia-daemon[1]: tunnel up, user address 198.51.100.77

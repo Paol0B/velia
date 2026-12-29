@@ -1,0 +1,355 @@
+{
+ "Code": 1000,
+ "FutureTopLevel": true,
+ "LogicalServers": [
+  {
+   "ID": "id-ch1",
+   "Name": "CH#1",
+   "EntryCountry": "CH",
+   "ExitCountry": "CH",
+   "City": "Bern",
+   "Tier": 0,
+   "Features": 0,
+   "Load": 30,
+   "Score": 1.5,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p1",
+     "EntryIP": "203.0.113.1",
+     "ExitIP": "203.0.113.1",
+     "Domain": "node-ch-01.example.net",
+     "Label": "",
+     "X25519PublicKey": "BwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAhIiMkJSY=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-ch2",
+   "Name": "CH#2",
+   "EntryCountry": "CH",
+   "ExitCountry": "CH",
+   "City": "Zurich",
+   "Tier": 2,
+   "Features": 4,
+   "Load": 20,
+   "Score": 0.9,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p2",
+     "EntryIP": "203.0.113.2",
+     "ExitIP": "203.0.113.2",
+     "Domain": "node-ch-02.example.net",
+     "Label": "",
+     "X25519PublicKey": "Dg8QERITFBUWFxgZGhscHR4fICEiIyQlJicoKSorLC0=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "ID": "p12",
+     "EntryIP": "203.0.113.12",
+     "ExitIP": "203.0.113.12",
+     "Domain": "node-ch-12.example.net",
+     "Label": "b1",
+     "X25519PublicKey": "VFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnM=",
+     "Status": 0,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-ch3",
+   "Name": "CH#3",
+   "EntryCountry": "CH",
+   "ExitCountry": "CH",
+   "City": "Geneva",
+   "Tier": 2,
+   "Features": 0,
+   "Load": 0,
+   "Score": 0.1,
+   "Status": 0,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p3",
+     "EntryIP": "203.0.113.3",
+     "ExitIP": "203.0.113.3",
+     "Domain": "node-ch-03.example.net",
+     "Label": "",
+     "X25519PublicKey": "FRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ=",
+     "Status": 0,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-isch1",
+   "Name": "IS-CH#1",
+   "EntryCountry": "IS",
+   "ExitCountry": "CH",
+   "City": null,
+   "Tier": 2,
+   "Features": 1,
+   "Load": 10,
+   "Score": 0.05,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p4",
+     "EntryIP": "203.0.113.4",
+     "ExitIP": "203.0.113.4",
+     "Domain": "node-is-01.example.net",
+     "Label": "",
+     "X25519PublicKey": "HB0eHyAhIiMkJSYnKCkqKywtLi8wMTIzNDU2Nzg5Ojs=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-it1",
+   "Name": "IT#1",
+   "EntryCountry": "IT",
+   "ExitCountry": "IT",
+   "City": "Milan",
+   "Tier": 2,
+   "Features": 2,
+   "Load": 15,
+   "Score": 0.2,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p5",
+     "EntryIP": "203.0.113.5",
+     "ExitIP": "203.0.113.5",
+     "Domain": "node-it-01.example.net",
+     "Label": "",
+     "X25519PublicKey": "IyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj9AQUI=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-se1",
+   "Name": "SE#1",
+   "EntryCountry": "SE",
+   "ExitCountry": "SE",
+   "City": "Stockholm",
+   "Tier": 3,
+   "Features": 0,
+   "Load": 40,
+   "Score": 0.3,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p6",
+     "EntryIP": "203.0.113.6",
+     "ExitIP": "203.0.113.6",
+     "Domain": "node-se-01.example.net",
+     "Label": "",
+     "X25519PublicKey": "KissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSEk=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-nl1",
+   "Name": "NL-FREE#1",
+   "EntryCountry": "NL",
+   "ExitCountry": "NL",
+   "City": "Amsterdam",
+   "Tier": 0,
+   "Features": 0,
+   "Load": 80,
+   "Score": 2.0,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p7",
+     "EntryIP": "203.0.113.7",
+     "ExitIP": "203.0.113.7",
+     "Domain": "node-nl-01.example.net",
+     "Label": "",
+     "X25519PublicKey": "MTIzNDU2Nzg5Ojs8PT4/QEFCQ0RFRkdISUpLTE1OT1A=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-nlp2p1",
+   "Name": "NL-P2P#1",
+   "EntryCountry": "NL",
+   "ExitCountry": "NL",
+   "City": "Amsterdam",
+   "Tier": 2,
+   "Features": 4,
+   "Load": 80,
+   "Score": 1.0,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p8",
+     "EntryIP": "203.0.113.8",
+     "ExitIP": "203.0.113.8",
+     "Domain": "node-nl-02.example.net",
+     "Label": "",
+     "X25519PublicKey": "NDU2Nzg5Ojs8PT4/QEFCQ0RFRkdISUpLTE1OT1BRUlM=",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ID": "id-ch4",
+   "Name": "CH#4",
+   "EntryCountry": "CH",
+   "ExitCountry": "CH",
+   "City": "Basel",
+   "Tier": 2,
+   "Features": 0,
+   "Load": 30,
+   "Score": 0.05,
+   "Status": 1,
+   "HostCountry": null,
+   "Location": {
+    "Lat": 1.5,
+    "Long": 2.5
+   },
+   "FutureField": "ignored",
+   "Servers": [
+    {
+     "ID": "p9",
+     "EntryIP": "203.0.113.9",
+     "ExitIP": "203.0.113.9",
+     "Domain": "node-ch-04.example.net",
+     "Label": "",
+     "Status": 1,
+     "Generation": 0,
+     "FutureField": {
+      "nested": [
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[package]
+name = "velia-client"
+description = "What every graphical frontend of Velia shares: the client of Daemon1 with its state, the rows of the lists, the state of the settings, the speed of the tunnel, the installed apps and the log export"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+secrecy = "0.10.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+velia-captcha = { path = "../velia-captcha" }
+velia-core = { path = "../velia-core" }
+velia-dbus = { path = "../velia-dbus" }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+velia-testkit = { path = "../velia-testkit" }

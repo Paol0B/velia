@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture (verify.proton.me format)</title>
+<!-- Delivers its messages the way verify.proton.me does.
+     Origin: ProtonMail/WebClients, commit 614ad15561cf48d4a9446dbe08cfaf8e5322c9f4,
+     packages/shared/lib/broadcast/broadcast.ts and applications/verify/src/app/Verify.tsx,
+     GPL-3.0-or-later. The message is JSON.stringify'd; with window.chrome.webview present
+     nothing is sent, otherwise it goes to window.parent.postMessage(serialized, "*").
+     Only a HUMAN_VERIFICATION_SUCCESS whose payload.type is "captcha" may give a token. -->
+<script>
+  function broadcast(message) {
+    var serialized = JSON.stringify(message);
+    if (window.chrome && window.chrome.webview) {
+      return;
+    }
+    window.parent.postMessage(serialized, "*");
+  }
+  broadcast({ type: "LOADED" });
+  broadcast({ type: "HUMAN_VERIFICATION_SUCCESS", payload: { token: "sms-token", type: "sms" } });
+  broadcast({ type: "NOTIFICATION", payload: { type: "captcha", text: "notice-token" } });
+  broadcast({ type: "HUMAN_VERIFICATION_SUCCESS", payload: { token: "fixture-token", type: "captcha" } });
+</script>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Velia
+GenericName=VPN Client
+Comment=Unofficial client for Proton VPN
+Exec=velia
+Icon=io.github.paol0b.Velia
+Categories=Network;
+StartupNotify=true
+StartupWMClass=velia
+SingleMainWindow=true

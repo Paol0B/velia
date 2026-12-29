@@ -1,0 +1,43 @@
+[package]
+name = "velia-agent"
+description = "Velia's client of Proton's local agent inside the tunnel, and NAT-PMP port mapping"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# Adds `AgentRoots::with_test_root`, for the fake agent of the tests only.
+# Enable it only from [dev-dependencies] or on the command line for tests.
+insecure-test-transport = []
+
+[dependencies]
+# `pkcs8` builds the client key rustls takes from the session's Ed25519 seed.
+ed25519-dalek = { version = "2.2.0", features = ["pkcs8"] }
+rustls = { version = "0.23.46", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+# `all` for the keepalive probe count.
+socket2 = { version = "0.6.5", features = ["all"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["io-util", "net", "time"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["aws_lc_rs", "tls12"] }
+# Reads the dates of the client certificate.
+x509-cert = { version = "0.2.5", default-features = false }
+zeroize = "1.9.1"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
+# `VpnKeys` and the test certificates of `test_support`.
+velia-api = { path = "../velia-api", features = ["insecure-test-transport"] }
+# `FakeAgent`, the fake agent and NAT-PMP gateway.
+velia-testkit = { path = "../velia-testkit" }
+
+[[test]]
+name = "agent"
+required-features = ["insecure-test-transport"]
+
+[[test]]
+name = "natpmp"
+required-features = ["insecure-test-transport"]

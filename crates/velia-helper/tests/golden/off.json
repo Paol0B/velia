@@ -1,0 +1,36 @@
+{
+  "nftables": [
+    {
+      "add": {
+        "table": {
+          "family": "inet",
+          "name": "velia_ks"
+        }
+      }
+    },
+    {
+      "delete": {
+        "table": {
+          "family": "inet",
+          "name": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "table": {
+          "family": "ip6",
+          "name": "velia_ks_ipv6"
+        }
+      }
+    },
+    {
+      "delete": {
+        "table": {
+          "family": "ip6",
+          "name": "velia_ks_ipv6"
+        }
+      }
+    }
+  ]
+}

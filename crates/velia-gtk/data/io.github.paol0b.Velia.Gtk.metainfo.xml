@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.paol0b.Velia.Gtk</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Velia</name>
+  <summary>Connect to Proton VPN</summary>
+  <summary xml:lang="it">Collegati a Proton VPN</summary>
+  <description>
+    <p>Velia is an unofficial client for Proton VPN. It uses the Proton account you already have, and is not made or endorsed by Proton.</p>
+    <p xml:lang="it">Velia è un client non ufficiale per Proton VPN. Usa l’account Proton che hai già, e non è creato né approvato da Proton.</p>
+    <ul>
+      <li>Pick a country, a city or a single server, with Secure Core, P2P and Tor</li>
+      <li xml:lang="it">Scegli un paese, una città o un singolo server, con Secure Core, P2P e Tor</li>
+      <li>Kill switch, NetShield, port forwarding and split tunneling</li>
+      <li xml:lang="it">Kill switch, NetShield, port forwarding e split tunneling</li>
+      <li>WireGuard and Stealth protocols</li>
+      <li xml:lang="it">Protocolli WireGuard e Stealth</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.paol0b.Velia.Gtk.desktop</launchable>
+  <developer id="io.github.paol0b">
+    <name>The Velia authors</name>
+  </developer>
+  <url type="homepage">https://github.com/Paol0B/velia</url>
+  <url type="bugtracker">https://github.com/Paol0B/velia/issues</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#8ff0a4</color>
+    <color type="primary" scheme_preference="dark">#1d7d50</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-24">
+      <description>
+        <p>First version for GNOME.</p>
+      </description>
+    </release>
+  </releases>
+</component>

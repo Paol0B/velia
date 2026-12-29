@@ -1,0 +1,69 @@
+# velia-helper --boot: puts the saved advanced kill switch in place before
+# the network comes up. Skip it with systemd.mask=velia-helper-boot.service
+# on the kernel command line; remove everything with
+# sudo /usr/libexec/velia-helper --recover. @libexecdir@ is replaced at install time.
+[Unit]
+Description=Velia: advanced kill switch before the network
+DefaultDependencies=no
+After=local-fs.target systemd-sysusers.service
+# nftables.service flushes the ruleset when enabled: the kill switch comes
+# after it. Harmless when that unit does not exist.
+After=nftables.service
+Before=network-pre.target
+Wants=network-pre.target
+# Never alongside the service (the lock in /run/velia-helper guards it too).
+Before=velia-helper.service shutdown.target
+Conflicts=shutdown.target
+
+[Service]
+Type=oneshot
+ExecStart=@libexecdir@/velia-helper --boot
+# Fail closed. When --boot failed and an advanced kill
+# switch is saved (/var/lib/velia/boot-advanced, kept by the service), a
+# static block goes in: Velia's own table, all but loopback, DHCP and NDP,
+# replaced by the next good write and removed by --recover. systemd runs
+# this before the unit's start job ends, so network-pre.target waits for
+# it. Never while the service holds the lock (a live owner's
+# rules, when the unit is started again by hand), but over any other
+# table, a stale inet velia_ks that nftables.service loaded included. Once
+# the service has run in this boot, --boot does nothing. The
+# flag tells the service what happened: "blocked" once nft took the
+# block, "open" when it did not, none when the service holds the lock; the service reports BootFailed and BootBlocked
+# until the next boot. A success, or no marker: nothing. The block ignores
+# the saved "Allow LAN": it blocks the LAN too. One line: no shell file to
+# install.
+ExecStopPost=/bin/sh -c 'test "$$SERVICE_RESULT" = success || test ! -e /var/lib/velia/boot-advanced || { /usr/bin/flock -n /run/velia-helper true || exit 0; /usr/sbin/nft "$$0" && echo blocked >/run/velia-helper/boot-failed || echo open >/run/velia-helper/boot-failed; }' 'add table inet velia_ks; delete table inet velia_ks; add table inet velia_ks; add chain inet velia_ks output { type filter hook output priority 0; policy drop; }; add chain inet velia_ks input { type filter hook input priority 0; policy drop; }; add chain inet velia_ks forward { type filter hook forward priority 0; policy drop; }; add rule inet velia_ks output oifname "lo" accept; add rule inet velia_ks output ct state established,related ct direction reply accept; add rule inet velia_ks output meta nfproto ipv4 udp sport 68 udp dport 67 accept; add rule inet velia_ks output ip6 saddr fe80::/10 ip6 daddr { ff02::1:2, ff05::1:3 } udp sport 546 udp dport 547 accept; add rule inet velia_ks output icmpv6 type { nd-router-solicit, nd-neighbor-solicit, nd-neighbor-advert } accept; add rule inet velia_ks input iifname "lo" accept; add rule inet velia_ks input ct state established,related accept; add rule inet velia_ks input meta nfproto ipv4 udp sport 67 udp dport 68 accept; add rule inet velia_ks input ip6 saddr fe80::/10 udp sport 547 udp dport 546 accept; add rule inet velia_ks input icmpv6 type { nd-router-advert, nd-redirect, nd-neighbor-solicit, nd-neighbor-advert } accept'
+User=velia-helper
+Group=velia-helper
+AmbientCapabilities=CAP_NET_ADMIN CAP_BPF
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_BPF
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+IPAddressDeny=any
+SystemCallArchitectures=native
+SystemCallFilter=@system-service bpf
+SystemCallErrorNumber=EPERM
+StateDirectory=velia
+StateDirectoryMode=0700
+UMask=0077
+RuntimeDirectory=velia-helper
+RuntimeDirectoryMode=0700
+RuntimeDirectoryPreserve=yes
+
+[Install]
+WantedBy=sysinit.target

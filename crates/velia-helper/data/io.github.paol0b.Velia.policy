@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- The polkit actions of velia-helper. Each names velia-helper as
+     its owner: a system user may ask polkit about another user's process
+     only for actions it owns. -->
+<policyconfig>
+  <vendor>Velia</vendor>
+
+  <action id="io.github.paol0b.Velia.kill-switch">
+    <description>Change the firewall for the VPN kill switch</description>
+    <description xml:lang="it">Cambiare il firewall per il kill switch della VPN</description>
+    <message>Authentication is required to change the VPN kill switch</message>
+    <message xml:lang="it">Serve l'autenticazione per cambiare il kill switch della VPN</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.owner">unix-user:velia-helper</annotate>
+  </action>
+
+  <action id="io.github.paol0b.Velia.split-tunneling">
+    <description>Send chosen apps and networks outside the VPN</description>
+    <description xml:lang="it">Mandare app e reti scelte fuori dalla VPN</description>
+    <message>Authentication is required to change VPN split tunneling</message>
+    <message xml:lang="it">Serve l'autenticazione per cambiare lo split tunneling della VPN</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.owner">unix-user:velia-helper</annotate>
+  </action>
+
+  <action id="io.github.paol0b.Velia.disable-kill-switch">
+    <description>Turn off the VPN kill switch of another user</description>
+    <description xml:lang="it">Spegnere il kill switch della VPN di un altro utente</description>
+    <message>Authentication is required to turn off the VPN kill switch of another user</message>
+    <message xml:lang="it">Serve l'autenticazione per spegnere il kill switch della VPN di un altro utente</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.owner">unix-user:velia-helper</annotate>
+  </action>
+</policyconfig>

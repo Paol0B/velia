@@ -1,0 +1,43 @@
+version = 1
+protocol = "stealth"
+netshield = 1
+vpn_accelerator = false
+moderate_nat = true
+port_forwarding = true
+ipv6 = false
+custom_dns = ["9.9.9.9", "2620:fe::fe"]
+alternative_routing = false
+excluded_locations = ["RU", "US/Miami"]
+
+[[profiles]]
+id = "home-nl"
+name = "Home NL"
+category = "streaming"
+color = "green"
+
+[profiles.target]
+country = "NL"
+city = "Amsterdam"
+feature = "p2p"
+
+[profiles.settings]
+protocol = "wireguard"
+netshield = 2
+vpn_accelerator = false
+moderate_nat = true
+port_forwarding = false
+
+[profiles.connect_and_go]
+website = "https://example.org/"
+
+[[profiles]]
+id = "pick"
+name = "Pick one"
+category = "gaming"
+color = "orange"
+
+[profiles.target]
+server = "CH#2"
+
+[profiles.connect_and_go]
+application = "org.example.App.desktop"

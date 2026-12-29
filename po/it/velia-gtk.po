@@ -1,0 +1,1492 @@
+# Italian translation of the Velia app for GNOME (domain "velia-gtk").
+# Copyright (C) 2026 The Velia authors
+# This file is distributed under the same license as Velia: GPL-3.0-or-later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: velia-gtk 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Paol0B/velia/issues/new\n"
+"POT-Creation-Date: 2026-12-24 14:14+0100\n"
+"PO-Revision-Date: 2026-12-24 00:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: crates/velia-gtk/src/about.rs
+msgid "The Velia authors"
+msgstr "Gli autori di Velia"
+
+#: crates/velia-gtk/src/about.rs
+msgid ""
+"An unofficial client for Proton VPN. Velia is not made or endorsed by Proton."
+msgstr ""
+"Un client non ufficiale per Proton VPN. Velia non è realizzato né approvato "
+"da Proton."
+
+#: crates/velia-gtk/src/actions.rs
+msgid "This location is under maintenance"
+msgstr "Questa località è in manutenzione"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Paid Plan Required"
+msgstr "Richiesto un piano a pagamento"
+
+#: crates/velia-gtk/src/actions.rs
+msgid ""
+"Choosing a location, profiles and most features are part of the paid plans "
+"of Proton VPN."
+msgstr ""
+"Scegliere una località, i profili e la maggior parte delle funzioni fanno "
+"parte dei piani a pagamento di Proton VPN."
+
+#: crates/velia-gtk/src/actions.rs crates/velia-gtk/src/login.rs
+#: crates/velia-gtk/src/preferences/advanced.rs
+#: crates/velia-gtk/src/preferences/general.rs
+#: crates/velia-gtk/src/preferences/split.rs crates/velia-gtk/src/settings.rs
+msgid "_Cancel"
+msgstr "_Annulla"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "_See Plans"
+msgstr "_Vedi i piani"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Could not open the browser"
+msgstr "Impossibile aprire il browser"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Copied to clipboard"
+msgstr "Copiato negli appunti"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Not authorized: the kill switch stays on"
+msgstr "Non autorizzato: il kill switch resta attivo"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "No answer in time: the kill switch may still be on"
+msgstr ""
+"Nessuna risposta in tempo: il kill switch potrebbe essere ancora attivo"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "The Velia system service failed: the kill switch stays on"
+msgstr ""
+"Il servizio di sistema di Velia non è riuscito: il kill switch resta attivo"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Sign Out?"
+msgstr "Esci dall’account?"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Signing out disconnects the VPN."
+msgstr "Uscendo dall’account si disconnette la VPN."
+
+#: crates/velia-gtk/src/actions.rs crates/velia-gtk/src/window.rs
+msgid "_Sign Out"
+msgstr "_Esci dall’account"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Connect or Disconnect"
+msgstr "Connetti o disconnetti"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Search Locations"
+msgstr "Cerca località"
+
+#: crates/velia-gtk/src/actions.rs crates/velia-gtk/src/preferences/general.rs
+msgid "General"
+msgstr "Generale"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Preferences"
+msgstr "Preferenze"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Keyboard Shortcuts"
+msgstr "Scorciatoie da tastiera"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Close Window"
+msgstr "Chiudi finestra"
+
+#: crates/velia-gtk/src/actions.rs
+msgid "Quit"
+msgstr "Esci"
+
+#: crates/velia-gtk/src/actions.rs crates/velia-gtk/src/window.rs
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: crates/velia-gtk/src/captcha_window.rs
+msgid "Verification"
+msgstr "Verifica"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Details"
+msgstr "Dettagli"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Location"
+msgstr "Località"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Server"
+msgstr "Server"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "IP Address"
+msgstr "Indirizzo IP"
+
+#: crates/velia-gtk/src/connection.rs
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Protocol"
+msgstr "Protocollo"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Traffic"
+msgstr "Traffico"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/locations.rs
+msgid "%1% load"
+msgstr "%1% di carico"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "%1, via %2"
+msgstr "%1, tramite %2"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Protected"
+msgstr "Protetto"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Connected to %1 for %2"
+msgstr "Connesso a %1 da %2"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Connected to %1"
+msgstr "Connesso a %1"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/locations.rs
+#: crates/velia-gtk/src/profiles.rs
+msgid "Connected"
+msgstr "Connesso"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Connecting"
+msgstr "Connessione in corso"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Setting up a secure tunnel to %1"
+msgstr "Creazione di un tunnel sicuro verso %1"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Setting up a secure tunnel"
+msgstr "Creazione di un tunnel sicuro"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Reconnecting"
+msgstr "Riconnessione in corso"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Next attempt in %1 s"
+msgstr "Prossimo tentativo tra %1 s"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Disconnecting"
+msgstr "Disconnessione in corso"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Internet Blocked"
+msgstr "Internet bloccato"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "The advanced kill switch is on. Connect to use the internet."
+msgstr "Il kill switch avanzato è attivo. Connettiti per usare Internet."
+
+#: crates/velia-gtk/src/connection.rs
+msgid "The kill switch is on. Connect to use the internet."
+msgstr "Il kill switch è attivo. Connettiti per usare Internet."
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Not Protected"
+msgstr "Non protetto"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Websites and your provider can see where you are"
+msgstr "I siti web e il provider possono vedere dove ti trovi"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "_Turn Off Kill Switch"
+msgstr "_Disattiva kill switch"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Recent Connections"
+msgstr "Connessioni recenti"
+
+#: crates/velia-gtk/src/connection.rs
+#: crates/velia-gtk/src/preferences/protection.rs
+msgid "Protection"
+msgstr "Protezione"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/preferences/split.rs
+msgid "Split Tunneling"
+msgstr "Split tunneling"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Some apps and addresses skip the VPN"
+msgstr "Alcune app e alcuni indirizzi non usano la VPN"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Only some apps and addresses use the VPN"
+msgstr "Solo alcune app e alcuni indirizzi usano la VPN"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Everything uses the VPN"
+msgstr "Tutto usa la VPN"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/locations.rs
+msgid "_Connect"
+msgstr "_Connetti"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "C_ancel"
+msgstr "_Annulla"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/locations.rs
+msgid "_Disconnect"
+msgstr "_Disconnetti"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Change Server in %1"
+msgstr "Cambia server tra %1"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "C_hange Server"
+msgstr "C_ambia server"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "%1 Downloaded, %2 Uploaded"
+msgstr "%1 scaricati, %2 inviati"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/locations.rs
+#: crates/velia-gtk/src/profiles.rs
+msgid "Fastest Country"
+msgstr "Paese più veloce"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Pinned"
+msgstr "Fissata"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "_Unpin"
+msgstr "_Non fissare più"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "_Pin"
+msgstr "_Fissa"
+
+#: crates/velia-gtk/src/connection.rs crates/velia-gtk/src/preferences/split.rs
+msgid "_Remove"
+msgstr "_Rimuovi"
+
+#: crates/velia-gtk/src/connection.rs
+msgid "Menu"
+msgstr "Menu"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Under maintenance"
+msgstr "In manutenzione"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Via %1"
+msgstr "Tramite %1"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Requires a Paid Plan"
+msgstr "Richiede un piano a pagamento"
+
+#: crates/velia-gtk/src/locations.rs crates/velia-gtk/src/profiles.rs
+#: crates/velia-gtk/src/settings.rs
+msgid "Requires a paid plan"
+msgstr "Richiede un piano a pagamento"
+
+#: crates/velia-gtk/src/locations.rs
+#: crates/velia-gtk/src/preferences/connection.rs
+#: crates/velia-gtk/src/window.rs
+msgid "Locations"
+msgstr "Località"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "%1 server"
+msgid_plural "%1 servers"
+msgstr[0] "%1 server"
+msgstr[1] "%1 server"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "%1 city"
+msgid_plural "%1 cities"
+msgstr[0] "%1 città"
+msgstr[1] "%1 città"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Cities"
+msgstr "Città"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Servers"
+msgstr "Server"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Could Not Load the Servers"
+msgstr "Impossibile caricare i server"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "The best server for where you are"
+msgstr "Il server migliore per dove ti trovi"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Countries"
+msgstr "Paesi"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Choosing a location requires a paid plan"
+msgstr "Scegliere una località richiede un piano a pagamento"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "All"
+msgstr "Tutti"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Every Location"
+msgstr "Tutte le località"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Secure Core"
+msgstr "Secure Core"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Through a Second Server in a Privacy-Friendly Country"
+msgstr "Tramite un secondo server in un paese attento alla privacy"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "P2P"
+msgstr "P2P"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Servers That Allow File Sharing"
+msgstr "Server che consentono la condivisione di file"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Tor"
+msgstr "Tor"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Servers That Use the Tor Network"
+msgstr "Server che usano la rete Tor"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Search countries, cities and servers"
+msgstr "Cerca paesi, città e server"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "No Results Found"
+msgstr "Nessun risultato"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "Try a different search"
+msgstr "Prova una ricerca diversa"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "No Locations"
+msgstr "Nessuna località"
+
+#: crates/velia-gtk/src/locations.rs
+msgid "The list of servers is not available yet"
+msgstr "L’elenco dei server non è ancora disponibile"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Email or Username"
+msgstr "Email o nome utente"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Password"
+msgstr "Password"
+
+#: crates/velia-gtk/src/login.rs crates/velia-gtk/src/window.rs
+msgid "_Sign In"
+msgstr "_Accedi"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Authentication Code"
+msgstr "Codice di autenticazione"
+
+#: crates/velia-gtk/src/login.rs
+msgid "_Verify"
+msgstr "_Verifica"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Create an Account"
+msgstr "Crea un account"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Reset Password"
+msgstr "Reimposta password"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Sign In"
+msgstr "Accedi"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Use your Proton account"
+msgstr "Usa il tuo account Proton"
+
+#: crates/velia-gtk/src/login.rs
+msgid "_Use Another Account"
+msgstr "_Usa un altro account"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Two-Factor Authentication"
+msgstr "Autenticazione a due fattori"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Enter the 6-digit code from your authenticator app"
+msgstr "Inserisci il codice di 6 cifre dell’app di autenticazione"
+
+#: crates/velia-gtk/src/login.rs
+msgid "The email or password is wrong"
+msgstr "L’email o la password non sono corrette"
+
+#: crates/velia-gtk/src/login.rs
+msgid "The code is wrong. Sign in again."
+msgstr "Il codice non è corretto. Accedi di nuovo."
+
+#: crates/velia-gtk/src/login.rs
+msgid "Proton refused this app"
+msgstr "Proton ha rifiutato questa app"
+
+#: crates/velia-gtk/src/login.rs crates/velia-gtk/src/text.rs
+msgid "Cannot reach the VPN service"
+msgstr "Impossibile raggiungere il servizio VPN"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Signing in is taking too long. Try again."
+msgstr "L’accesso sta impiegando troppo tempo. Riprova."
+
+#: crates/velia-gtk/src/login.rs
+msgid "Enter the 6-digit code"
+msgstr "Inserisci il codice di 6 cifre"
+
+#: crates/velia-gtk/src/login.rs
+msgid "The verification was not completed"
+msgstr "La verifica non è stata completata"
+
+#: crates/velia-gtk/src/login.rs
+msgid "The verification page could not load"
+msgstr "Impossibile caricare la pagina di verifica"
+
+#: crates/velia-gtk/src/login.rs
+msgid "The verification window could not open: %1"
+msgstr "Impossibile aprire la finestra di verifica: %1"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Could not sign in"
+msgstr "Impossibile accedere"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Could not sign in: %1"
+msgstr "Impossibile accedere: %1"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Signing in…"
+msgstr "Accesso in corso…"
+
+#: crates/velia-gtk/src/login.rs
+msgid "Complete the verification in the window that opened"
+msgstr "Completa la verifica nella finestra aperta"
+
+#: crates/velia-gtk/src/login.rs
+msgid ""
+"Security keys are not supported yet. Add an authenticator app to your Proton "
+"account, then sign in with its code."
+msgstr ""
+"Le chiavi di sicurezza non sono ancora supportate. Aggiungi un’app di "
+"autenticazione al tuo account Proton, poi accedi con il suo codice."
+
+#: crates/velia-gtk/src/login.rs
+msgid ""
+"The kill switch blocked the verification page. Turn it off, then sign in "
+"again."
+msgstr ""
+"Il kill switch ha bloccato la pagina di verifica. Disattivalo, poi accedi di "
+"nuovo."
+
+#: crates/velia-gtk/src/map.rs
+msgid "World map, connected to %1"
+msgstr "Mappa del mondo, connessa a %1"
+
+#: crates/velia-gtk/src/map.rs
+msgid "World map"
+msgstr "Mappa del mondo"
+
+#: crates/velia-gtk/src/map.rs
+msgid "Zoom In"
+msgstr "Ingrandisci"
+
+#: crates/velia-gtk/src/map.rs
+msgid "Zoom Out"
+msgstr "Riduci"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+#: crates/velia-gtk/src/settings.rs
+msgid "Advanced"
+msgstr "Avanzato"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "IPv6"
+msgstr "IPv6"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Let IPv6 traffic go through the VPN"
+msgstr "Fai passare il traffico IPv6 attraverso la VPN"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Moderate NAT"
+msgstr "NAT moderato"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Some games and apps work better, with less protection than strict NAT"
+msgstr ""
+"Alcuni giochi e app funzionano meglio, con meno protezione rispetto al NAT "
+"rigido"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Alternative Routing"
+msgstr "Percorso alternativo"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Reach Proton through other routes when the usual ones are blocked"
+msgstr ""
+"Raggiungi Proton tramite altri percorsi quando quelli abituali sono bloccati"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Turn Off Alternative Routing?"
+msgstr "Disattivare il percorso alternativo?"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid ""
+"With the kill switch on, Velia reaches the VPN service only through "
+"alternative routing. Sign-in and new certificates will fail."
+msgstr ""
+"Con il kill switch attivo, Velia raggiunge il servizio VPN solo tramite il "
+"percorso alternativo. L’accesso e i nuovi certificati non funzioneranno."
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+#: crates/velia-gtk/src/preferences/split.rs crates/velia-gtk/src/window.rs
+msgid "_Turn Off"
+msgstr "_Disattiva"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "DNS Server Address"
+msgstr "Indirizzo del server DNS"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Custom DNS Servers"
+msgstr "Server DNS personalizzati"
+
+#: crates/velia-gtk/src/preferences/advanced.rs
+msgid "Up to 3 IP addresses. While they are set, NetShield is off."
+msgstr "Fino a 3 indirizzi IP. Finché sono impostati, NetShield è disattivato."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+#: crates/velia-gtk/src/window.rs
+msgid "Connection"
+msgstr "Connessione"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Smart"
+msgstr "Smart"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Picks the protocol that works best on your network"
+msgstr "Sceglie il protocollo che funziona meglio sulla tua rete"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "WireGuard"
+msgstr "WireGuard"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Fast and modern"
+msgstr "Veloce e moderno"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Stealth"
+msgstr "Stealth"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Hides that you use a VPN, for networks that block it"
+msgstr "Nasconde l’uso di una VPN, per le reti che la bloccano"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Install Stealth"
+msgstr "Installa Stealth"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "VPN Accelerator"
+msgstr "VPN Accelerator"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Makes distant servers faster"
+msgstr "Rende più veloci i server distanti"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid ""
+"Add Proton’s repository as Proton’s guide for Fedora says, with rpm-ostree "
+"install in place of dnf install. Then run this command and restart the "
+"computer."
+msgstr ""
+"Aggiungi il repository di Proton come indicato nella guida di Proton per "
+"Fedora, usando rpm-ostree install al posto di dnf install. Poi esegui questo "
+"comando e riavvia il computer."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid ""
+"Add Proton’s repository as Proton’s guide says. Then run this command and "
+"restart the computer."
+msgstr ""
+"Aggiungi il repository di Proton come indicato nella guida di Proton. Poi "
+"esegui questo comando e riavvia il computer."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Run this command and restart the computer."
+msgstr "Esegui questo comando e riavvia il computer."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid ""
+"Install Proton’s package python3-proton-vpn-api-core, which contains the "
+"protun plugin. Proton’s guide explains how. Then restart the computer."
+msgstr ""
+"Installa il pacchetto python3-proton-vpn-api-core di Proton, che contiene il "
+"plugin protun. La guida di Proton spiega come. Poi riavvia il computer."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Copy Command"
+msgstr "Copia comando"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Open Proton’s Guide"
+msgstr "Apri la guida di Proton"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Fastest country"
+msgstr "Paese più veloce"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Random country"
+msgstr "Paese casuale"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Last connection"
+msgstr "Ultima connessione"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Default Connection"
+msgstr "Connessione predefinita"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Where “Connect” goes"
+msgstr "Dove porta “Connetti”"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Saved connection"
+msgstr "Connessione salvata"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Excluded Locations"
+msgstr "Località escluse"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Never used by the fastest and random connections"
+msgstr "Mai usate per la connessione più veloce o casuale"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Connect at Login"
+msgstr "Connetti all’accesso"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Connect when you log in to the computer"
+msgstr "Connetti quando accedi al computer"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Add Location…"
+msgstr "Aggiungi località…"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid ""
+"The fastest and random connections never use these countries and cities."
+msgstr ""
+"La connessione più veloce e quella casuale non usano mai questi paesi e "
+"queste città."
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "All of %1"
+msgstr "Tutto il paese: %1"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Search cities"
+msgstr "Cerca città"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "No Cities Found"
+msgstr "Nessuna città trovata"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Add Location"
+msgstr "Aggiungi località"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Search countries"
+msgstr "Cerca paesi"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "No Countries Found"
+msgstr "Nessun paese trovato"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Connect on Untrusted Wi-Fi"
+msgstr "Connetti sui Wi-Fi non attendibili"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Connect when you join a network that is not trusted"
+msgstr "Connetti quando entri in una rete non attendibile"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Trusted Networks"
+msgstr "Reti attendibili"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Network Name"
+msgstr "Nome della rete"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Add Current Network"
+msgstr "Aggiungi rete attuale"
+
+#: crates/velia-gtk/src/preferences/connection.rs
+msgid "Velia does not connect by itself on these Wi-Fi networks."
+msgstr "Velia non si connette da sola su queste reti Wi-Fi."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Notifications"
+msgstr "Notifiche"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Notify when the connection changes or fails"
+msgstr "Notifica quando la connessione cambia o non riesce"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Unsecured Wi-Fi Warnings"
+msgstr "Avvisi per Wi-Fi non protetti"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Notify when you join a Wi-Fi network without a password"
+msgstr "Notifica quando entri in una rete Wi-Fi senza password"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Support"
+msgstr "Supporto"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Export Logs…"
+msgstr "Esporta log…"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"The last 24 hours, without IP addresses, email addresses, your account and "
+"Wi-Fi names"
+msgstr ""
+"Le ultime 24 ore, senza indirizzi IP, indirizzi email, il tuo account e i "
+"nomi delle reti Wi-Fi"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Report an Issue"
+msgstr "Segnala un problema"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Text files"
+msgstr "File di testo"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Export Logs"
+msgstr "Esporta log"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "not a local file"
+msgstr "non è un file locale"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Could not save the logs: %1"
+msgstr "Impossibile salvare i log: %1"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Logs saved"
+msgstr "Log salvati"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "the export stopped"
+msgstr "l’esportazione si è interrotta"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "The kill switch will be turned off."
+msgstr "Il kill switch verrà disattivato."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "The internet will no longer be blocked while the VPN is disconnected."
+msgstr "Internet non sarà più bloccato quando la VPN è disconnessa."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"Devices on your local network will be reachable again (Allow LAN turns on)."
+msgstr ""
+"I dispositivi della rete locale torneranno raggiungibili (Consenti LAN si "
+"attiverà)."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"Split tunneling will be turned off: every app and address will use the VPN."
+msgstr ""
+"Lo split tunneling verrà disattivato: ogni app e ogni indirizzo userà la VPN."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "The split tunneling lists of apps and addresses will be emptied."
+msgstr ""
+"Gli elenchi di app e indirizzi dello split tunneling verranno svuotati."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "IPv6 will be turned on."
+msgstr "IPv6 verrà attivato."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Your custom DNS servers will be removed."
+msgstr "I tuoi server DNS personalizzati verranno rimossi."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "NetShield will block ads, trackers and malware."
+msgstr "NetShield bloccherà annunci, tracker e malware."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "The protocol will go back to Smart."
+msgstr "Il protocollo tornerà a Smart."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"Alternative routing will be turned on: Velia may reach Proton through third-"
+"party servers when the usual routes are blocked."
+msgstr ""
+"Il percorso alternativo verrà attivato: Velia potrebbe raggiungere Proton "
+"tramite server di terze parti quando i percorsi abituali sono bloccati."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Velia will no longer connect when you log in."
+msgstr "Velia non si connetterà più all’accesso."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Velia will no longer connect by itself on untrusted Wi-Fi."
+msgstr "Velia non si connetterà più da sola sul Wi-Fi non attendibile."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "%1 trusted Wi-Fi network will be removed."
+msgid_plural "%1 trusted Wi-Fi networks will be removed."
+msgstr[0] "Verrà rimossa %1 rete Wi-Fi attendibile."
+msgstr[1] "Verranno rimosse %1 reti Wi-Fi attendibili."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Restore Defaults…"
+msgstr "Ripristina predefiniti…"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Every setting goes back to its default value. Your profiles are kept."
+msgstr ""
+"Ogni impostazione torna al valore predefinito. I tuoi profili vengono "
+"mantenuti."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Nothing changes for your protection."
+msgstr "Nulla cambia per la tua protezione."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "For your protection, this means:"
+msgstr "Per la tua protezione, questo significa:"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"Velia then reconnects to apply the new IPv6 or DNS settings: the VPN stops "
+"for a moment."
+msgstr ""
+"Velia si riconnette poi per applicare le nuove impostazioni IPv6 o DNS: la "
+"VPN si interrompe per un momento."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid ""
+"Velia then reconnects if the protocol, IPv6 or DNS of this connection "
+"change: the VPN stops for a moment."
+msgstr ""
+"Velia si riconnette poi se cambiano il protocollo, IPv6 o DNS di questa "
+"connessione: la VPN si interrompe per un momento."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "The VPN connection stays up."
+msgstr "La connessione VPN resta attiva."
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "_Restore and Turn Off Kill Switch"
+msgstr "_Ripristina e disattiva kill switch"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "_Restore Defaults"
+msgstr "Ripristina _predefiniti"
+
+#: crates/velia-gtk/src/preferences/general.rs
+msgid "Restore Default Settings?"
+msgstr "Ripristinare le impostazioni predefinite?"
+
+#: crates/velia-gtk/src/preferences/parts.rs
+msgid "Remove %1"
+msgstr "Rimuovi %1"
+
+#: crates/velia-gtk/src/preferences/protection.rs
+msgid "Allow LAN Connections"
+msgstr "Consenti connessioni LAN"
+
+#: crates/velia-gtk/src/preferences/protection.rs
+msgid ""
+"Keep printers and other local devices reachable while the kill switch blocks"
+msgstr ""
+"Mantieni raggiungibili stampanti e altri dispositivi locali mentre il kill "
+"switch blocca"
+
+#: crates/velia-gtk/src/preferences/protection.rs
+msgid "Port Change Notifications"
+msgstr "Notifiche di cambio porta"
+
+#: crates/velia-gtk/src/preferences/protection.rs
+msgid "Notify when the forwarded port changes"
+msgstr "Notifica quando cambia la porta inoltrata"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Add App…"
+msgstr "Aggiungi app…"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Add Address…"
+msgstr "Aggiungi indirizzo…"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Apps That Use the VPN"
+msgstr "App che usano la VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Apps Outside the VPN"
+msgstr "App fuori dalla VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Apps started from the application menu are recognised. For a program started "
+"in a terminal, use “velia-cli run”."
+msgstr ""
+"Vengono riconosciute le app avviate dal menu delle applicazioni. Per un "
+"programma avviato da un terminale, usa “velia-cli run”."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Addresses That Use the VPN"
+msgstr "Indirizzi che usano la VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Addresses Outside the VPN"
+msgstr "Indirizzi fuori dalla VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs crates/velia-gtk/src/settings.rs
+msgid "Off"
+msgstr "Disattivato"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Every app and address uses the VPN"
+msgstr "Ogni app e ogni indirizzo usano la VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Exclude"
+msgstr "Escludi"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "The apps and addresses you list stay outside the VPN"
+msgstr "Le app e gli indirizzi che elenchi restano fuori dalla VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Include"
+msgstr "Includi"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Only the apps and addresses you list use the VPN"
+msgstr "Solo le app e gli indirizzi che elenchi usano la VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Choose which apps and addresses use the VPN"
+msgstr "Scegli quali app e indirizzi usano la VPN"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Every app and address will use the VPN. The apps now outside the VPN lose "
+"their open connections."
+msgstr ""
+"Ogni app e ogni indirizzo useranno la VPN. Le app ora fuori dalla VPN "
+"perdono le connessioni aperte."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Every app and address will use the VPN. The apps now outside the VPN, all "
+"those not on the list, lose their open connections."
+msgstr ""
+"Ogni app e ogni indirizzo useranno la VPN. Le app ora fuori dalla VPN, cioè "
+"tutte quelle non nell’elenco, perdono le connessioni aperte."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Turn Off Split Tunneling?"
+msgstr "Disattivare lo split tunneling?"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Only the listed apps and addresses will use the VPN."
+msgstr "Solo le app e gli indirizzi elencati useranno la VPN."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Every app and address will use the VPN except the listed ones."
+msgstr "Ogni app e ogni indirizzo useranno la VPN, eccetto quelli elencati."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Apps that move into the VPN lose their open connections; the connections of "
+"apps that move out of it may stop working."
+msgstr ""
+"Le app che passano nella VPN perdono le connessioni aperte; le connessioni "
+"delle app che ne escono potrebbero smettere di funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Change the Split Tunneling Mode?"
+msgstr "Cambiare la modalità dello split tunneling?"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "C_hange Mode"
+msgstr "_Cambia modalità"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "%1 will use the VPN again. Its open connections will be closed."
+msgstr "%1 tornerà a usare la VPN. Le sue connessioni aperte verranno chiuse."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "%1 will no longer use the VPN. Its open connections may stop working."
+msgstr ""
+"%1 non userà più la VPN. Le sue connessioni aperte potrebbero smettere di "
+"funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Traffic to %1 will use the VPN again. Open connections to it may stop "
+"working."
+msgstr ""
+"Il traffico verso %1 tornerà a usare la VPN. Le connessioni aperte verso di "
+"esso potrebbero smettere di funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Traffic to %1 will no longer use the VPN. Open connections to it may stop "
+"working."
+msgstr ""
+"Il traffico verso %1 non userà più la VPN. Le connessioni aperte verso di "
+"esso potrebbero smettere di funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Remove %1?"
+msgstr "Rimuovere %1?"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Apps that move into the VPN lose their open connections."
+msgstr "Le app che passano nella VPN perdono le connessioni aperte."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "The open connections of apps that move out of the VPN may stop working."
+msgstr ""
+"Le connessioni aperte delle app che escono dalla VPN potrebbero smettere di "
+"funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Add App"
+msgstr "Aggiungi app"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Search apps"
+msgstr "Cerca app"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "No Apps Found"
+msgstr "Nessuna app trovata"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Address and Prefix Length"
+msgstr "Indirizzo e lunghezza del prefisso"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Add"
+msgstr "Aggiungi"
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Type a network such as 10.0.0.0/8, or a single address with /32."
+msgstr "Digita una rete come 10.0.0.0/8, oppure un singolo indirizzo con /32."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid ""
+"Open connections to addresses that move into or out of the VPN may stop "
+"working."
+msgstr ""
+"Le connessioni aperte verso indirizzi che entrano o escono dalla VPN "
+"potrebbero smettere di funzionare."
+
+#: crates/velia-gtk/src/preferences/split.rs
+msgid "Add Address"
+msgstr "Aggiungi indirizzo"
+
+#: crates/velia-gtk/src/profiles.rs
+msgid "No Profiles"
+msgstr "Nessun profilo"
+
+#: crates/velia-gtk/src/profiles.rs
+msgid "Profiles saved with Velia appear here"
+msgstr "I profili salvati con Velia compaiono qui"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Not in effect: the Velia system service is not installed or not running"
+msgstr ""
+"Non attivo: il servizio di sistema di Velia non è installato o non è in "
+"esecuzione"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Not in effect: the Velia system service failed"
+msgstr "Non attivo: il servizio di sistema di Velia ha avuto un errore"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Not in effect: the change was not authorized"
+msgstr "Non attivo: la modifica non è stata autorizzata"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Not in effect: the system service is not holding it"
+msgstr "Non attivo: il servizio di sistema non lo sta mantenendo"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Applying…"
+msgstr "Applicazione in corso…"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Reconnect to apply"
+msgstr "Riconnetti per applicare"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "%1 ad"
+msgid_plural "%1 ads"
+msgstr[0] "%1 annuncio"
+msgstr[1] "%1 annunci"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "%1 tracker"
+msgid_plural "%1 trackers"
+msgstr[0] "%1 tracker"
+msgstr[1] "%1 tracker"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "%1 malicious site"
+msgid_plural "%1 malicious sites"
+msgstr[0] "%1 sito dannoso"
+msgstr[1] "%1 siti dannosi"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Blocked %1, %2 and %3"
+msgstr "Bloccati %1, %2 e %3"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "NetShield"
+msgstr "NetShield"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Malware"
+msgstr "Malware"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Malware and ads"
+msgstr "Malware e annunci"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Off while custom DNS servers are set"
+msgstr "Disattivato mentre sono impostati server DNS personalizzati"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Blocks malware"
+msgstr "Blocca i malware"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Blocks malware, ads and trackers"
+msgstr "Blocca malware, annunci e tracker"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Does not block anything"
+msgstr "Non blocca nulla"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Kill Switch"
+msgstr "Kill switch"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Standard"
+msgstr "Standard"
+
+#: crates/velia-gtk/src/settings.rs
+msgid ""
+"Waiting for authorization. A password prompt may be open in another window."
+msgstr ""
+"In attesa di autorizzazione. Una richiesta di password potrebbe essere "
+"aperta in un’altra finestra."
+
+#: crates/velia-gtk/src/settings.rs
+msgid "The kill switch may still be blocking the internet"
+msgstr "Il kill switch potrebbe bloccare ancora Internet"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Blocks the internet if the VPN connection drops"
+msgstr "Blocca Internet se la connessione VPN cade"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Blocks the internet whenever the VPN is off, also after a restart"
+msgstr ""
+"Blocca Internet ogni volta che la VPN è disattivata, anche dopo un riavvio"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Does not block the internet when the VPN is off"
+msgstr "Non blocca Internet quando la VPN è disattivata"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Turn On the Advanced Kill Switch?"
+msgstr "Attivare il kill switch avanzato?"
+
+#: crates/velia-gtk/src/settings.rs
+msgid ""
+"It blocks the internet whenever the VPN is off, also after a restart. "
+"Turning it off later may require an administrator password."
+msgstr ""
+"Blocca Internet ogni volta che la VPN è disattivata, anche dopo un riavvio. "
+"Disattivarlo in seguito potrebbe richiedere la password dell’amministratore."
+
+#: crates/velia-gtk/src/settings.rs
+msgid "_Turn On"
+msgstr "Att_iva"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Port Forwarding"
+msgstr "Port forwarding"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Copy Port Number"
+msgstr "Copia numero di porta"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "Active port: %1"
+msgstr "Porta attiva: %1"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "This server has not given a port yet"
+msgstr "Questo server non ha ancora assegnato una porta"
+
+#: crates/velia-gtk/src/settings.rs
+msgid "For peer-to-peer apps"
+msgstr "Per le app peer-to-peer"
+
+#: crates/velia-gtk/src/text.rs
+msgid "No server is available"
+msgstr "Nessun server disponibile"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Could not get a VPN certificate"
+msgstr "Impossibile ottenere un certificato VPN"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The VPN certificate expired"
+msgstr "Il certificato VPN è scaduto"
+
+#: crates/velia-gtk/src/text.rs
+msgid "NetworkManager did not respond"
+msgstr "NetworkManager non ha risposto"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The connection was lost"
+msgstr "La connessione è stata persa"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The VPN service answered with an error"
+msgstr "Il servizio VPN ha risposto con un errore"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Your session expired"
+msgstr "La tua sessione è scaduta"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Stealth could not connect"
+msgstr "Impossibile connettersi con Stealth"
+
+#: crates/velia-gtk/src/text.rs
+msgid "This network blocks VPN connections"
+msgstr "Questa rete blocca le connessioni VPN"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Device limit reached"
+msgstr "Limite di dispositivi raggiunto"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The server refused the connection"
+msgstr "Il server ha rifiutato la connessione"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Port forwarding failed"
+msgstr "Port forwarding non riuscito"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Your account was refused"
+msgstr "Il tuo account è stato rifiutato"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The Velia system service is missing or failed"
+msgstr "Il servizio di sistema di Velia è assente o ha avuto un errore"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Velia is not allowed to change the firewall"
+msgstr "Velia non può modificare il firewall"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Your settings file was not valid"
+msgstr "Il file delle impostazioni non era valido"
+
+#: crates/velia-gtk/src/text.rs
+msgid "Something went wrong"
+msgstr "Qualcosa non ha funzionato"
+
+#: crates/velia-gtk/src/text.rs
+msgid "This option is not available"
+msgstr "Questa opzione non è disponibile"
+
+#: crates/velia-gtk/src/text.rs
+msgid "That is not possible right now"
+msgstr "Al momento non è possibile"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The Velia service took too long to answer"
+msgstr "Il servizio di Velia ha impiegato troppo tempo a rispondere"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The Velia service is not running"
+msgstr "Il servizio di Velia non è in esecuzione"
+
+#: crates/velia-gtk/src/text.rs
+msgid "The change was not authorized"
+msgstr "La modifica non è stata autorizzata"
+
+#: crates/velia-gtk/src/text.rs
+msgid "%1 (Smart)"
+msgstr "%1 (Smart)"
+
+#: crates/velia-gtk/src/text.rs
+msgid "%1/s"
+msgstr "%1/s"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Search"
+msgstr "Cerca"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Preferences"
+msgstr "_Preferenze"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Keyboard Shortcuts"
+msgstr "_Scorciatoie da tastiera"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_About Velia"
+msgstr "_Informazioni su Velia"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Loading"
+msgstr "Caricamento"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Start Service"
+msgstr "_Avvia il servizio"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Velia Service Not Running"
+msgstr "Servizio di Velia non in esecuzione"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Velia needs its background service to work"
+msgstr "Velia ha bisogno del suo servizio in background per funzionare"
+
+#: crates/velia-gtk/src/window.rs
+msgid ""
+"The service could not start. Check it in a terminal with “systemctl --user "
+"status velia-daemon”."
+msgstr ""
+"Impossibile avviare il servizio. Controllalo in un terminale con “systemctl "
+"--user status velia-daemon”."
+
+#: crates/velia-gtk/src/window.rs
+msgid "Profiles"
+msgstr "Profili"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Details"
+msgstr "_Dettagli"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Close"
+msgstr "_Chiudi"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Try Again"
+msgstr "_Riprova"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Report Issue"
+msgstr "_Segnala problema"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Open _Preferences"
+msgstr "Apri _Preferenze"
+
+#: crates/velia-gtk/src/window.rs
+msgid "The kill switch is blocking the internet"
+msgstr "Il kill switch sta bloccando Internet"
+
+#: crates/velia-gtk/src/window.rs
+msgid "Reconnect to apply the new settings"
+msgstr "Riconnetti per applicare le nuove impostazioni"
+
+#: crates/velia-gtk/src/window.rs
+msgid "_Reconnect"
+msgstr "Ri_connetti"
+
+#: crates/velia-gtk/src/window.rs
+msgid "The Velia service has a different version: restart it"
+msgstr "Il servizio di Velia ha una versione diversa: riavvialo"

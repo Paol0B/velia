@@ -1,0 +1,23 @@
+<!-- win-app src/Client/Common/ProtonVPN.Client.Common.UI/Assets/Icons/Profiles/StreamingProfileIcon.xaml, commit bd8380fe92c2b07f07ee6e48858307f12780fcb9, GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 24">
+  <defs>
+    <linearGradient id="darkgradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.4" stop-color="#761597" stop-opacity="0"/>
+      <stop offset="1" stop-color="#761597" stop-opacity="0.627"/>
+    </linearGradient>
+    <linearGradient id="seconddarkgradient" x1="0" y1="0.5" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#761597" stop-opacity="0.784"/>
+      <stop offset="1" stop-color="#761597" stop-opacity="0.863"/>
+    </linearGradient>
+    <linearGradient id="lightgradient" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#F1A0FF" stop-opacity="0.627"/>
+      <stop offset="1" stop-color="#F1A0FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M11.5974 22.6061C11.3146 23.2659 11.7986 24 12.5165 24H23.4835C24.2014 24 24.6854 23.2659 24.4026 22.6061L22.2597 17.6061C22.1022 17.2384 21.7406 17 21.3406 17H14.6594C14.2594 17 13.8978 17.2384 13.7403 17.6061L11.5974 22.6061Z" fill="#C857E7" />
+  <path d="M11.5974 22.6061C11.3146 23.2659 11.7986 24 12.5165 24H23.4835C24.2014 24 24.6854 23.2659 24.4026 22.6061L22.2597 17.6061C22.1022 17.2384 21.7406 17 21.3406 17H14.6594C14.2594 17 13.8978 17.2384 13.7403 17.6061L11.5974 22.6061Z" fill="url(#seconddarkgradient)" />
+  <rect x="1" y="1" width="34" height="20" rx="2" ry="2" fill="#C857E7" />
+  <rect x="1" y="1" width="34" height="20" rx="2" ry="2" fill="url(#darkgradient)" />
+  <rect x="1" y="1" width="34" height="20" rx="2" ry="2" fill="url(#lightgradient)" />
+  <path d="M15 15.3185V6.68149C15 6.13634 15.6281 5.81259 16.094 6.1176L22.691 10.4361C23.103 10.7058 23.103 11.2942 22.691 11.5639L16.094 15.8824C15.6281 16.1874 15 15.8637 15 15.3185Z" fill="#FFFFFF" />
+</svg>

@@ -1,0 +1,17 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
+ "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<!--
+  The App1 contract of the graphical app, on the session bus: the app owns
+  the name io.github.paol0b.Velia and serves /io/github/paol0b/Velia/App1. The daemon
+  is its client (tray icon, notifications). Meaning of every member: the
+  documentation of the velia_dbus::app module. Inside App1 only additions
+  are allowed.
+-->
+<node>
+  <interface name="io.github.paol0b.Velia.App1">
+    <method name="Activate">
+      <arg name="mode" type="s" direction="in"/>
+    </method>
+    <method name="Quit"/>
+  </interface>
+</node>

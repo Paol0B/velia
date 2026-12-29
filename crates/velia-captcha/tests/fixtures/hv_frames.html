@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture (messages from frames)</title>
+<!-- First a frame with another origin (a sandboxed srcdoc frame: origin "null")
+     posts a well-formed CAPTCHA message to this page: the bridge must ignore
+     it. Then this page posts its own, from its origin: that token comes out. -->
+<script>
+  var frame = document.createElement("iframe");
+  frame.setAttribute("sandbox", "allow-scripts");
+  frame.srcdoc = "<script>"
+    + "parent.postMessage({ type: 'pm_captcha', token: 'forged-by-a-frame', height: 1 }, '*');"
+    + "parent.postMessage(JSON.stringify({ type: 'HUMAN_VERIFICATION_SUCCESS',"
+    + " payload: { token: 'forged-by-a-frame', type: 'captcha' } }), '*');"
+    + "<\/script>";
+  frame.addEventListener("load", function () {
+    setTimeout(function () {
+      window.chrome.webview.postMessage({ type: "pm_captcha", token: "fixture-token", height: 400 });
+    }, 500);
+  });
+  document.documentElement.appendChild(frame);
+</script>

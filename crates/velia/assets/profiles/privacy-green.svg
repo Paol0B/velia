@@ -1,0 +1,33 @@
+<!-- win-app src/Client/Common/ProtonVPN.Client.Common.UI/Assets/Icons/Profiles/PrivacyProfileIcon.xaml, commit bd8380fe92c2b07f07ee6e48858307f12780fcb9, GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 24">
+  <defs>
+    <linearGradient id="darkgradient" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0.4" stop-color="#126005" stop-opacity="0"/>
+      <stop offset="1" stop-color="#126005" stop-opacity="0.471"/>
+    </linearGradient>
+    <linearGradient id="seconddarkgradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#126005" stop-opacity="0.549"/>
+      <stop offset="1" stop-color="#126005" stop-opacity="0.392"/>
+    </linearGradient>
+    <linearGradient id="thirddarkgradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.3" stop-color="#126005" stop-opacity="0.863"/>
+      <stop offset="1" stop-color="#126005"/>
+    </linearGradient>
+    <linearGradient id="shadowgradient" x1="0.2" y1="1" x2=".9" y2="0">
+      <stop offset="0.3" stop-color="#126005" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#126005" stop-opacity="0.98"/>
+      <stop offset="0.5" stop-color="#126005" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lightgradient" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#AEFFA0" stop-opacity="0.627"/>
+      <stop offset="1" stop-color="#AEFFA0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M16,0 C23.323,0 29.569901,4.5732999 32,10.9995 29.569901,17.425699 23.323,22 16,22 8.677,22 2.4300699,17.425699 0,10.9995 2.4300699,4.5732999 8.677,0 16,0 z" fill="#4DC73D" transform="translate(2 1)" />
+  <path d="M16,0 C23.323,0 29.569901,4.5732999 32,10.9995 29.569901,17.425699 23.323,22 16,22 8.677,22 2.4300699,17.425699 0,10.9995 2.4300699,4.5732999 8.677,0 16,0 z" fill="url(#darkgradient)" transform="translate(2 1)" />
+  <path d="M16,0 C23.323,0 29.569901,4.5732999 32,10.9995 29.569901,17.425699 23.323,22 16,22 8.677,22 2.4300699,17.425699 0,10.9995 2.4300699,4.5732999 8.677,0 16,0 z" fill="url(#lightgradient)" transform="translate(2 1)" />
+  <circle cx="18" cy="12" r="8" fill="url(#seconddarkgradient)" />
+  <circle cx="18" cy="12" r="5" fill="url(#thirddarkgradient)" />
+  <path d="M16,0 C23.323,0 29.569901,4.5732999 32,10.9995 29.569901,17.425699 23.323,22 16,22 8.677,22 2.4300699,17.425699 0,10.9995 2.4300699,4.5732999 8.677,0 16,0 z" fill="url(#shadowgradient)" transform="translate(2 1)" />
+  <path d="M6.30235 0.578506C6.68765 0.193207 7.31235 0.193207 7.69765 0.578506L29.3423 22.2232C29.7276 22.6085 29.7276 23.2332 29.3423 23.6185C28.957 24.0038 28.3323 24.0038 27.947 23.6185L6.30235 1.9738C5.91705 1.5885 5.91705 0.963806 6.30235 0.578506Z" fill="#FFFFFF" />
+</svg>

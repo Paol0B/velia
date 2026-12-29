@@ -1,0 +1,80 @@
+[package]
+name = "velia-daemon"
+description = "Velia's user service: session and state behind the Daemon1 D-Bus interface"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# Honours VELIA_API_URL, with plain http:// allowed, for the fake API in tests,
+# and VELIA_AGENT_CA, a root for the fake agent. Never in release builds.
+insecure-test-transport = ["velia-api/insecure-test-transport", "velia-agent/insecure-test-transport"]
+# The in-memory `velia-helper` of `Config::for_tests`. Turned on by the
+# dev-dependencies below, never in a release build.
+test-support = []
+
+[dependencies]
+# The stored session's key seed, base64 in its JSON.
+base64 = { version = "0.23.1", default-features = false, features = ["std"] }
+# Reads the stream of system events.
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+# The Secret Service through its D-Bus backend only, never the file backend.
+# `native_crypto`: RustCrypto for the encrypted session, no OpenSSL.
+oo7 = { version = "0.7.0", default-features = false, features = ["tokio", "native_crypto"] }
+# Jitter of the refresh timers.
+rand = { version = "0.10.3", default-features = false, features = ["thread_rng"] }
+# `renameat2` with `RENAME_NOREPLACE`: a copy of settings.toml kept aside
+# never replaces an earlier one.
+rustix = { version = "1.1.6", default-features = false, features = ["std", "fs"] }
+# `serde` reads the stored tokens straight into `SecretString`.
+secrecy = { version = "0.10.3", features = ["serde"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+# `net` and `io-util` read the password pipe; `net` also probes the tunnel.
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal", "sync", "time", "net", "io-util"] }
+# `CancellationToken` stops a connection in progress between its steps.
+tokio-util = "0.7.20"
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+tracing-journald = "0.3.2"
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "std"] }
+velia-agent = { path = "../velia-agent" }
+velia-api = { path = "../velia-api" }
+velia-core = { path = "../velia-core" }
+velia-dbus = { path = "../velia-dbus" }
+velia-net = { path = "../velia-net" }
+# `service` for the object server and `#[zbus::interface]`.
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }
+zeroize = "1.9.1"
+
+[target.'cfg(target_env = "gnu")'.dependencies]
+# `mallopt`: a fixed mmap threshold for glibc's allocator (`main.rs`).
+libc = "0.2.191"
+
+[dev-dependencies]
+# The Ed25519 public key the fake agent sees, from the session's seed, and
+# the PKCS#8 encoding of the key that must never reach a log.
+ed25519-dalek = { version = "2.2.0", features = ["pkcs8"] }
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "time"] }
+# `AgentRoots::with_test_root` for the fake agent. Like velia-testkit for
+# velia-api, it turns the feature on in every workspace test and clippy run.
+velia-agent = { path = "../velia-agent", features = ["insecure-test-transport"] }
+# The in-memory `velia-helper` of `Config::for_tests` in every test build
+# of the workspace. Its key is `velia_daemon`, not `velia-daemon`: with
+# `velia-daemon`, `--features velia-daemon/<feature>` would name this
+# dev-dependency, which a `cargo build` never builds, and the binary would
+# silently miss the feature. (A different key such as
+# `velia-daemon-test-support` makes `cargo deny` fail: it expects the
+# library's name.) `tests/data_files.rs` keeps it so.
+velia_daemon = { package = "velia-daemon", path = ".", features = ["test-support"] }
+# Only its stable constants and rules, `nft::FWMARK` and `AppId`, which
+# `tests/protection.rs` checks against the daemon's: never its service.
+velia-helper = { path = "../velia-helper" }
+velia-testkit = { path = "../velia-testkit" }
+# Names the requests the fake Proton API records.
+wiremock = "0.6.5"
+# The public key of the WireGuard private key given to the tunnel.
+x25519-dalek = { version = "2.0.1", features = ["static_secrets"] }

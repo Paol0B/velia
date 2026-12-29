@@ -1,0 +1,6 @@
+# D-Bus activation of velia-daemon on the session bus, through systemd.
+# @bindir@ is replaced at install time.
+[D-BUS Service]
+Name=io.github.paol0b.Velia.Daemon1
+Exec=@bindir@/velia-daemon
+SystemdService=velia-daemon.service

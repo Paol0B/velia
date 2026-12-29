@@ -1,0 +1,39 @@
+[package]
+name = "velia-gtk"
+description = "Velia desktop client for GNOME (GTK 4 and libadwaita)"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+default-run = "velia-gtk"
+
+[[bin]]
+name = "velia-gtk"
+path = "src/main.rs"
+
+# The CAPTCHA window, a program of its own: only it loads WebKitGTK.
+[[bin]]
+name = "velia-gtk-captcha"
+path = "src/captcha_window.rs"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9.2", features = ["v1_10"] }
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_24"] }
+secrecy = "0.10.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["sync", "time"] }
+velia-captcha = { path = "../velia-captcha" }
+velia-client = { path = "../velia-client" }
+velia-core = { path = "../velia-core" }
+velia-dbus = { path = "../velia-dbus" }
+webkit = { package = "webkit6", version = "0.6.1", features = ["v2_52"] }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+velia-testkit = { path = "../velia-testkit" }
+
+[build-dependencies]
+glib-build-tools = "0.22.8"

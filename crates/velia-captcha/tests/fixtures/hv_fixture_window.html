@@ -1,0 +1,6 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture (window.postMessage route)</title>
+<script>
+  window.parent.postMessage({ type: "pm_captcha", token: "fixture-token", height: 400 }, "*");
+</script>

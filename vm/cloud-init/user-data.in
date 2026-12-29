@@ -1,0 +1,28 @@
+#cloud-config
+# @SSH_PUBKEY@ is replaced by create.sh with the dedicated public key.
+users:
+  - name: velia
+    gecos: Velia test user
+    groups: [wheel]
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: true
+    ssh_authorized_keys:
+      - @SSH_PUBKEY@
+write_files:
+  - path: /etc/sddm.conf.d/autologin.conf
+    permissions: '0644'
+    content: |
+      [Autologin]
+      User=velia
+      Session=plasma
+runcmd:
+  - [ bash, -c, "dnf -y group install kde-desktop-environment 2>&1 || { dnf group list --hidden; exit 1; }" ]
+  - [ dnf, -y, install, sddm, NetworkManager-wifi, wireguard-tools ]
+  - [ systemctl, set-default, graphical.target ]
+  # Fedora 45 KDE defaults to Plasma Login Manager and a first-run wizard: use SDDM and skip the wizard.
+  - [ bash, -c, "set -e; touch /etc/plasma-setup-done; systemctl disable plasmalogin.service; systemctl enable --force sddm.service; test \"$(systemctl is-enabled sddm.service)\" = enabled; touch /var/lib/velia-provisioned" ]
+power_state:
+  mode: reboot
+  message: Provisioning done, rebooting
+  timeout: 30

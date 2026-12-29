@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia human verification fixture</title>
+<!-- win-app's WebView2 receives the token through WebMessageReceived, which
+     fires when the top-level document calls window.chrome.webview.postMessage
+     with {type: "pm_captcha", token, height} (HumanVerificationOverlayView.xaml.cs,
+     CaptchaMessage.cs, CaptchaMessageType.cs). -->
+<script>
+  window.chrome.webview.postMessage({ type: "pm_captcha", token: "fixture-token", height: 400 });
+</script>

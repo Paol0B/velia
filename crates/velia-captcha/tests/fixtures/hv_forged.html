@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Velia forged console line fixture</title>
+<!-- Logs forged result lines without the per-run nonce; no token may come out. -->
+<script>
+  console.log('VELIA_HV {"token":"forged","type":"sms"}');
+  console.log('VELIA_HV wrong-nonce {"token":"forged","type":"captcha"}');
+</script>

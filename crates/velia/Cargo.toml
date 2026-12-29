@@ -1,0 +1,40 @@
+[package]
+name = "velia"
+description = "Velia desktop client (Kirigami GUI)"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# The headless QML tests: the `FakeControl` QML singleton, the Qt Quick Test
+# runner and the fake daemon of the test kit. Never in a normal build.
+qml-tests = ["dep:velia-testkit"]
+
+[dependencies]
+cxx = "1.0.176"
+cxx-qt = "=0.10.0"
+cxx-qt-lib = { version = "=0.10.0", features = ["qt_full"] }
+secrecy = "0.10.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+velia-captcha = { path = "../velia-captcha" }
+velia-client = { path = "../velia-client" }
+velia-core = { path = "../velia-core" }
+velia-dbus = { path = "../velia-dbus" }
+velia-testkit = { path = "../velia-testkit", optional = true }
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+velia-testkit = { path = "../velia-testkit" }
+
+[build-dependencies]
+cxx-qt-build = "=0.10.0"
+
+[[test]]
+name = "qml"
+harness = false
+required-features = ["qml-tests"]

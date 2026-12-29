@@ -1,0 +1,27 @@
+# Italian sample catalogue for the tests of velia::i18n. Not a translation.
+msgid ""
+msgstr ""
+"Project-Id-Version: velia-core sample\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Connect"
+msgstr "Connetti"
+
+msgid "Disconnect"
+msgstr ""
+
+msgctxt "menu"
+msgid "Open"
+msgstr "Apri (menu)"
+
+msgid "Open"
+msgstr "Apri"
+
+msgid "%1 server"
+msgid_plural "%1 servers"
+msgstr[0] "%1 server uno"
+msgstr[1] "%1 server molti"

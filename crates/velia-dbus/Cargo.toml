@@ -1,0 +1,23 @@
+[package]
+name = "velia-dbus"
+description = "The D-Bus contracts of Velia: Daemon1 of velia-daemon and Helper1 of velia-helper, with introspection data, client proxies, errors and values"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+ipnet = { version = "2.12.2", default-features = false, features = ["std"] }
+# The password of `Login`, in `client::password_pipe`.
+secrecy = "0.10.3"
+serde = { version = "1.0.229", features = ["derive"] }
+thiserror = "2.0.21"
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy"] }
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
+velia-core = { path = "../velia-core" }
+velia-testkit = { path = "../velia-testkit" }
+# A stub Helper1 object for the contract test.
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }

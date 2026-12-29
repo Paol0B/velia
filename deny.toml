@@ -1,0 +1,38 @@
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "Unicode-3.0",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "MPL-2.0",
+    "GPL-3.0-or-later",
+    "GPL-3.0-only",
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-git = ["https://github.com/ProtonMail/proton-crypto-rs"]
+
+# Advisories with no fix Velia can take today. Each one is checked again at
+# every dependency update; remove the entry once the fixed crate is reachable
+# (track pgp and proton-srp releases, RustCrypto/RSA#626, crypto-bigint >= 0.7.6).
+[advisories]
+ignore = [
+    # rsa 0.9.10, only through pgp. Velia uses pgp to verify the SRP modulus
+    # signature with Proton's Ed25519 key: no RSA key and no private-key
+    # operation, so the Marvin timing attack has nothing to observe. No
+    # patched rsa release exists.
+    { id = "RUSTSEC-2023-0071", reason = "no RSA private-key operation: pgp only verifies the SRP modulus with an Ed25519 key" },
+    # crypto-bigint 0.5.5, through pgp (public-key verification only) and
+    # proton-srp (the SRP client math). One SRP exchange per login, computed
+    # locally, gives a timing side channel nothing to average over. The fix
+    # is in 0.7.6, which pgp and proton-srp do not use yet.
+    { id = "RUSTSEC-2026-0387", reason = "single SRP exchange per login; pgp use is public-key verification only" },
+]

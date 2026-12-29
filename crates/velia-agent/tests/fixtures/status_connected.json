@@ -1,0 +1,20 @@
+{
+  "status": {
+    "state": "connected",
+    "features": {
+      "netshield-level": 2,
+      "split-tcp": true,
+      "bouncing": "0",
+      "randomized-nat": false,
+      "port-forwarding": false,
+      "jail": false,
+      "safe-mode": false
+    },
+    "client-device-ip": "203.0.113.159",
+    "connection-details": {
+      "device-ip": "203.0.113.159",
+      "device-country": "FR",
+      "server-ipv4": "198.51.100.16"
+    }
+  }
+}

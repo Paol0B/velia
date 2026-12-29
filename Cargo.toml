@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+# Everything but the test kit, so a plain `cargo build` never enables
+# velia-api's `insecure-test-transport`.
+default-members = [
+    "crates/velia",
+    "crates/velia-agent",
+    "crates/velia-api",
+    "crates/velia-captcha",
+    "crates/velia-cli",
+    "crates/velia-client",
+    "crates/velia-core",
+    "crates/velia-daemon",
+    "crates/velia-dbus",
+    "crates/velia-helper",
+    "crates/velia-net",
+    "crates/velia-probe",
+]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-or-later"
+version = "0.1.0"
+rust-version = "1.99"
+
+# Keep the build directory small: test binaries carry line tables for
+# backtraces, not full debug information.
+[profile.dev]
+debug = "line-tables-only"

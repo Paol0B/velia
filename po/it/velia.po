@@ -1,0 +1,146 @@
+# Italian translation of the Velia app (domain "velia").
+# Copyright (C) 2026 The Velia authors
+# This file is distributed under the same license as Velia: GPL-3.0-or-later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: velia 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-11-14 00:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: crates/velia/qml/map/MapPin.qml
+msgid "You are here"
+msgstr "Sei qui"
+
+#: crates/velia/qml/components/StatusHeader.qml
+msgid "Not protected"
+msgstr "Non protetto"
+
+#: crates/velia/qml/components/StatusHeader.qml
+msgid "Connected for %1"
+msgstr "Connesso da %1"
+
+#: crates/velia/qml/components/StatusHeader.qml
+msgid "Websites can see your real location"
+msgstr "I siti web possono vedere la tua posizione reale"
+
+#: crates/velia/qml/main/Home.qml
+msgid "Your IP %1 is visible"
+msgstr "Il tuo IP %1 è visibile"
+
+#: crates/velia/qml/main/Home.qml
+msgctxt "city, then the server"
+msgid "%1, server %2"
+msgstr "%1, server %2"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgid "Connect picks the fastest server near you. Or choose a country on the map."
+msgstr "Connetti sceglie il server più veloce vicino a te. Oppure scegli un paese sulla mappa."
+
+#: crates/velia/qml/main/Sidebar.qml
+msgctxt "keyboard shortcut of the search"
+msgid "Ctrl K"
+msgstr "Ctrl K"
+
+#: crates/velia/qml/components/ConnectionRowDelegate.qml
+msgid "Connected"
+msgstr "Connesso"
+
+#: crates/velia/qml/main/CountryPopover.qml
+#: crates/velia/qml/components/ConnectionRowDelegate.qml
+msgid "Connect to %1"
+msgstr "Connetti a %1"
+
+#: crates/velia/qml/main/CountryPopover.qml
+msgid "Switch to %1"
+msgstr "Passa a %1"
+
+#: crates/velia/qml/main/CountryPopover.qml
+msgid "Or choose a city"
+msgstr "Oppure scegli una città"
+
+#: crates/velia/qml/main/CountryPopover.qml
+msgid "%1 city"
+msgid_plural "%1 cities"
+msgstr[0] "%1 città"
+msgstr[1] "%1 città"
+
+#: crates/velia/qml/main/CountryPopover.qml
+#: crates/velia/qml/components/ConnectionRowDelegate.qml
+msgid "Requires a paid plan"
+msgstr "Richiede un piano a pagamento"
+
+#: crates/velia/qml/main/CountryPopover.qml
+#: crates/velia/qml/pages/MainPage.qml
+#: crates/velia/qml/compact/CompactView.qml
+msgid "Close"
+msgstr "Chiudi"
+
+#: crates/velia/qml/main/CountryPopover.qml
+#: crates/velia/qml/components/ConnectionRowDelegate.qml
+msgid "Under maintenance"
+msgstr "In manutenzione"
+
+#: crates/velia/qml/main/Sidebar.qml
+#: crates/velia/qml/main/SidebarRail.qml
+msgid "Main menu"
+msgstr "Menu principale"
+
+#: crates/velia/qml/pages/MainPage.qml
+msgid "Help"
+msgstr "Aiuto"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgid "Protocol"
+msgstr "Protocollo"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgid "Server load"
+msgstr "Carico del server"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgid "Speed"
+msgstr "Velocità"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgid "Your IP"
+msgstr "Il tuo IP"
+
+#: crates/velia/qml/main/Home.qml
+#: crates/velia/qml/compact/CompactView.qml
+msgid "The best server is picked for you."
+msgstr "Il server migliore viene scelto per te."
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgctxt "download and upload speed"
+msgid "↓ %1   ↑ %2"
+msgstr "↓ %1   ↑ %2"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgctxt "download speed"
+msgid "↓ %1"
+msgstr "↓ %1"
+
+#: crates/velia/qml/components/DetailsPanel.qml
+msgctxt "upload speed"
+msgid "↑ %1"
+msgstr "↑ %1"
+
+#: crates/velia/qml/components/ConnectionRowDelegate.qml
+msgid "Tor server"
+msgstr "Server Tor"
+
+#: crates/velia/qml/components/AboutContent.qml
+msgid "Source code"
+msgstr "Codice sorgente"
+
+#: crates/velia/qml/components/AboutContent.qml
+msgid "Report a problem"
+msgstr "Segnala un problema"

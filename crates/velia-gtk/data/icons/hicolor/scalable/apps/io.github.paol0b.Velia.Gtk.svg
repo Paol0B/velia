@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- The front edge, then the face above it. -->
+  <path d="M16 60a48 48 0 0 1 96 0v52a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8Z" fill="#1d7d50"/>
+  <path d="M16 60a48 48 0 0 1 96 0v44a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8Z" fill="#26a269"/>
+  <!-- The gate, with its own edge. -->
+  <path d="M30 100V60a34 34 0 0 1 68 0v40a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V60a20 20 0 0 0-40 0v40a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4Z" fill="#c0bfbc"/>
+  <path d="M30 96V60a34 34 0 0 1 68 0v36a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V60a20 20 0 0 0-40 0v36a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4Z" fill="#fff"/>
+  <!-- The way through. -->
+  <path d="M52 100V60a12 12 0 0 1 24 0v40a4 4 0 0 1-4 4H56a4 4 0 0 1-4-4Z" fill="#33d17a"/>
+  <path d="M52 96V60a12 12 0 0 1 24 0v36a4 4 0 0 1-4 4H56a4 4 0 0 1-4-4Z" fill="#8ff0a4"/>
+</svg>

@@ -1,0 +1,1471 @@
+{
+  "nftables": [
+    {
+      "add": {
+        "table": {
+          "family": "inet",
+          "name": "velia_ks"
+        }
+      }
+    },
+    {
+      "delete": {
+        "table": {
+          "family": "inet",
+          "name": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "table": {
+          "family": "ip6",
+          "name": "velia_ks_ipv6"
+        }
+      }
+    },
+    {
+      "delete": {
+        "table": {
+          "family": "ip6",
+          "name": "velia_ks_ipv6"
+        }
+      }
+    },
+    {
+      "add": {
+        "table": {
+          "family": "inet",
+          "name": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "chain": {
+          "family": "inet",
+          "hook": "output",
+          "name": "output",
+          "policy": "drop",
+          "prio": 0,
+          "table": "velia_ks",
+          "type": "filter"
+        }
+      }
+    },
+    {
+      "add": {
+        "chain": {
+          "family": "inet",
+          "hook": "input",
+          "name": "input",
+          "policy": "drop",
+          "prio": 0,
+          "table": "velia_ks",
+          "type": "filter"
+        }
+      }
+    },
+    {
+      "add": {
+        "chain": {
+          "family": "inet",
+          "hook": "forward",
+          "name": "forward",
+          "policy": "drop",
+          "prio": 0,
+          "table": "velia_ks",
+          "type": "filter"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "oifname"
+                  }
+                },
+                "op": "==",
+                "right": "lo"
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "op": "in",
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "ct": {
+                    "key": "direction"
+                  }
+                },
+                "op": "==",
+                "right": "reply"
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "ff02::2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-router-solicit"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "ff02::1:ff00:0",
+                    "len": 104
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-neighbor-solicit"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-neighbor-solicit"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-neighbor-advert"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "nfproto"
+                  }
+                },
+                "op": "==",
+                "right": "ipv4"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "sport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 68
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 67
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "sport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 546
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "ff02::1:2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 547
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "sport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 546
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "ff05::1:3"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 547
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "oif"
+                  }
+                },
+                "op": "==",
+                "right": 7
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip"
+                  }
+                },
+                "op": "==",
+                "right": "198.18.77.2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    51820
+                  ]
+                }
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip"
+                  }
+                },
+                "op": "==",
+                "right": "198.18.77.2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "tcp"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    443
+                  ]
+                }
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "2001:db8:5645:77::2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    51820
+                  ]
+                }
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "2001:db8:5645:77::2"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "tcp"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    443
+                  ]
+                }
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "l4proto"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    "tcp",
+                    "udp"
+                  ]
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "th"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    53,
+                    853
+                  ]
+                }
+              }
+            },
+            {
+              "reject": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "l4proto"
+                  }
+                },
+                "op": "==",
+                "right": "tcp"
+              }
+            },
+            {
+              "reject": {
+                "type": "tcp reset"
+              }
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "output",
+          "expr": [
+            {
+              "reject": {
+                "expr": "no-route",
+                "type": "icmpx"
+              }
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "op": "==",
+                "right": "lo"
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "iif"
+                  }
+                },
+                "op": "!=",
+                "right": 7
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip"
+                  }
+                },
+                "op": "==",
+                "right": "10.2.0.2"
+              }
+            },
+            {
+              "drop": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "iif"
+                  }
+                },
+                "op": "!=",
+                "right": 7
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": "2a07:b944::2:2"
+              }
+            },
+            {
+              "drop": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "op": "in",
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-router-advert"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-redirect"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-neighbor-solicit"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "type",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": "nd-neighbor-advert"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "code",
+                    "protocol": "icmpv6"
+                  }
+                },
+                "op": "==",
+                "right": 0
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "nfproto"
+                  }
+                },
+                "op": "==",
+                "right": "ipv4"
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "sport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 67
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 68
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "saddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "sport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 547
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "daddr",
+                    "protocol": "ip6"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "prefix": {
+                    "addr": "fe80::",
+                    "len": 10
+                  }
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "udp"
+                  }
+                },
+                "op": "==",
+                "right": 546
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "input",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "iif"
+                  }
+                },
+                "op": "==",
+                "right": 7
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "forward",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "iif"
+                  }
+                },
+                "op": "==",
+                "right": 7
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "op": "in",
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "ct": {
+                    "key": "direction"
+                  }
+                },
+                "op": "==",
+                "right": "reply"
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "forward",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "oif"
+                  }
+                },
+                "op": "==",
+                "right": 7
+              }
+            },
+            {
+              "accept": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "forward",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "l4proto"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    "tcp",
+                    "udp"
+                  ]
+                }
+              }
+            },
+            {
+              "match": {
+                "left": {
+                  "payload": {
+                    "field": "dport",
+                    "protocol": "th"
+                  }
+                },
+                "op": "==",
+                "right": {
+                  "set": [
+                    53,
+                    853
+                  ]
+                }
+              }
+            },
+            {
+              "reject": null
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "forward",
+          "expr": [
+            {
+              "match": {
+                "left": {
+                  "meta": {
+                    "key": "l4proto"
+                  }
+                },
+                "op": "==",
+                "right": "tcp"
+              }
+            },
+            {
+              "reject": {
+                "type": "tcp reset"
+              }
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    },
+    {
+      "add": {
+        "rule": {
+          "chain": "forward",
+          "expr": [
+            {
+              "reject": {
+                "expr": "no-route",
+                "type": "icmpx"
+              }
+            }
+          ],
+          "family": "inet",
+          "table": "velia_ks"
+        }
+      }
+    }
+  ]
+}

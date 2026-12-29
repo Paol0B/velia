@@ -1,0 +1,4617 @@
+# Compendium of the Italian texts of ProtonVPN win-app (translations by Proton AG).
+# Origin: src/Client/Localization/ProtonVPN.Client.Localization/Strings/{en-US,it-IT}/Resources.resw,
+# commit bd8380fe92c2b07f07ee6e48858307f12780fcb9. msgctxt is the win-app key; placeholders {0}, {1}... are %1, %2... .
+# Licence: GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: win-app compendium\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: ProtonVPN win-app\n"
+"Language-Team: Italian\n"
+"PO-Revision-Date: 2026-11-13 00:00+0000\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "Common_Actions_Add"
+msgid "Add"
+msgstr "Aggiungi"
+
+msgctxt "Common_Actions_Back"
+msgid "Back"
+msgstr "Indietro"
+
+msgctxt "Common_Actions_Cancel"
+msgid "Cancel"
+msgstr "Annulla"
+
+msgctxt "Common_Actions_Close"
+msgid "Close"
+msgstr "Chiudi"
+
+msgctxt "Common_Actions_Connect"
+msgid "Connect"
+msgstr "Connetti"
+
+msgctxt "Common_Actions_Disconnect"
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+msgctxt "Common_Actions_Remove"
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgctxt "Common_Actions_Save"
+msgid "Save"
+msgstr "Salva"
+
+msgctxt "Common_Actions_Edit"
+msgid "Edit"
+msgstr "Modifica"
+
+msgctxt "Common_Actions_Duplicate"
+msgid "Duplicate"
+msgstr "Duplica"
+
+msgctxt "Common_Actions_Delete"
+msgid "Delete"
+msgstr "Elimina"
+
+msgctxt "Common_Actions_Upgrade"
+msgid "Upgrade"
+msgstr "Effettua l'upgrade"
+
+msgctxt "Common_Actions_Change"
+msgid "Change"
+msgstr "Modifica"
+
+msgctxt "Common_Actions_Reconnect"
+msgid "Reconnect"
+msgstr "Riconnetti"
+
+msgctxt "Common_Actions_Enable"
+msgid "Enable"
+msgstr "Abilita"
+
+msgctxt "Common_Actions_MoveUp"
+msgid "Move Up"
+msgstr "Sposta in alto"
+
+msgctxt "Common_Actions_MoveDown"
+msgid "Move Down"
+msgstr "Sposta in basso"
+
+msgctxt "Common_Links_LearnMore"
+msgid "Learn more"
+msgstr "Scopri di più"
+
+msgctxt "Common_Message_AppNotFound"
+msgid "Application not found"
+msgstr "Applicazione non trovata"
+
+msgctxt "Common_States_Off"
+msgid "Off"
+msgstr "Non attivo"
+
+msgctxt "Common_States_On"
+msgid "On"
+msgstr "Attivo"
+
+msgctxt "Common_Tags_Recommended"
+msgid "Recommended"
+msgstr "Consigliato"
+
+msgctxt "Common_Tags_New"
+msgid "NEW"
+msgstr "NOVITÀ"
+
+msgctxt "Common_Tags_Beta"
+msgid "BETA"
+msgstr "BETA"
+
+msgctxt "Connection_Via_SecureCore"
+msgid "via %1"
+msgstr "tramite %1"
+
+msgctxt "Country_Fastest"
+msgid "Fastest country"
+msgstr "Paese più veloce"
+
+msgctxt "Country_Fastest_ExcludingMyCountry"
+msgid "Fastest (excluding my country)"
+msgstr "Il più veloce (escluso il mio Paese)"
+
+msgctxt "Country_Random"
+msgid "Random country"
+msgstr "Paese casuale"
+
+msgctxt "Country_Random_ExcludingMyCountry"
+msgid "Random (excluding my country)"
+msgstr "Casuale (escluso il mio Paese)"
+
+msgctxt "Gateway_Fastest"
+msgid "Fastest gateway"
+msgstr "Gateway più veloce"
+
+msgctxt "Gateway_Random"
+msgid "Random gateway"
+msgstr "Gateway casuale"
+
+msgctxt "State_Fastest"
+msgid "Fastest state"
+msgstr "Server più veloce"
+
+msgctxt "State_Random"
+msgid "Random state"
+msgstr "Stato casuale"
+
+msgctxt "City_Fastest"
+msgid "Fastest city"
+msgstr "classifica reale"
+
+msgctxt "City_Random"
+msgid "Random city"
+msgstr "classifica casuale"
+
+msgctxt "Server_Fastest"
+msgid "Fastest server"
+msgstr "Server più veloce"
+
+msgctxt "Server_Random"
+msgid "Random server"
+msgstr "Server casuale"
+
+msgctxt "Profiles_Page_Title"
+msgid "Profiles"
+msgstr "Profili"
+
+msgctxt "Profiles_Page_Description"
+msgid "Configure your own VPN settings and connect in one click"
+msgstr "Configura le tue impostazioni VPN e connettiti con un clic"
+
+msgctxt "Profiles_Default_Streaming"
+msgid "Streaming US"
+msgstr "Streaming US"
+
+msgctxt "Profiles_Default_Gaming"
+msgid "Gaming"
+msgstr "Gaming"
+
+msgctxt "Profiles_Default_P2P"
+msgid "P2P"
+msgstr "P2P"
+
+msgctxt "Profiles_Default_RandomConnection"
+msgid "Random connection"
+msgstr "Connessione casuale"
+
+msgctxt "Profiles_Default_MaxSecurity"
+msgid "Max security"
+msgstr "Massima sicurezza"
+
+msgctxt "Profiles_Default_WorkSchool"
+msgid "Work/School"
+msgstr "Lavoro/Scuola"
+
+msgctxt "Profile_CustomSettings_Header"
+msgid "Add custom settings"
+msgstr "Aggiungi impostazioni personalizzate"
+
+msgctxt "Profile_CustomSettings_Description"
+msgid "Profile settings will override your VPN settings when connected."
+msgstr "Una volta effettuata la connessione, le impostazioni del profilo sovrascriveranno quelle della VPN."
+
+msgctxt "Profile_CustomSettings_Show"
+msgid "Show settings"
+msgstr "Mostra impostazioni"
+
+msgctxt "Profile_CustomSettings_Hide"
+msgid "Hide settings"
+msgstr "Nascondi impostazioni"
+
+msgctxt "Profile_Options_Header"
+msgid "Connect and Go"
+msgstr "Connettiti e Vai"
+
+msgctxt "Profile_Options_Description"
+msgid "Automatically open a website or an app of your choice when you connect to this profile."
+msgstr "Apri automaticamente un sito web specifico quando ti connetti a questo profilo."
+
+msgctxt "Profile_Options_ConnectAndGo_Website"
+msgid "Open a website"
+msgstr "Apri un sito web"
+
+msgctxt "Profile_Options_ConnectAndGo_Application"
+msgid "Open an app"
+msgstr "Apri un'app"
+
+msgctxt "Profile_Options_Url"
+msgid "Website URL"
+msgstr "URL del sito web"
+
+msgctxt "Profile_Options_Url_Error"
+msgid "Enter a valid URL"
+msgstr "Inserisci un URL valido"
+
+msgctxt "Profile_Options_Application"
+msgid "App"
+msgstr "App"
+
+msgctxt "Profile_Options_Application_Select"
+msgid "Select an app"
+msgstr "Seleziona un'app"
+
+msgctxt "Profile_Options_ConnectAndGo_PrivateBrowsingMode"
+msgid "Use private browsing mode"
+msgstr "Usa la modalità di navigazione privata"
+
+msgctxt "Country_val_AD"
+msgid "Andorra"
+msgstr "Andorra"
+
+msgctxt "Country_val_AE"
+msgid "United Arab Emirates"
+msgstr "Emirati Arabi Uniti"
+
+msgctxt "Country_val_AF"
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+msgctxt "Country_val_AG"
+msgid "Antigua and Barbuda"
+msgstr "Antigua e Barbuda"
+
+msgctxt "Country_val_AI"
+msgid "Anguilla"
+msgstr "Anguilla"
+
+msgctxt "Country_val_AL"
+msgid "Albania"
+msgstr "Albania"
+
+msgctxt "Country_val_AM"
+msgid "Armenia"
+msgstr "Armenia"
+
+msgctxt "Country_val_AO"
+msgid "Angola"
+msgstr "Angola"
+
+msgctxt "Country_val_AQ"
+msgid "Antarctica"
+msgstr "Antartide"
+
+msgctxt "Country_val_AR"
+msgid "Argentina"
+msgstr "Argentina"
+
+msgctxt "Country_val_AS"
+msgid "American Samoa"
+msgstr "Samoa Americane"
+
+msgctxt "Country_val_AT"
+msgid "Austria"
+msgstr "Austria"
+
+msgctxt "Country_val_AU"
+msgid "Australia"
+msgstr "Australia"
+
+msgctxt "Country_val_AW"
+msgid "Aruba"
+msgstr "Aruba"
+
+msgctxt "Country_val_AX"
+msgid "Aland Islands"
+msgstr "Isole Åland"
+
+msgctxt "Country_val_AZ"
+msgid "Azerbaijan"
+msgstr "Azerbaigian"
+
+msgctxt "Country_val_BA"
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia ed Erzegovina"
+
+msgctxt "Country_val_BB"
+msgid "Barbados"
+msgstr "Barbados"
+
+msgctxt "Country_val_BD"
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+msgctxt "Country_val_BE"
+msgid "Belgium"
+msgstr "Belgio"
+
+msgctxt "Country_val_BF"
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+msgctxt "Country_val_BG"
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+msgctxt "Country_val_BH"
+msgid "Bahrain"
+msgstr "Bahrein"
+
+msgctxt "Country_val_BI"
+msgid "Burundi"
+msgstr "Burundi"
+
+msgctxt "Country_val_BJ"
+msgid "Benin"
+msgstr "Benin"
+
+msgctxt "Country_val_BL"
+msgid "Saint Barthélemy"
+msgstr "Saint Barthélemy"
+
+msgctxt "Country_val_BM"
+msgid "Bermuda"
+msgstr "Bermuda"
+
+msgctxt "Country_val_BN"
+msgid "Brunei Darussalam"
+msgstr "Sultanato del Brunei"
+
+msgctxt "Country_val_BO"
+msgid "Bolivia"
+msgstr "Bolivia"
+
+msgctxt "Country_val_BQ"
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius e Saba"
+
+msgctxt "Country_val_BR"
+msgid "Brazil"
+msgstr "Brasile"
+
+msgctxt "Country_val_BS"
+msgid "Bahamas"
+msgstr "Bahamas"
+
+msgctxt "Country_val_BT"
+msgid "Bhutan"
+msgstr "Bhutan"
+
+msgctxt "Country_val_BV"
+msgid "Bouvet Island"
+msgstr "Isola di Bouvet"
+
+msgctxt "Country_val_BW"
+msgid "Botswana"
+msgstr "Botswana"
+
+msgctxt "Country_val_BY"
+msgid "Belarus"
+msgstr "Bielorussia"
+
+msgctxt "Country_val_BZ"
+msgid "Belize"
+msgstr "Belize"
+
+msgctxt "Country_val_CA"
+msgid "Canada"
+msgstr "Canada"
+
+msgctxt "Country_val_CC"
+msgid "Cocos (Keeling) Islands"
+msgstr "Isole Cocos (Keeling)"
+
+msgctxt "Country_val_CD"
+msgid "Congo (Democratic Republic of the)"
+msgstr "Congo (Repubblica democratica del)"
+
+msgctxt "Country_val_CF"
+msgid "Central African Republic"
+msgstr "Repubblica Centrafricana"
+
+msgctxt "Country_val_CG"
+msgid "Congo"
+msgstr "Congo"
+
+msgctxt "Country_val_CH"
+msgid "Switzerland"
+msgstr "Svizzera"
+
+msgctxt "Country_val_CI"
+msgid "Côte d'Ivoire"
+msgstr "Costa d'Avorio"
+
+msgctxt "Country_val_CK"
+msgid "Cook Islands"
+msgstr "Isole Cook"
+
+msgctxt "Country_val_CL"
+msgid "Chile"
+msgstr "Cile"
+
+msgctxt "Country_val_CM"
+msgid "Cameroon"
+msgstr "Camerun"
+
+msgctxt "Country_val_CN"
+msgid "China"
+msgstr "Cina"
+
+msgctxt "Country_val_CO"
+msgid "Colombia"
+msgstr "Colombia"
+
+msgctxt "Country_val_CR"
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+msgctxt "Country_val_CU"
+msgid "Cuba"
+msgstr "Cuba"
+
+msgctxt "Country_val_CV"
+msgid "Cape Verde"
+msgstr "Capo Verde"
+
+msgctxt "Country_val_CW"
+msgid "Curaçao"
+msgstr "Curaçao"
+
+msgctxt "Country_val_CX"
+msgid "Christmas Island"
+msgstr "Isola di Natale"
+
+msgctxt "Country_val_CY"
+msgid "Cyprus"
+msgstr "Cipro"
+
+msgctxt "Country_val_CZ"
+msgid "Czechia"
+msgstr "Cechia"
+
+msgctxt "Country_val_DE"
+msgid "Germany"
+msgstr "Germania"
+
+msgctxt "Country_val_DJ"
+msgid "Djibouti"
+msgstr "Gibuti"
+
+msgctxt "Country_val_DK"
+msgid "Denmark"
+msgstr "Danimarca"
+
+msgctxt "Country_val_DM"
+msgid "Dominica"
+msgstr "Dominica"
+
+msgctxt "Country_val_DO"
+msgid "Dominican Republic"
+msgstr "Repubblica Dominicana"
+
+msgctxt "Country_val_DZ"
+msgid "Algeria"
+msgstr "Algeria"
+
+msgctxt "Country_val_EC"
+msgid "Ecuador"
+msgstr "Ecuador"
+
+msgctxt "Country_val_EE"
+msgid "Estonia"
+msgstr "Estonia"
+
+msgctxt "Country_val_EG"
+msgid "Egypt"
+msgstr "Egitto"
+
+msgctxt "Country_val_EH"
+msgid "Western Sahara"
+msgstr "Sahara Occidentale"
+
+msgctxt "Country_val_ER"
+msgid "Eritrea"
+msgstr "Eritrea"
+
+msgctxt "Country_val_ES"
+msgid "Spain"
+msgstr "Spagna"
+
+msgctxt "Country_val_ET"
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgctxt "Country_val_FI"
+msgid "Finland"
+msgstr "Finlandia"
+
+msgctxt "Country_val_FJ"
+msgid "Fiji"
+msgstr "Fiji"
+
+msgctxt "Country_val_FK"
+msgid "Falkland Islands (Malvinas)"
+msgstr "Isole Falkland (Malvine)"
+
+msgctxt "Country_val_FM"
+msgid "Micronesia"
+msgstr "Micronesia"
+
+msgctxt "Country_val_FO"
+msgid "Faroe Islands"
+msgstr "Isole Faroe"
+
+msgctxt "Country_val_FR"
+msgid "France"
+msgstr "Francia"
+
+msgctxt "Country_val_GA"
+msgid "Gabon"
+msgstr "Gabon"
+
+msgctxt "Country_val_GB"
+msgid "United Kingdom"
+msgstr "Regno Unito"
+
+msgctxt "Country_val_GD"
+msgid "Grenada"
+msgstr "Grenada"
+
+msgctxt "Country_val_GE"
+msgid "Georgia"
+msgstr "Georgia"
+
+msgctxt "Country_val_GF"
+msgid "French Guiana"
+msgstr "Guiana Francese"
+
+msgctxt "Country_val_GG"
+msgid "Guernsey"
+msgstr "Guernsey"
+
+msgctxt "Country_val_GH"
+msgid "Ghana"
+msgstr "Ghana"
+
+msgctxt "Country_val_GI"
+msgid "Gibraltar"
+msgstr "Gibilterra"
+
+msgctxt "Country_val_GL"
+msgid "Greenland"
+msgstr "Groenlandia"
+
+msgctxt "Country_val_GM"
+msgid "Gambia"
+msgstr "Gambia"
+
+msgctxt "Country_val_GN"
+msgid "Guinea"
+msgstr "Guinea"
+
+msgctxt "Country_val_GP"
+msgid "Guadeloupe"
+msgstr "Guadalupa"
+
+msgctxt "Country_val_GQ"
+msgid "Equatorial Guinea"
+msgstr "Guinea Equatoriale"
+
+msgctxt "Country_val_GR"
+msgid "Greece"
+msgstr "Grecia"
+
+msgctxt "Country_val_GS"
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Georgia del Sud e Isole Sandwich Australi"
+
+msgctxt "Country_val_GT"
+msgid "Guatemala"
+msgstr "Guatemala"
+
+msgctxt "Country_val_GU"
+msgid "Guam"
+msgstr "Guam"
+
+msgctxt "Country_val_GW"
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+msgctxt "Country_val_GY"
+msgid "Guyana"
+msgstr "Guyana"
+
+msgctxt "Country_val_HK"
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+msgctxt "Country_val_HM"
+msgid "Heard Island and McDonald Islands"
+msgstr "Isola Heard e Isole McDonald"
+
+msgctxt "Country_val_HN"
+msgid "Honduras"
+msgstr "Honduras"
+
+msgctxt "Country_val_HR"
+msgid "Croatia"
+msgstr "Croazia"
+
+msgctxt "Country_val_HT"
+msgid "Haiti"
+msgstr "Haiti"
+
+msgctxt "Country_val_HU"
+msgid "Hungary"
+msgstr "Ungheria"
+
+msgctxt "Country_val_ID"
+msgid "Indonesia"
+msgstr "Indonesia"
+
+msgctxt "Country_val_IE"
+msgid "Ireland"
+msgstr "Irlanda"
+
+msgctxt "Country_val_IL"
+msgid "Israel"
+msgstr "Israele"
+
+msgctxt "Country_val_IM"
+msgid "Isle of Man"
+msgstr "Isola di Man"
+
+msgctxt "Country_val_IN"
+msgid "India"
+msgstr "India"
+
+msgctxt "Country_val_IO"
+msgid "British Indian Ocean Territory"
+msgstr "Territori Britannici dell'Oceano Indiano"
+
+msgctxt "Country_val_IQ"
+msgid "Iraq"
+msgstr "Iraq"
+
+msgctxt "Country_val_IR"
+msgid "Iran"
+msgstr "Iran"
+
+msgctxt "Country_val_IS"
+msgid "Iceland"
+msgstr "Islanda"
+
+msgctxt "Country_val_IT"
+msgid "Italy"
+msgstr "Italia"
+
+msgctxt "Country_val_JE"
+msgid "Jersey"
+msgstr "Jersey"
+
+msgctxt "Country_val_JM"
+msgid "Jamaica"
+msgstr "Giamaica"
+
+msgctxt "Country_val_JO"
+msgid "Jordan"
+msgstr "Giordania"
+
+msgctxt "Country_val_JP"
+msgid "Japan"
+msgstr "Giappone"
+
+msgctxt "Country_val_KE"
+msgid "Kenya"
+msgstr "Kenya"
+
+msgctxt "Country_val_KG"
+msgid "Kyrgyzstan"
+msgstr "Kirghizistan"
+
+msgctxt "Country_val_KH"
+msgid "Cambodia"
+msgstr "Cambogia"
+
+msgctxt "Country_val_KI"
+msgid "Kiribati"
+msgstr "Kiribati"
+
+msgctxt "Country_val_KM"
+msgid "Comoros"
+msgstr "Comore"
+
+msgctxt "Country_val_KN"
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts e Nevis"
+
+msgctxt "Country_val_KP"
+msgid "North Korea"
+msgstr "Corea del Nord"
+
+msgctxt "Country_val_KR"
+msgid "South Korea"
+msgstr "Corea del Sud"
+
+msgctxt "Country_val_KW"
+msgid "Kuwait"
+msgstr "Kuwait"
+
+msgctxt "Country_val_KY"
+msgid "Cayman Islands"
+msgstr "Isole Caiman"
+
+msgctxt "Country_val_KZ"
+msgid "Kazakhstan"
+msgstr "Kazakistan"
+
+msgctxt "Country_val_LA"
+msgid "Laos"
+msgstr "Laos"
+
+msgctxt "Country_val_LB"
+msgid "Lebanon"
+msgstr "Libano"
+
+msgctxt "Country_val_LC"
+msgid "Saint Lucia"
+msgstr "Santa Lucia"
+
+msgctxt "Country_val_LI"
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+msgctxt "Country_val_LK"
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+msgctxt "Country_val_LR"
+msgid "Liberia"
+msgstr "Liberia"
+
+msgctxt "Country_val_LS"
+msgid "Lesotho"
+msgstr "Lesoto"
+
+msgctxt "Country_val_LT"
+msgid "Lithuania"
+msgstr "Lituania"
+
+msgctxt "Country_val_LU"
+msgid "Luxembourg"
+msgstr "Lussemburgo"
+
+msgctxt "Country_val_LV"
+msgid "Latvia"
+msgstr "Lettonia"
+
+msgctxt "Country_val_LY"
+msgid "Libya"
+msgstr "Libia"
+
+msgctxt "Country_val_MA"
+msgid "Morocco"
+msgstr "Marocco"
+
+msgctxt "Country_val_MC"
+msgid "Monaco"
+msgstr "Monaco"
+
+msgctxt "Country_val_MD"
+msgid "Moldova"
+msgstr "Moldavia"
+
+msgctxt "Country_val_ME"
+msgid "Montenegro"
+msgstr "Montenegro"
+
+msgctxt "Country_val_MF"
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (parte francese)"
+
+msgctxt "Country_val_MG"
+msgid "Madagascar"
+msgstr "Madagascar"
+
+msgctxt "Country_val_MH"
+msgid "Marshall Islands"
+msgstr "Isole Marshall"
+
+msgctxt "Country_val_MK"
+msgid "Macedonia"
+msgstr "Macedonia"
+
+msgctxt "Country_val_ML"
+msgid "Mali"
+msgstr "Mali"
+
+msgctxt "Country_val_MM"
+msgid "Myanmar"
+msgstr "Myanmar"
+
+msgctxt "Country_val_MN"
+msgid "Mongolia"
+msgstr "Mongolia"
+
+msgctxt "Country_val_MO"
+msgid "Macao"
+msgstr "Macao"
+
+msgctxt "Country_val_MP"
+msgid "Northern Mariana Islands"
+msgstr "Isole Marianne Settentrionali"
+
+msgctxt "Country_val_MQ"
+msgid "Martinique"
+msgstr "Martinica"
+
+msgctxt "Country_val_MR"
+msgid "Mauritania"
+msgstr "Mauritania"
+
+msgctxt "Country_val_MS"
+msgid "Montserrat"
+msgstr "Montserrat"
+
+msgctxt "Country_val_MT"
+msgid "Malta"
+msgstr "Malta"
+
+msgctxt "Country_val_MU"
+msgid "Mauritius"
+msgstr "Mauritius"
+
+msgctxt "Country_val_MV"
+msgid "Maldives"
+msgstr "Maldive"
+
+msgctxt "Country_val_MW"
+msgid "Malawi"
+msgstr "Malawi"
+
+msgctxt "Country_val_MX"
+msgid "Mexico"
+msgstr "Messico"
+
+msgctxt "Country_val_MY"
+msgid "Malaysia"
+msgstr "Malesia"
+
+msgctxt "Country_val_MZ"
+msgid "Mozambique"
+msgstr "Mozambico"
+
+msgctxt "Country_val_NA"
+msgid "Namibia"
+msgstr "Namibia"
+
+msgctxt "Country_val_NC"
+msgid "New Caledonia"
+msgstr "Nuova Caledonia"
+
+msgctxt "Country_val_NE"
+msgid "Niger"
+msgstr "Niger"
+
+msgctxt "Country_val_NF"
+msgid "Norfolk Island"
+msgstr "Isola Norfolk"
+
+msgctxt "Country_val_NG"
+msgid "Nigeria"
+msgstr "Nigeria"
+
+msgctxt "Country_val_NI"
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+msgctxt "Country_val_NL"
+msgid "Netherlands"
+msgstr "Paesi Bassi"
+
+msgctxt "Country_val_NO"
+msgid "Norway"
+msgstr "Norvegia"
+
+msgctxt "Country_val_NP"
+msgid "Nepal"
+msgstr "Nepal"
+
+msgctxt "Country_val_NR"
+msgid "Nauru"
+msgstr "Nauru"
+
+msgctxt "Country_val_NU"
+msgid "Niue"
+msgstr "Niue"
+
+msgctxt "Country_val_NZ"
+msgid "New Zealand"
+msgstr "Nuova Zelanda"
+
+msgctxt "Country_val_OM"
+msgid "Oman"
+msgstr "Oman"
+
+msgctxt "Country_val_PA"
+msgid "Panama"
+msgstr "Panama"
+
+msgctxt "Country_val_PE"
+msgid "Peru"
+msgstr "Perù"
+
+msgctxt "Country_val_PF"
+msgid "French Polynesia"
+msgstr "Polinesia Francese"
+
+msgctxt "Country_val_PG"
+msgid "Papua New Guinea"
+msgstr "Papua Nuova Guinea"
+
+msgctxt "Country_val_PH"
+msgid "Philippines"
+msgstr "Filippine"
+
+msgctxt "Country_val_PK"
+msgid "Pakistan"
+msgstr "Pakistan"
+
+msgctxt "Country_val_PL"
+msgid "Poland"
+msgstr "Polonia"
+
+msgctxt "Country_val_PM"
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre e Miquelon"
+
+msgctxt "Country_val_PN"
+msgid "Pitcairn"
+msgstr "Isole Pitcairn"
+
+msgctxt "Country_val_PR"
+msgid "Puerto Rico"
+msgstr "Porto Rico"
+
+msgctxt "Country_val_PS"
+msgid "Palestine"
+msgstr "Palestina"
+
+msgctxt "Country_val_PT"
+msgid "Portugal"
+msgstr "Portogallo"
+
+msgctxt "Country_val_PW"
+msgid "Palau"
+msgstr "Palau"
+
+msgctxt "Country_val_PY"
+msgid "Paraguay"
+msgstr "Paraguai"
+
+msgctxt "Country_val_QA"
+msgid "Qatar"
+msgstr "Qatar"
+
+msgctxt "Country_val_RE"
+msgid "Réunion"
+msgstr "Riunione"
+
+msgctxt "Country_val_RO"
+msgid "Romania"
+msgstr "Romania"
+
+msgctxt "Country_val_RS"
+msgid "Serbia"
+msgstr "Serbia"
+
+msgctxt "Country_val_RU"
+msgid "Russia"
+msgstr "Russia"
+
+msgctxt "Country_val_RW"
+msgid "Rwanda"
+msgstr "Ruanda"
+
+msgctxt "Country_val_SA"
+msgid "Saudi Arabia"
+msgstr "Arabia Saudita"
+
+msgctxt "Country_val_SB"
+msgid "Solomon Islands"
+msgstr "Isole Salomone"
+
+msgctxt "Country_val_SC"
+msgid "Seychelles"
+msgstr "Seychelles"
+
+msgctxt "Country_val_SD"
+msgid "Sudan"
+msgstr "Sudan"
+
+msgctxt "Country_val_SE"
+msgid "Sweden"
+msgstr "Svezia"
+
+msgctxt "Country_val_SG"
+msgid "Singapore"
+msgstr "Singapore"
+
+msgctxt "Country_val_SH"
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "Sant'Elena, Ascensione e Tristan da Cunha"
+
+msgctxt "Country_val_SI"
+msgid "Slovenia"
+msgstr "Slovenia"
+
+msgctxt "Country_val_SJ"
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard e Jan Mayen"
+
+msgctxt "Country_val_SK"
+msgid "Slovakia"
+msgstr "Slovacchia"
+
+msgctxt "Country_val_SL"
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+msgctxt "Country_val_SM"
+msgid "San Marino"
+msgstr "San Marino"
+
+msgctxt "Country_val_SN"
+msgid "Senegal"
+msgstr "Senegal"
+
+msgctxt "Country_val_SO"
+msgid "Somalia"
+msgstr "Somalia"
+
+msgctxt "Country_val_SR"
+msgid "Suriname"
+msgstr "Suriname"
+
+msgctxt "Country_val_SS"
+msgid "South Sudan"
+msgstr "Sudan Del Sud"
+
+msgctxt "Country_val_ST"
+msgid "Sao Tome and Principe"
+msgstr "São Tomé e Príncipe"
+
+msgctxt "Country_val_SV"
+msgid "El Salvador"
+msgstr "El Salvador"
+
+msgctxt "Country_val_SX"
+msgid "Sint Maarten (Dutch part)"
+msgstr "Sint Maarten"
+
+msgctxt "Country_val_SY"
+msgid "Syrian Arab Republic"
+msgstr "Siria"
+
+msgctxt "Country_val_SZ"
+msgid "Eswatini"
+msgstr "Eswatini"
+
+msgctxt "Country_val_TC"
+msgid "Turks and Caicos Islands"
+msgstr "Isole Turks e Caicos"
+
+msgctxt "Country_val_TD"
+msgid "Chad"
+msgstr "Ciad"
+
+msgctxt "Country_val_TF"
+msgid "French Southern Territories"
+msgstr "Terre Australi e Antartiche Francesi"
+
+msgctxt "Country_val_TG"
+msgid "Togo"
+msgstr "Togo"
+
+msgctxt "Country_val_TH"
+msgid "Thailand"
+msgstr "Thailandia"
+
+msgctxt "Country_val_TJ"
+msgid "Tajikistan"
+msgstr "Tagikistan"
+
+msgctxt "Country_val_TK"
+msgid "Tokelau"
+msgstr "Tokelau"
+
+msgctxt "Country_val_TL"
+msgid "Timor-Leste"
+msgstr "Timor Est"
+
+msgctxt "Country_val_TM"
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+msgctxt "Country_val_TN"
+msgid "Tunisia"
+msgstr "Tunisia"
+
+msgctxt "Country_val_TO"
+msgid "Tonga"
+msgstr "Tonga"
+
+msgctxt "Country_val_TR"
+msgid "Türkiye"
+msgstr "Turchia"
+
+msgctxt "Country_val_TT"
+msgid "Trinidad and Tobago"
+msgstr "Trinidad e Tobago"
+
+msgctxt "Country_val_TV"
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+msgctxt "Country_val_TW"
+msgid "Taiwan"
+msgstr "Taiwan"
+
+msgctxt "Country_val_TZ"
+msgid "Tanzania"
+msgstr "Tanzania"
+
+msgctxt "Country_val_UA"
+msgid "Ukraine"
+msgstr "Ucraina"
+
+msgctxt "Country_val_UG"
+msgid "Uganda"
+msgstr "Uganda"
+
+msgctxt "Country_val_UK"
+msgid "United Kingdom"
+msgstr "Regno Unito"
+
+msgctxt "Country_val_UM"
+msgid "United States Minor Outlying Islands"
+msgstr "Isole minori esterne degli Stati Uniti d'America"
+
+msgctxt "Country_val_US"
+msgid "United States"
+msgstr "Stati Uniti"
+
+msgctxt "Country_val_UY"
+msgid "Uruguay"
+msgstr "Uruguay"
+
+msgctxt "Country_val_UZ"
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+msgctxt "Country_val_VA"
+msgid "Vatican City"
+msgstr "Città del Vaticano"
+
+msgctxt "Country_val_VC"
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent e Grenadines"
+
+msgctxt "Country_val_VE"
+msgid "Venezuela"
+msgstr "Venezuela"
+
+msgctxt "Country_val_VG"
+msgid "Virgin Islands, British"
+msgstr "Isole Vergini Britanniche"
+
+msgctxt "Country_val_VI"
+msgid "Virgin Islands, USA"
+msgstr "Isole Vergini, USA"
+
+msgctxt "Country_val_VN"
+msgid "Vietnam"
+msgstr "Vietnam"
+
+msgctxt "Country_val_VU"
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+msgctxt "Country_val_WF"
+msgid "Wallis and Futuna"
+msgstr "Wallis e Futuna"
+
+msgctxt "Country_val_WS"
+msgid "Samoa"
+msgstr "Samoa"
+
+msgctxt "Country_val_XK"
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgctxt "Country_val_YE"
+msgid "Yemen"
+msgstr "Yemen"
+
+msgctxt "Country_val_YT"
+msgid "Mayotte"
+msgstr "Mayotte"
+
+msgctxt "Country_val_ZA"
+msgid "South Africa"
+msgstr "Sudafrica"
+
+msgctxt "Country_val_ZM"
+msgid "Zambia"
+msgstr "Zambia"
+
+msgctxt "Country_val_ZW"
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+msgctxt "Country_val_ZZ"
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgctxt "Dialogs_ReportIssue_Header"
+msgid "What's the issue?"
+msgstr "Quale è il problema?"
+
+msgctxt "Dialogs_SystemProxy_Title"
+msgid "Proxy server detected"
+msgstr "Rilevazione di un server proxy"
+
+msgctxt "Dialogs_SystemProxy_Description"
+msgid "It looks like your device is using a proxy server. This may interfere with your VPN protection."
+msgstr "Sembra che il tuo dispositivo stia utilizzando un server proxy, che potrebbe interferire con la protezione VPN."
+
+msgctxt "Dialogs_WhatsNew_Title"
+msgid "What's new"
+msgstr "Novità"
+
+msgctxt "Dialogs_WhatsNew_TrayApp_Title"
+msgid "New system tray app"
+msgstr "Nuova app nella barra delle applicazioni"
+
+msgctxt "Dialogs_WhatsNew_TrayApp_Description"
+msgid "You can now connect, disconnect, and change your default connection from the system tray."
+msgstr "Ora puoi connettere, disconnettere e cambiare la tua connessione predefinita dalla barra delle applicazioni."
+
+msgctxt "Dialogs_WhatsNew_LanConnections_Title"
+msgid "LAN connections"
+msgstr "Connessioni LAN"
+
+msgctxt "Dialogs_WhatsNew_LanConnections_Description"
+msgid "You can now connect to printers, speakers, and other devices on your local network (LAN), bypassing the VPN tunnel."
+msgstr "Ora puoi connettere stampanti, altoparlanti e altri dispositivi sulla tua rete locale (LAN), bypassando il tunnel VPN."
+
+msgctxt "Dialogs_WhatsNew_PortNumber_Title"
+msgid "Active port number"
+msgstr "Numero di porta attivo"
+
+msgctxt "Dialogs_WhatsNew_PortNumber_Description"
+msgid "When port forwarding is enabled, you'll now see your active port number on the home screen."
+msgstr "Quando il port forwarding è attivato, vedrai il tuo numero di porta attivo sulla schermata iniziale."
+
+msgctxt "Dialogs_WhatsNew_TakeALook"
+msgid "Take a look"
+msgstr "Dai un'occhiata"
+
+msgctxt "Format_Size_Bytes"
+msgid "%1 B"
+msgstr "%1 B"
+
+msgctxt "Format_Size_Exabytes"
+msgid "%1 EB"
+msgstr "%1 EB"
+
+msgctxt "Format_Size_Gigabytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "Format_Size_Kilobytes"
+msgid "%1 KB"
+msgstr "%1 KB"
+
+msgctxt "Format_Size_Megabytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "Format_Size_Petabytes"
+msgid "%1 PB"
+msgstr "%1 PB"
+
+msgctxt "Format_Size_Terabytes"
+msgid "%1 TB"
+msgstr "%1 TB"
+
+msgctxt "Format_Speed_BytesPerSecond"
+msgid "%1 B/s"
+msgstr "%1 B/s"
+
+msgctxt "Format_Speed_ExabytesPerSecond"
+msgid "%1 EB/s"
+msgstr "%1 EB/s"
+
+msgctxt "Format_Speed_GigabytesPerSecond"
+msgid "%1 GB/s"
+msgstr "%1 GB/s"
+
+msgctxt "Format_Speed_KilobytesPerSecond"
+msgid "%1 KB/s"
+msgstr "%1 KB/s"
+
+msgctxt "Format_Speed_MegabytesPerSecond"
+msgid "%1 MB/s"
+msgstr "%1 MB/s"
+
+msgctxt "Format_Speed_PetabytesPerSecond"
+msgid "%1 PB/s"
+msgstr "%1 PB/s"
+
+msgctxt "Format_Speed_TerabytesPerSecond"
+msgid "%1 TB/s"
+msgstr "%1 TB/s"
+
+msgctxt "Unit_BytesPerSecond"
+msgid "B/s"
+msgstr "B/s"
+
+msgctxt "Unit_ExabytesPerSecond"
+msgid "EB/s"
+msgstr "EB/s"
+
+msgctxt "Unit_GigabytesPerSecond"
+msgid "GB/s"
+msgstr "GB/s"
+
+msgctxt "Unit_KilobytesPerSecond"
+msgid "KB/s"
+msgstr "KB/s"
+
+msgctxt "Unit_MegabytesPerSecond"
+msgid "MB/s"
+msgstr "MB/s"
+
+msgctxt "Unit_PetabytesPerSecond"
+msgid "PB/s"
+msgstr "PB/s"
+
+msgctxt "Unit_TerabytesPerSecond"
+msgid "TB/s"
+msgstr "TB/s"
+
+msgctxt "Format_SpeedUnit"
+msgid "Current traffic (%1)"
+msgstr "Traffico attuale (%1)"
+
+msgctxt "Format_Time_Day_One"
+msgid "%1 day"
+msgstr "%1 giorno"
+
+msgctxt "Format_Time_Day_Other"
+msgid "%1 days"
+msgstr "%1 giorni"
+
+msgctxt "Format_Time_DayHour_One"
+msgid "%1 day %2 hr"
+msgstr "%1 giorno %2 h"
+
+msgctxt "Format_Time_DayHour_Other"
+msgid "%1 days %2 hr"
+msgstr "%1 giorni %2 h"
+
+msgctxt "Format_Time_Hours"
+msgid "%1 hr"
+msgstr "%1 h"
+
+msgctxt "Format_Time_HoursMinutes"
+msgid "%1 hr %2 min"
+msgstr "%1 h %2 min"
+
+msgctxt "Format_Time_Minutes"
+msgid "%1 min"
+msgstr "%1 min"
+
+msgctxt "Format_Time_MinutesSeconds"
+msgid "%1 min %2 sec"
+msgstr "%1 min %2 s"
+
+msgctxt "Format_Time_Seconds"
+msgid "%1 sec"
+msgstr "%1 s"
+
+msgctxt "Format_Time_MinutesSeconds_Short"
+msgid "mm\\:ss"
+msgstr "mm\\:ss"
+
+msgctxt "Format_Time_HoursMinutesSeconds_Short"
+msgid "hh\\:mm\\:ss"
+msgstr "hh\\:mm\\:ss"
+
+msgctxt "Format_Time_Seconds_Ago_One"
+msgid "%1 second ago"
+msgstr "%1 secondo fa"
+
+msgctxt "Format_Time_Seconds_Ago_Other"
+msgid "%1 seconds ago"
+msgstr "%1 secondi fa"
+
+msgctxt "Format_Time_Minutes_Ago_One"
+msgid "%1 minute ago"
+msgstr "%1 minuto fa"
+
+msgctxt "Format_Time_Minutes_Ago_Other"
+msgid "%1 minutes ago"
+msgstr "%1 minuti fa"
+
+msgctxt "Format_Time_Hours_Ago_One"
+msgid "%1 hour ago"
+msgstr "%1 ora fa"
+
+msgctxt "Format_Time_Hours_Ago_Other"
+msgid "%1 hours ago"
+msgstr "%1 ore fa"
+
+msgctxt "Home_Account_SignOut"
+msgid "Sign out"
+msgstr "Esci dall'account"
+
+msgctxt "Home_ConnectionCard_ChangeDefaultConnection"
+msgid "Change default connection"
+msgstr "Modifica la connessione predefinita"
+
+msgctxt "Home_ConnectionDetails_Unprotected"
+msgid "Unprotected"
+msgstr "Protezione non attiva"
+
+msgctxt "Home_ConnectionDetails_UnprotectedSubLabel"
+msgid "Encrypt your online activity by connecting to VPN."
+msgstr "Crittografa la tua attività online connettendoti alla VPN."
+
+msgctxt "Home_ConnectionDetails_YourIpAddress"
+msgid "Your IP address"
+msgstr "Il tuo indirizzo IP"
+
+msgctxt "Home_ConnectionDetails_Isp"
+msgid "Provider"
+msgstr "Fornitore"
+
+msgctxt "Home_ConnectionDetails_ConnectingSubLabel"
+msgid "Protecting your digital identity..."
+msgstr "Stai proteggendo la tua identità digitale..."
+
+msgctxt "Home_ConnectionDetails_Connecting"
+msgid "Connecting"
+msgstr "Connessione in corso"
+
+msgctxt "Home_ConnectionDetails_Country"
+msgid "Country"
+msgstr "Paese"
+
+msgctxt "Home_ConnectionDetails_Volume"
+msgid "Total traffic"
+msgstr "Traffico totale"
+
+msgctxt "Home_ConnectionDetails_Protocol"
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgctxt "Home_ConnectionDetails_ServerLoad"
+msgid "Server load"
+msgstr "Carico del server"
+
+msgctxt "Home_ConnectionDetails_Protected"
+msgid "Protected"
+msgstr "Protezione attiva"
+
+msgctxt "Home_ConnectionDetails_VpnIp"
+msgid "VPN IP"
+msgstr "IP della VPN"
+
+msgctxt "Home_ConnectionDetails_AdvancedKillSwitchActivated"
+msgid "Advanced kill switch activated"
+msgstr "Kill switch avanzato attivato"
+
+msgctxt "Home_ConnectionDetails_ConnectToRestoreConnection"
+msgid "Connect to VPN to restore your internet connection."
+msgstr "Connettiti alla VPN per ripristinare la tua connessione a Internet."
+
+msgctxt "Home_ConnectionDetails_TwoFactorRequired_Title"
+msgid "2FA expired"
+msgstr "2FA scaduta"
+
+msgctxt "Home_ConnectionDetails_TwoFactorRequired_Description"
+msgid "Re-authenticate in your organization's 2FA portal to continue."
+msgstr "Riautenticati nel portale 2FA della tua organizzazione per continuare."
+
+msgctxt "Home_NetShield_AdsBlocked_One"
+msgid "Ad blocked"
+msgstr "Annuncio bloccato"
+
+msgctxt "Home_NetShield_AdsBlocked_Other"
+msgid "Ads blocked"
+msgstr "Annunci bloccati"
+
+msgctxt "Home_NetShield_AdsBlocked_Description"
+msgid "Ads are promotional banners or pop-ups that appear on websites and apps."
+msgstr "Gli annunci sono banner promozionali o pop-up che appaiono su siti web e app."
+
+msgctxt "Home_NetShield_DataSaved"
+msgid "Data saved"
+msgstr "Dati risparmiati"
+
+msgctxt "Home_NetShield_DataSaved_Description"
+msgid "Estimated data saved by blocking unwanted ads, trackers, and malware."
+msgstr "Stima dei dati risparmiati bloccando annunci indesiderati, tracker e malware."
+
+msgctxt "Home_NetShield_TrackersStopped_One"
+msgid "Tracker stopped"
+msgstr "Tracker bloccato"
+
+msgctxt "Home_NetShield_TrackersStopped_Other"
+msgid "Trackers stopped"
+msgstr "Tracker bloccati"
+
+msgctxt "Home_NetShield_TrackersStopped_Description"
+msgid "Trackers are cookies and third-party websites that collect, store, and sell information about your web activity."
+msgstr "I tracker sono cookie e siti web di terze parti che raccolgono, archiviano e vendono informazioni sulla tua attività web."
+
+msgctxt "Home_Recents_Pin"
+msgid "Pin"
+msgstr "Fissa"
+
+msgctxt "Home_Recents_ServerUnderMaintenance"
+msgid "Server is under maintenance"
+msgstr "Il server è in manutenzione"
+
+msgctxt "Home_Recents_Restricted"
+msgid "Server is available with VPN Plus"
+msgstr "Server disponibile con VPN Plus"
+
+msgctxt "Home_Recents_Title"
+msgid "Recents"
+msgstr "Recenti"
+
+msgctxt "Home_Recents_Unpin"
+msgid "Unpin"
+msgstr "Non fissare"
+
+msgctxt "Server_Feature_None"
+msgid "Standard"
+msgstr "Standard"
+
+msgctxt "Server_Feature_P2P"
+msgid "P2P"
+msgstr "P2P"
+
+msgctxt "Server_Feature_Tor"
+msgid "Tor"
+msgstr "Tor"
+
+msgctxt "Server_Feature_SecureCore"
+msgid "Secure Core"
+msgstr "Secure Core"
+
+msgctxt "Server_Feature_B2B"
+msgid "Gateway"
+msgstr "Gateway"
+
+msgctxt "Server_Feature_P2P_Description"
+msgid "Torrent-optimized"
+msgstr "Ottimizzata per torrent"
+
+msgctxt "Server_Feature_SecureCore_Description"
+msgid "Double protection"
+msgstr "Protezione doppia"
+
+msgctxt "Server_Feature_B2B_Description"
+msgid "Access your organization's servers"
+msgstr "Accedi ai server della tua organizzazione"
+
+msgctxt "Login_Error_IncorrectTwoFactorCode"
+msgid "Incorrect code. Please try again."
+msgstr "Codice errato. Riprova."
+
+msgctxt "Login_Error_GuestHoleFailedDueToMobileHotspot"
+msgid "Unable to sign in due to network settings on your device. This may be caused by a mobile hotspot, another VPN application, or virtual machine software. Please review your network configuration or contact support for assistance."
+msgstr "Impossibile accedere a causa delle impostazioni di rete sul tuo dispositivo. Questo potrebbe essere causato da un hotspot mobile, un'altra applicazione VPN o un software di macchina virtuale. Rivedi la configurazione di rete o contatta il supporto per assistenza."
+
+msgctxt "Login_Error_MissingSrpDll_Title"
+msgid "Unable to sign in"
+msgstr "Impossibile effettuare l'accesso"
+
+msgctxt "Login_Error_MissingSrpDll_Message"
+msgid "A file required for sign-in is missing from your installation. Please reinstall Proton VPN to fix this issue."
+msgstr "Nella tua installazione manca un file necessario per l'accesso. Reinstalla Proton VPN per risolvere il problema."
+
+msgctxt "Settings_AppVersion"
+msgid "App version"
+msgstr "Versione dell'applicazione"
+
+msgctxt "Settings_Censorship_Footer"
+msgid "These statistics do not contain your IP address, and they cannot be used to identify you. We'll never share them with third parties."
+msgstr "Queste statistiche non contengono il tuo indirizzo IP e non possono essere utilizzate per identificarti. Non le condivideremo mai con terze parti."
+
+msgctxt "Settings_Censorship_ShareCrashReports"
+msgid "Share anonymous crash reports"
+msgstr "Condividi segnalazioni anonime sugli arresti anomali"
+
+msgctxt "Settings_Censorship_ShareCrashReports_Description"
+msgid "Crash reports help us fix bugs, detect firewalls, and avoid VPN blocks."
+msgstr "Le segnalazioni sugli arresti anomali ci aiutano a correggere bug, rilevare firewall ed evitare blocchi VPN."
+
+msgctxt "Settings_Censorship_ShareStatistics"
+msgid "Share anonymous usage statistics"
+msgstr "Condividi statistiche di utilizzo anonime"
+
+msgctxt "Settings_Censorship_ShareStatistics_Description"
+msgid "Usage data helps us overcome VPN blocks and improve app performance."
+msgstr "I dati sull'utilizzo ci aiutano a superare i blocchi VPN e a migliorare le prestazioni dell'app."
+
+msgctxt "Settings_Connection"
+msgid "Connection"
+msgstr "Connessione"
+
+msgctxt "Settings_Connection_AdvancedSettings"
+msgid "Advanced settings"
+msgstr "Impostazioni avanzate"
+
+msgctxt "Settings_Connection_ConnectionPreferences"
+msgid "Connection preferences"
+msgstr "Preferenze di connessione"
+
+msgctxt "Settings_Connection_ConnectionPreferences_Description"
+msgid "Default connection and excluded locations"
+msgstr "Le impostazioni delle connessioni e posizioni escluse"
+
+msgctxt "Settings_Connection_Advanced_AlternativeRouting"
+msgid "Alternative routing"
+msgstr "Percorso alternativo"
+
+msgctxt "Settings_Connection_Advanced_AlternativeRouting_Description"
+msgid "If Proton services are blocked due to network restrictions, we'll try using alternative network routing to connect you to our sites."
+msgstr "Se i servizi Proton vengono bloccati a causa di restrizioni di rete, proveremo a utilizzare un percorso di rete alternativo per connetterti ai nostri siti."
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers"
+msgid "Custom DNS servers"
+msgstr "Server DNS personalizzati"
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Description"
+msgid "Connect to Proton VPN using your own Domain Name System (DNS). Only use DNS servers that you trust."
+msgstr "Connettiti a Proton VPN usando il tuo sistema di nomi a dominio (DNS). Utilizza solo server DNS di cui ti fidi."
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Footer"
+msgid "We'll try to connect to these servers in order. If none of them work, the default Proton VPN DNS will be used."
+msgstr "Proveremo a connetterci a questi server in ordine. Se nessuno di loro funziona, verrà utilizzato il DNS predefinito di Proton VPN."
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Header"
+msgid "DNS servers"
+msgstr "Server DNS"
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_FormattedHeader"
+msgid "DNS servers (%1)"
+msgstr "Server DNS (%1)"
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_AddNew"
+msgid "Add new DNS server"
+msgstr "Aggiungi un nuovo server DNS"
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Select"
+msgid "Select DNS servers"
+msgstr "Seleziona server DNS"
+
+msgctxt "Settings_Connection_Advanced_LanConnections"
+msgid "Allow LAN connections"
+msgstr "Consenti le connessioni LAN"
+
+msgctxt "Settings_Connection_Advanced_LanConnections_Description"
+msgid "Allows connections to printers, speakers, and other devices in your local network."
+msgstr "Consente connessioni a stampanti, altoparlanti e altri dispositivi nella tua rete locale."
+
+msgctxt "Settings_Connection_Advanced_LanConnections_LocalDns_Title"
+msgid "Access devices by name"
+msgstr "Accesso ai dispositivi per nome"
+
+msgctxt "Settings_Connection_Advanced_LanConnections_LocalDns_Description"
+msgid "Uses mDNS to connect to devices using names like 'My-Printer' or 'router.local' instead of IP addresses. Standard DNS continues to be routed through the VPN tunnel. Disabled by default for faster VPN speeds."
+msgstr "Utilizza mDNS per connetterti ai dispositivi usando nomi come 'My-Printer' o 'router.local' invece degli indirizzi IP. Il DNS standard continua a essere instradato attraverso il tunnel VPN. Disabilitato per impostazione predefinita per mantenere velocità VPN più elevate."
+
+msgctxt "Settings_Connection_Advanced_NatType"
+msgid "NAT type"
+msgstr "Tipo di NAT"
+
+msgctxt "Settings_Connection_Advanced_NatType_Description"
+msgid "Select a network address translation type for your connection."
+msgstr "Seleziona un tipo di traduzione dell'indirizzo di rete per la tua connessione."
+
+msgctxt "Settings_Connection_Advanced_NatType_Moderate"
+msgid "Moderate (type 2)"
+msgstr "Moderato (tipo 2)"
+
+msgctxt "Settings_Connection_Advanced_NatType_Moderate_Description"
+msgid "Some restriction on data entering your network. This option is best for online video gaming."
+msgstr "Alcune restrizioni sui dati che entrano nella tua rete. Questa opzione è la migliore per i videogiochi online."
+
+msgctxt "Settings_Connection_Advanced_NatType_Strict"
+msgid "Strict (type 3)"
+msgstr "Rigoroso (tipo 3)"
+
+msgctxt "Settings_Connection_Advanced_NatType_Strict_Description"
+msgid "Restricts the data entering your network. This option is more secure, but can make peer-to-peer gaming connections more difficult."
+msgstr "Limita i dati che entrano nella tua rete. Questa opzione è più sicura, ma può rendere più difficili le connessioni di gioco peer-to-peer."
+
+msgctxt "Settings_Connection_Advanced_Ipv6"
+msgid "IPv6 support"
+msgstr "Supporto IPv6"
+
+msgctxt "Settings_Connection_Advanced_Ipv6_Description"
+msgid "Allows IPv6 traffic to pass through the VPN tunnel. This improves compatibility with IPv6 websites and services."
+msgstr "Consente al traffico IPv6 di passare attraverso il tunnel VPN. Ciò migliora la compatibilità con i siti web e i servizi IPv6."
+
+msgctxt "Settings_Connection_Default"
+msgid "Default connection"
+msgstr "Connessione predefinita"
+
+msgctxt "Settings_Connection_Default_Fastest"
+msgid "Fastest country"
+msgstr "Paese più veloce"
+
+msgctxt "Settings_Connection_Default_Recents"
+msgid "Recents"
+msgstr "Recenti"
+
+msgctxt "Settings_Connection_Default_Fastest_Description"
+msgid "The best server based on your location"
+msgstr "Il miglior server in base alla tua posizione"
+
+msgctxt "Settings_Connection_Default_Last"
+msgid "Last connection"
+msgstr "Ultima connessione"
+
+msgctxt "Settings_Connection_Default_Last_Description"
+msgid "Your most recently used connection"
+msgstr "La tua connessione utilizzata più di recente"
+
+msgctxt "Settings_Connection_Default_Random"
+msgid "Random country"
+msgstr "Paese casuale"
+
+msgctxt "Settings_Connection_Default_Random_Description"
+msgid "Different server every time you connect"
+msgstr "Server diverso ogni volta che ti connetti"
+
+msgctxt "Settings_Connection_ExcludedLocations"
+msgid "Excluded locations"
+msgstr "Posizioni escluse"
+
+msgctxt "Settings_Connection_ExcludedLocations_Description"
+msgid "The selected locations will never be used when you connect to Fastest or Random"
+msgstr "Quando ti connetti alle posizioni piú veloci e aleatorie, quelle selezionate non saranno mai utilizzate."
+
+msgctxt "Settings_Connection_ExcludedLocations_Search"
+msgid "Select..."
+msgstr "Seleziona..."
+
+msgctxt "Settings_Connection_ExcludedLocations_NoLocations"
+msgid "No locations available"
+msgstr "Non ci sono posizioni disponibili"
+
+msgctxt "Settings_Connection_ExcludedLocations_Countries"
+msgid "Countries"
+msgstr "Paesi"
+
+msgctxt "Settings_Connection_ExcludedLocations_States"
+msgid "States"
+msgstr "Stati"
+
+msgctxt "Settings_Connection_ExcludedLocations_Cities"
+msgid "Cities"
+msgstr "Cittá"
+
+msgctxt "Settings_Connection_Protocol"
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgctxt "Settings_Connection_KillSwitch"
+msgid "Kill switch"
+msgstr "Kill switch"
+
+msgctxt "Settings_Connection_NetShield"
+msgid "NetShield"
+msgstr "NetShield"
+
+msgctxt "Settings_Connection_NetShield_PrivacyPanel"
+msgid "NetShield Privacy Panel"
+msgstr "Pannello Privacy NetShield"
+
+msgctxt "Settings_Connection_PortForwarding"
+msgid "Port forwarding"
+msgstr "Port forwarding"
+
+msgctxt "Settings_Connection_SplitTunneling"
+msgid "Split tunneling"
+msgstr "Split tunneling"
+
+msgctxt "Settings_Connection_VpnAccelerator"
+msgid "VPN Accelerator"
+msgstr "VPN Accelerator"
+
+msgctxt "Settings_OverriddenByProfile_Tagline"
+msgid "These settings are connected to '%1' profile and can only be managed in Profiles."
+msgstr "Queste impostazioni sono collegate al profilo \"%1\" e possono essere gestite solo in Profili."
+
+msgctxt "Settings_OverriddenByProfile_Title"
+msgid "Manage %1 in Profiles"
+msgstr "Gestisci %1 nei Profili"
+
+msgctxt "Settings_OverriddenByProfile_Description1"
+msgid "This setting is connected to your active profile."
+msgstr "Questa impostazione è collegata al profilo attivo."
+
+msgctxt "Settings_OverriddenByProfile_Description2"
+msgid "Edit your profile to make changes, or disconnect to edit your general VPN settings."
+msgstr "Modifica il profilo per apportare modifiche oppure disconnettiti per modificare le impostazioni VPN generali."
+
+msgctxt "Settings_General"
+msgid "General"
+msgstr "Generale"
+
+msgctxt "Settings_General_AutoStartup"
+msgid "Auto startup"
+msgstr "Avvio automatico"
+
+msgctxt "Settings_General_AutoStartup_Description"
+msgid "Set the app to launch or connect automatically."
+msgstr "Imposta l'app per l'avvio o la connessione automatica."
+
+msgctxt "Settings_General_BetaAccess"
+msgid "Beta access"
+msgstr "Accesso a versioni beta"
+
+msgctxt "Settings_General_BetaAccess_Description"
+msgid "Get early access and help us test new versions of Proton VPN."
+msgstr "Ottieni l'accesso anticipato e aiutaci a testare le nuove versioni di Proton VPN."
+
+msgctxt "Settings_General_Language"
+msgid "Language"
+msgstr "Lingua"
+
+msgctxt "Settings_General_Notifications"
+msgid "Notifications"
+msgstr "Notifiche"
+
+msgctxt "Settings_General_Notifications_Description"
+msgid "Get notified about changes to your connection status."
+msgstr "Ricevi notifiche sulle variazioni dello stato della tua connessione."
+
+msgctxt "Settings_General_Theme"
+msgid "Theme"
+msgstr "Tema"
+
+msgctxt "Settings_Improve"
+msgid "Improve Proton"
+msgstr "Migliora Proton"
+
+msgctxt "Settings_Improve_Censorship"
+msgid "Help us fight censorship"
+msgstr "Aiutaci a combattere la censura"
+
+msgctxt "Settings_OperatingSystemVersion"
+msgid "Operating System version"
+msgstr "Versione del sistema operativo"
+
+msgctxt "Settings_Page_Title"
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgctxt "Settings_Protocols_Explanation"
+msgid "A VPN protocol determines how data moves between a VPN server and your device."
+msgstr "Il protocollo VPN determina il modo in cui i dati si spostano tra un server VPN e il tuo dispositivo."
+
+msgctxt "Settings_Protocols_OpenVpnTcp_Description"
+msgid "Established, well-tested, and secure. OpenVPN is reliable in poor network conditions, but may not be as fast as other protocols."
+msgstr "Consolidato, ben testato e sicuro. OpenVPN è affidabile in condizioni di rete scadenti, ma potrebbe non essere veloce come altri protocolli."
+
+msgctxt "Settings_Protocols_OpenVpnTcp_Title"
+msgid "OpenVPN"
+msgstr "OpenVPN"
+
+msgctxt "Settings_Protocols_OpenVpnUdp_Description"
+msgid "Established, well-tested, and secure. OpenVPN is less battery-efficient than some other protocols."
+msgstr "Consolidato, ben testato e sicuro. OpenVPN consuma più batteria rispetto ad altri protocolli."
+
+msgctxt "Settings_Protocols_OpenVpnUdp_Title"
+msgid "OpenVPN"
+msgstr "OpenVPN"
+
+msgctxt "Settings_Protocols_Smart_Description"
+msgid "Auto-selects the best protocol for your connection."
+msgstr "Seleziona automaticamente il protocollo migliore per la tua connessione."
+
+msgctxt "Settings_Protocols_Smart_Title"
+msgid "Smart"
+msgstr "Smart"
+
+msgctxt "Settings_Protocols_TcpCategory"
+msgid "Reliability (TCP)"
+msgstr "Affidabilità (TCP)"
+
+msgctxt "Settings_Protocols_UdpCategory"
+msgid "Speed (UDP)"
+msgstr "Velocità (UDP)"
+
+msgctxt "Settings_Protocols_WireGuardUdp_Description"
+msgid "State-of-the-art protocol for security and performance."
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni."
+
+msgctxt "Settings_Protocols_WireGuardUdp_Title"
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgctxt "Settings_Protocols_WireGuardTcp_Title"
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgctxt "Settings_Protocols_WireGuardTcp_Description"
+msgid "State-of-the-art protocol for security and performance."
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni."
+
+msgctxt "Settings_Protocols_WireGuardTls_Title"
+msgid "Stealth"
+msgstr "Stealth"
+
+msgctxt "Settings_Protocols_WireGuardTls_Description"
+msgid "Overcomes VPN blocks by hiding your VPN connection from censors. Stealth is DPI (deep packet inspection) resistant, but may not be as fast as other protocols."
+msgstr "Supera i blocchi VPN nascondendo la tua connessione VPN dalla censura. Stealth è resistente al DPI (Deep Packet Inspection), ma potrebbe non essere veloce come altri protocolli."
+
+msgctxt "Settings_Protocols_ProTunUdp_Title"
+msgid "Proton WireGuard"
+msgstr "Proton WireGuard"
+
+msgctxt "Settings_Protocols_ProTunUdp_Description"
+msgid "Our new WireGuard-based framework for increased stability, functionality, and censorship resistance."
+msgstr "Il nostro nuovo framework basato su WireGuard per una maggiore stabilità, funzionalità e resistenza alla censura."
+
+msgctxt "Settings_Protocols_ProTunTcp_Title"
+msgid "Proton WireGuard"
+msgstr "Proton WireGuard"
+
+msgctxt "Settings_Protocols_ProTunTcp_Description"
+msgid "Our new WireGuard-based framework for increased stability, functionality, and censorship resistance."
+msgstr "Il nostro nuovo framework basato su WireGuard per una maggiore stabilità, funzionalità e resistenza alla censura."
+
+msgctxt "Settings_Protocols_ProTunTls_Title"
+msgid "Proton Stealth"
+msgstr "Proton Stealth"
+
+msgctxt "Settings_Protocols_ProTunTls_Description"
+msgid "Our new WireGuard-based framework for increased stability, functionality, and censorship resistance."
+msgstr "Il nostro nuovo framework basato su WireGuard per una maggiore stabilità, funzionalità e resistenza alla censura."
+
+msgctxt "Settings_RestoreDefault"
+msgid "Restore default settings"
+msgstr "Ripristina le impostazioni predefinite"
+
+msgctxt "Settings_SelectedProtocol_OpenVpnTcp"
+msgid "OpenVPN (TCP)"
+msgstr "OpenVPN (TCP)"
+
+msgctxt "Settings_SelectedProtocol_OpenVpnUdp"
+msgid "OpenVPN (UDP)"
+msgstr "OpenVPN (UDP)"
+
+msgctxt "Settings_SelectedProtocol_Smart"
+msgid "Smart"
+msgstr "Smart"
+
+msgctxt "Settings_SelectedProtocol_WireGuardUdp"
+msgid "WireGuard (UDP)"
+msgstr "WireGuard (UDP)"
+
+msgctxt "Settings_SelectedProtocol_WireGuardTcp"
+msgid "WireGuard (TCP)"
+msgstr "WireGuard (TCP)"
+
+msgctxt "Settings_SelectedProtocol_WireGuardTls"
+msgid "Stealth"
+msgstr "Stealth"
+
+msgctxt "Settings_SelectedProtocol_ProTunUdp"
+msgid "Proton WireGuard (UDP)"
+msgstr "Proton WireGuard (UDP)"
+
+msgctxt "Settings_SelectedProtocol_ProTunTcp"
+msgid "Proton WireGuard (TCP)"
+msgstr "Proton WireGuard (TCP)"
+
+msgctxt "Settings_SelectedProtocol_ProTunTls"
+msgid "Proton Stealth"
+msgstr "Proton Stealth"
+
+msgctxt "Settings_Support"
+msgid "Support"
+msgstr "Supporto"
+
+msgctxt "Settings_Support_DebugLogs"
+msgid "Debug logs"
+msgstr "Log di debug"
+
+msgctxt "Settings_Support_ReportIssue"
+msgid "Report an issue"
+msgstr "Segnala un problema"
+
+msgctxt "Settings_Account_Account"
+msgid "Account"
+msgstr "Account"
+
+msgctxt "Settings_Account_SignOut"
+msgid "Sign out"
+msgstr "Esci"
+
+msgctxt "Settings_Account_Exit"
+msgid "Exit the app"
+msgstr "Esci dall'app"
+
+msgctxt "SignIn_Form_CreateAccount"
+msgid "Create account"
+msgstr "Crea un account"
+
+msgctxt "SignIn_Form_Password"
+msgid "Password"
+msgstr "Password"
+
+msgctxt "SignIn_Form_SignIn"
+msgid "Sign in"
+msgstr "Accedi"
+
+msgctxt "SignIn_Form_Username"
+msgid "Email or username"
+msgstr "Email o nome utente"
+
+msgctxt "SignIn_Form_AdvancedKillSwitchDescription"
+msgid "Advanced kill switch is blocking your internet connection."
+msgstr "Il kill switch avanzato sta bloccando la tua connessione Internet."
+
+msgctxt "SignIn_Form_DisableKillSwitch"
+msgid "Disable kill switch"
+msgstr "Disabilita kill switch"
+
+msgctxt "Login_TwoFactorForm_Authenticate"
+msgid "Authenticate"
+msgstr "Autentica"
+
+msgctxt "Login_TwoFactorForm_Subtitle"
+msgid "6-digit authentication code"
+msgstr "Codice di autenticazione a 6 cifre"
+
+msgctxt "Login_TwoFactorForm_Title"
+msgid "Two-factor authentication"
+msgstr "Autenticazione a due fattori"
+
+msgctxt "Login_TwoFactor_EnterCode"
+msgid "Enter your code"
+msgstr "Inserisci il tuo codice"
+
+msgctxt "Login_TwoFactor_Authenticator"
+msgid "Authenticator app"
+msgstr "App di autenticazione"
+
+msgctxt "Login_TwoFactor_SecurityKey"
+msgid "Security key"
+msgstr "Chiave di sicurezza"
+
+msgctxt "Login_TwoFactor_SecurityKey_Description"
+msgid "Insert the U2F or FIDO key linked to your Proton Account."
+msgstr "Inserisci la chiave U2F o FIDO collegata al tuo account Proton."
+
+msgctxt "Login_TwoFactor_NoMethodAvailable"
+msgid "No known two-factor authentication methods found."
+msgstr "Nessun metodo di autenticazione a due fattori trovato."
+
+msgctxt "SignIn_Form_ForgotUsername"
+msgid "Forgot username"
+msgstr "Nome utente dimenticato"
+
+msgctxt "SignIn_Form_Help"
+msgid "Help"
+msgstr "Aiuto"
+
+msgctxt "SignIn_Form_ReportAnIssue"
+msgid "Report an issue"
+msgstr "Segnala un problema"
+
+msgctxt "SignIn_Form_ResetPassword"
+msgid "Forgot password"
+msgstr "Password dimenticata"
+
+msgctxt "SignIn_Form_TroubleSigningIn"
+msgid "Support Center"
+msgstr "Centro assistenza"
+
+msgctxt "SignIn_Form_UsernameError"
+msgid "Enter your email or username"
+msgstr "Inserisci la tua email o nome utente"
+
+msgctxt "SignIn_Form_PasswordError"
+msgid "Enter your password"
+msgstr "Inserisci la tua password"
+
+msgctxt "SignIn_Form_BestSecureVpnForSpeed"
+msgid "The best secure VPN for speed"
+msgstr "La miglior VPN: sicura e veloce"
+
+msgctxt "SignIn_Form_OpenSource"
+msgid "Open-source"
+msgstr "Open source"
+
+msgctxt "SignIn_Form_SwissBased"
+msgid "Swiss-based"
+msgstr "Con sede in Svizzera"
+
+msgctxt "SignIn_Form_NoLogsPolicy"
+msgid "No-logs policy"
+msgstr "Politica di non conservazione dei log"
+
+msgctxt "SignIn_KillSwitch_Disabled"
+msgid "Kill switch is disabled"
+msgstr "Kill switch disabilitato"
+
+msgctxt "Main_Loading_SigningIn"
+msgid "Signing in, please wait..."
+msgstr "Accesso in corso"
+
+msgctxt "Main_Loading"
+msgid "Loading, please wait..."
+msgstr "Caricamento. Attendi..."
+
+msgctxt "Main_Loading_SigningIn_Longer"
+msgid "This is taking longer than usual, but we're working on it."
+msgstr "Ci sta mettendo più del solito, ma ci stiamo lavorando."
+
+msgctxt "Main_Loading_SigningOut"
+msgid "Signing out, please wait..."
+msgstr "Uscita in corso"
+
+msgctxt "Account_VpnPlan_Free"
+msgid "Proton VPN Free"
+msgstr "Proton VPN Free"
+
+msgctxt "Login_Error_TwoFactorFailed"
+msgid "Two factor authentication failed. Please sign in again."
+msgstr "Autenticazione a due fattori non riuscita. Effettua nuovamente l'accesso."
+
+msgctxt "Login_Error_WebAuthnNotSupported"
+msgid "Security key authentication is not available for your device or remote desktop connection."
+msgstr "L'autenticazione con chiave di sicurezza non è disponibile per il tuo dispositivo o per la connessione da desktop remoto."
+
+msgctxt "Settings_Support_SupportCenter"
+msgid "Support center"
+msgstr "Centro assistenza"
+
+msgctxt "Settings_VpnAccelerator_Description"
+msgid "Increase your connection speed by up to 400% with performance enhancing technologies."
+msgstr "Aumenta la velocità della tua connessione fino al 400% con tecnologie di miglioramento delle prestazioni."
+
+msgctxt "Login_TwoFactor_Digit1"
+msgid "First digit"
+msgstr "Prima cifra"
+
+msgctxt "Login_TwoFactor_Digit2"
+msgid "Second digit"
+msgstr "Seconda cifra"
+
+msgctxt "Login_TwoFactor_Digit3"
+msgid "Third digit"
+msgstr "Terza cifra"
+
+msgctxt "Login_TwoFactor_Digit4"
+msgid "Fourth digit"
+msgstr "Quarta cifra"
+
+msgctxt "Login_TwoFactor_Digit5"
+msgid "Fifth digit"
+msgstr "Quinta cifra"
+
+msgctxt "Login_TwoFactor_Digit6"
+msgid "Sixth digit"
+msgstr "Sesta cifra"
+
+msgctxt "Dialogs_ReportIssue_Title"
+msgid "Report an issue"
+msgstr "Segnala un problema"
+
+msgctxt "Common_Actions_ContactUs"
+msgid "Contact us"
+msgstr "Contattaci"
+
+msgctxt "Common_Actions_GotIt"
+msgid "Got it"
+msgstr "Ho capito"
+
+msgctxt "Common_Actions_Refresh"
+msgid "Refresh"
+msgstr "Aggiorna"
+
+msgctxt "Dialogs_ReportIssue_QuickFixes"
+msgid "Quick fixes"
+msgstr "Soluzioni veloci"
+
+msgctxt "Dialogs_ReportIssue_QuickFixes_Footer"
+msgid "Didn't work?"
+msgstr "Non ha funzionato?"
+
+msgctxt "Dialogs_ReportIssue_QuickFixes_Header"
+msgid "These tips could help to solve your issue faster."
+msgstr "Questi suggerimenti potrebbero aiutarti a risolvere il tuo problema più velocemente."
+
+msgctxt "Dialogs_ReportIssue_Steps"
+msgid "Step %1 of %2"
+msgstr "Passaggio %1 di %2"
+
+msgctxt "Dialogs_ReportIssue_ContactForm_Email"
+msgid "Email"
+msgstr "Email"
+
+msgctxt "Dialogs_ReportIssue_ContactForm_Email_Description"
+msgid "example@domain.com"
+msgstr "esempio@dominio.it"
+
+msgctxt "Dialogs_ReportIssue_ContactForm_IncludeLogs"
+msgid "Send error logs"
+msgstr "Invia i log degli errori"
+
+msgctxt "Dialogs_ReportIssue_ContactForm_IncludeLogs_Description"
+msgid "Error logs show us what went wrong, and which actions led to your issue. We'll only ever use them to help our engineers fix bugs."
+msgstr "I log degli errori ci mostrano cosa è andato storto e quali azioni hanno portato al problema. Li useremo sempre e solo per aiutare i nostri ingegneri a correggere i bug."
+
+msgctxt "Dialogs_ReportIssue_NoLogsWarning"
+msgid "Error logs help us to get to the bottom of your issue. If you don't include them, we may not be able to investigate fully."
+msgstr "I log degli errori ci aiutano ad analizzare a fondo il problema. Se non li includi, ciò potrebbe risultare difficile."
+
+msgctxt "Dialogs_ReportIssue_SendReport"
+msgid "Send report"
+msgstr "Invia la segnalazione"
+
+msgctxt "Dialogs_ReportIssue_Result_DoneAction"
+msgid "Done"
+msgstr "Fatto"
+
+msgctxt "Dialogs_ReportIssue_Result_Fail"
+msgid "Something went wrong"
+msgstr "Qualcosa è andato storto"
+
+msgctxt "Dialogs_ReportIssue_Result_Fail_Description"
+msgid "We couldn't send your report. Please check your connection and try again."
+msgstr "Non siamo riusciti a inviare la tua segnalazione. Controlla la connessione e riprova."
+
+msgctxt "Dialogs_ReportIssue_Result_Success"
+msgid "Report sent"
+msgstr "Segnalazione inviata"
+
+msgctxt "Dialogs_ReportIssue_Result_Success_Description"
+msgid "Thanks for your feedback. We'll get back to you as soon as we can."
+msgstr "Grazie per il tuo feedback. Ti risponderemo il prima possibile."
+
+msgctxt "Settings_General_AutoStartup_AutoConnect"
+msgid "Auto-connect"
+msgstr "Connessione automatica"
+
+msgctxt "Settings_General_AutoStartup_AutoConnect_Description"
+msgid "Automatically connects to your default connection when Proton VPN opens."
+msgstr "Si connette automaticamente alla connessione predefinita all'apertura di Proton VPN."
+
+msgctxt "Settings_General_AutoStartup_AutoLaunch"
+msgid "Auto-launch"
+msgstr "Avvio automatico"
+
+msgctxt "Settings_General_AutoStartup_AutoLaunch_Description"
+msgid "Proton VPN will automatically open when you sign in to your device"
+msgstr "Proton VPN verrà avviato automaticamente quando accedi al tuo dispositivo"
+
+msgctxt "Settings_General_AutoStartup_AutoLaunch_Desktop"
+msgid "Open on desktop"
+msgstr "Apri sul desktop"
+
+msgctxt "Settings_General_AutoStartup_AutoLaunch_SystemTray"
+msgid "Minimize to System Tray"
+msgstr "Minimizza in area di notifica"
+
+msgctxt "Settings_General_AutoStartup_AutoLaunch_Taskbar"
+msgid "Minimize to Taskbar"
+msgstr "Minimizza sulla barra delle applicazioni"
+
+msgctxt "Settings_Support_DebugLogs_Application"
+msgid "Application logs"
+msgstr "Log dell'applicazione"
+
+msgctxt "Settings_Support_DebugLogs_Service"
+msgid "Service logs"
+msgstr "Log di servizio"
+
+msgctxt "Settings_RestoreDefault_Confirmation_Action"
+msgid "Restore default settings"
+msgstr "Ripristina le impostazioni predefinite"
+
+msgctxt "Settings_RestoreDefaultAndReconnect_Confirmation_Action"
+msgid "Restore and reconnect"
+msgstr "Ripristina e riconnetti"
+
+msgctxt "Settings_RestoreDefault_Confirmation_Message"
+msgid "This will reset your Proton VPN settings to their original state."
+msgstr "Ripristinerai le impostazioni originali di Proton VPN."
+
+msgctxt "Settings_RestoreDefault_Confirmation_Title"
+msgid "Restore default settings?"
+msgstr "Vuoi ripristinare le impostazioni predefinite?"
+
+msgctxt "Settings_DiscardChanges_Confirmation_Title"
+msgid "Discard unsaved changes?"
+msgstr "Annullare le modifiche non salvate?"
+
+msgctxt "Settings_DiscardChanges_Confirmation_Action"
+msgid "Discard changes"
+msgstr "Annulla modifiche"
+
+msgctxt "Settings_DiscardChanges_Confirmation_Cancel"
+msgid "Keep editing"
+msgstr "Continua a modificare"
+
+msgctxt "Settings_Support_DebugLogs_ErrorMessage"
+msgid "The logs folder could not be found."
+msgstr "Impossibile trovare la cartella dei log."
+
+msgctxt "Settings_Connection_KillSwitch_Advanced"
+msgid "Advanced"
+msgstr "Avanzate"
+
+msgctxt "Settings_Connection_KillSwitch_Advanced_Description"
+msgid "Only allow internet access when connected to Proton VPN. Advanced kill switch will remain active even when you restart your device."
+msgstr "Consenti l'accesso a Internet solamente quando la connessione a Proton VPN è attiva. Il kill switch avanzato rimarrà attivo anche se il dispositivo viene riavviato."
+
+msgctxt "Settings_Connection_KillSwitch_Description"
+msgid "Protects your IP address by disconnecting you from the internet if you lose your VPN connection."
+msgstr "Protegge il tuo indirizzo IP disconnettendoti da Internet se perdi la connessione VPN."
+
+msgctxt "Settings_Connection_KillSwitch_Standard"
+msgid "Standard"
+msgstr "Standard"
+
+msgctxt "Settings_Connection_KillSwitch_Standard_Description"
+msgid "Automatically disconnect from the internet if VPN connection is lost."
+msgstr "Disconnettiti automaticamente da Internet se viene persa la connessione VPN."
+
+msgctxt "Settings_Connection_NetShield_Description"
+msgid "Protect your browsing on websites and apps."
+msgstr "Proteggi la tua navigazione su siti web e app."
+
+msgctxt "Settings_Connection_NetShield_Footer"
+msgid "Some websites may not load properly when ads and trackers are blocked."
+msgstr "Alcuni siti web potrebbero non caricarsi correttamente quando gli annunci e i tracker vengono bloccati."
+
+msgctxt "Settings_Connection_PortForwarding_ActivePort"
+msgid "Active port number:"
+msgstr "Numero di porta attivo:"
+
+msgctxt "Settings_Connection_PortForwarding_Loading"
+msgid "Loading..."
+msgstr "Caricamento in corso..."
+
+msgctxt "Settings_Connection_PortForwarding_Unavailable"
+msgid "Unavailable"
+msgstr "Non disponibile"
+
+msgctxt "Settings_Connection_PortForwarding_ActivePort_Copy"
+msgid "Copy port number"
+msgstr "Copia il numero della porta"
+
+msgctxt "Settings_Connection_PortForwarding_LastChanged"
+msgid "Last changed: %1"
+msgstr "Ultima modifica: %1"
+
+msgctxt "Settings_Connection_PortForwarding_Description"
+msgid "Improves torrenting and gaming speeds by allowing direct P2P connections through a designated port."
+msgstr "Migliora la velocità di torrenting e di gioco consentendo connessioni P2P dirette tramite una porta dedicata."
+
+msgctxt "Settings_Connection_PortForwarding_Footer"
+msgid "To use port forwarding, please connect to a server that supports P2P."
+msgstr "Per utilizzare il port forwarding, connettiti a un server che supporta il P2P."
+
+msgctxt "Settings_Connection_PortForwarding_Notifications"
+msgid "Notifications"
+msgstr "Notifiche"
+
+msgctxt "Settings_Connection_PortForwarding_Notifications_Description"
+msgid "Get notified when your active port number changes."
+msgstr "Ricevi una notifica quando il tuo numero di porta attivo cambia."
+
+msgctxt "Settings_Connection_SplitTunneling_Description"
+msgid "Customize your connection by deciding which apps and IP addresses are protected by VPN."
+msgstr "Personalizza la tua connessione decidendo quali app e indirizzi IP vengono protetti dalla VPN."
+
+msgctxt "Settings_Connection_SplitTunneling_Inverse"
+msgid "Include mode"
+msgstr "Modalità d'inclusione"
+
+msgctxt "Settings_Connection_SplitTunneling_Inverse_Short"
+msgid "Include"
+msgstr "Includi"
+
+msgctxt "Settings_Connection_SplitTunneling_Inverse_Description"
+msgid "Only selected apps and IP addresses connect through VPN, all other traffic is unprotected."
+msgstr "Solamente le app e gli indirizzi IP selezionati si connettono tramite VPN, tutto il resto del traffico non è protetto."
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_AddNew"
+msgid "Add new IPv4 or IPv6 address"
+msgstr "Aggiungi nuovo indirizzo IPv4 o IPv6"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Select"
+msgid "Select IP addresses"
+msgstr "Seleziona indirizzi IP"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Excluded_Header"
+msgid "Excluded IP addresses"
+msgstr "Indirizzi IP esclusi"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Excluded_FormattedHeader"
+msgid "Excluded IP addresses (%1)"
+msgstr "Indirizzi IP esclusi (%1)"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Excluded_Description"
+msgid "Select IP addresses which will be excluded from the VPN connection"
+msgstr "Seleziona gli indirizzi IP che verranno esclusi dalla connessione VPN"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Included_Header"
+msgid "Included IP addresses"
+msgstr "Indirizzi IP inclusi"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Included_FormattedHeader"
+msgid "Included IP addresses (%1)"
+msgstr "Indirizzi IP inclusi (%1)"
+
+msgctxt "Settings_Connection_SplitTunneling_IpAddresses_Included_Description"
+msgid "Select IP addresses which will be included in the VPN connection"
+msgstr "Seleziona gli indirizzi IP che verranno inclusi nella connessione VPN"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Select"
+msgid "Select apps"
+msgstr "Seleziona app"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Excluded_Header"
+msgid "Excluded apps"
+msgstr "App escluse"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Excluded_FormattedHeader"
+msgid "Excluded apps (%1)"
+msgstr "App escluse (%1)"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Excluded_Description"
+msgid "Select apps which will be excluded from the VPN connection"
+msgstr "Seleziona le app che desideri escludere dalla connessione VPN"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Included_Header"
+msgid "Included apps"
+msgstr "App incluse"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Included_FormattedHeader"
+msgid "Included apps (%1)"
+msgstr "App incluse (%1)"
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_Included_Description"
+msgid "Select apps which will be included in the VPN connection"
+msgstr "Seleziona le app che desideri includere nella connessione VPN"
+
+msgctxt "Settings_Common_IpAddresses_Watermark"
+msgid "192.0.2.0"
+msgstr "192.0.2.0"
+
+msgctxt "Settings_Common_IpAddresses_Invalid"
+msgid "Enter a valid IPv4 or IPv6 address"
+msgstr "Inserisci un indirizzo IPv4 o IPv6 valido"
+
+msgctxt "Settings_Common_IpAddresses_AlreadyExists"
+msgid "Address already added"
+msgstr "Indirizzo già aggiunto"
+
+msgctxt "Settings_Connection_SplitTunneling_Standard"
+msgid "Exclude mode"
+msgstr "Modalità di esclusione"
+
+msgctxt "Settings_Connection_SplitTunneling_Standard_Short"
+msgid "Exclude"
+msgstr "Escludi"
+
+msgctxt "Settings_Connection_SplitTunneling_Standard_Description"
+msgid "Selected apps and IP addresses are excluded from your VPN connection."
+msgstr "Le app e gli indirizzi IP selezionati sono esclusi dalla connessione VPN."
+
+msgctxt "Settings_Connection_SplitTunneling_Apps_FilesFilterName"
+msgid "App files"
+msgstr "File dell'app"
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Conflict_Description"
+msgid "You won't be able to use NetShield when connected with a custom DNS server."
+msgstr "Non potrai utilizzare NetShield quando sei connesso a un server DNS personalizzato."
+
+msgctxt "Settings_Connection_Advanced_CustomDnsServers_Conflict_Title"
+msgid "Enable custom DNS servers?"
+msgstr "Vuoi abilitare i server DNS personalizzati?"
+
+msgctxt "Settings_Connection_NetShield_Conflict_Information"
+msgid "NetShield is not compatible with Custom DNS."
+msgstr "NetShield non è compatibile con un DNS personalizzato."
+
+msgctxt "Settings_Connection_CustomDns_Conflict_Information_WhenEnabled"
+msgid "Custom DNS is disabled because you're currently connected to a profile with NetShield enabled."
+msgstr "Il DNS personalizzato non può essere attivato perché hai effettuato la connessione a un profilo in cui NetShield è abilitato."
+
+msgctxt "Settings_Connection_CustomDns_Conflict_Information_WhenDisabled"
+msgid "Custom DNS can't be turned on because you're connected to a profile with NetShield enabled."
+msgstr "Il DNS personalizzato non può essere attivato perché hai effettuato la connessione a un profilo in cui NetShield è abilitato."
+
+msgctxt "Settings_Connection_NetShield_Conflict_Description"
+msgid "You won't be able to connect with a custom DNS server when NetShield is enabled."
+msgstr "Non potrai connetterti a un server DNS personalizzato quando NetShield è abilitato."
+
+msgctxt "Settings_Connection_NetShield_Conflict_Title"
+msgid "Enable NetShield?"
+msgstr "Vuoi abilitare NetShield?"
+
+msgctxt "Profile_NetShield_Conflict_Description"
+msgid "This will disable custom DNS for this profile."
+msgstr "Disabiliterà il DNS personalizzato per questo profilo."
+
+msgctxt "Settings_Connection_NetShield_BlockMalwareOnly"
+msgid "Block malware only"
+msgstr "Blocca solo malware"
+
+msgctxt "Settings_Connection_NetShield_BlockAdsMalwareTrackers"
+msgid "Block ads, trackers, and malware"
+msgstr "Blocca annunci, tracker e malware"
+
+msgctxt "Settings_Connection_NetShield_BlockAdsMalwareTrackersAdultContent"
+msgid "Block ads, trackers, malware, and adult content"
+msgstr "Blocca annunci pubblicitari, tracker, malware e contenuti per adulti"
+
+msgctxt "Settings_Connection_Advanced_NatType_Conflict_Description"
+msgid "You won't be able to use port forwarding with Moderate NAT."
+msgstr "Non potrai utilizzare il port forwarding con NAT moderato."
+
+msgctxt "Settings_Connection_Advanced_NatType_Conflict_Title"
+msgid "Enable Moderate NAT?"
+msgstr "Vuoi abilitare il NAT Moderato?"
+
+msgctxt "Profile_NatType_Conflict_Description"
+msgid "This will disable port forwarding for this profile."
+msgstr "Disabiliterà il port forwarding per questo profilo."
+
+msgctxt "Settings_Connection_PortForwarding_Conflict_Description"
+msgid "You won't be able to use Moderate NAT when port forwarding is enabled."
+msgstr "Non potrai utilizzare il NAT Moderato quando il port forwarding è abilitato."
+
+msgctxt "Settings_Connection_PortForwarding_Conflict_Title"
+msgid "Enable port forwarding?"
+msgstr "Vuoi abilitare port forwarding?"
+
+msgctxt "Profile_PortForwarding_Conflict_Description"
+msgid "This will change the NAT type for this profile to Strict (type 3)."
+msgstr "Cambierà il tipo di NAT per questo profilo in Rigoroso (tipo 3)."
+
+msgctxt "Countries"
+msgid "Countries"
+msgstr "Paesi"
+
+msgctxt "Countries_All"
+msgid "All"
+msgstr "Tutti"
+
+msgctxt "Countries_P2P"
+msgid "P2P"
+msgstr "P2P"
+
+msgctxt "Countries_P2P_Description"
+msgid "Download files over P2P (peer-to-peer) networks and enhance your online gaming and video calling experience."
+msgstr "Scarica file su reti P2P (peer-to-peer) e migliora la tua esperienza di gioco online e di videochiamate."
+
+msgctxt "Countries_SecureCore"
+msgid "Secure Core"
+msgstr "Secure Core"
+
+msgctxt "Countries_SecureCore_Description"
+msgid "Add another layer of encryption to your VPN connection."
+msgstr "Aggiungi un ulteriore livello di crittografia alla tua connessione VPN."
+
+msgctxt "Countries_Tor"
+msgid "Tor"
+msgstr "Tor"
+
+msgctxt "Countries_Tor_Description"
+msgid "Use the Tor network over your VPN connection for extra privacy."
+msgstr "Utilizza la rete Tor tramite la tua connessione VPN per una maggiore privacy."
+
+msgctxt "Overlay_P2P_Title"
+msgid "P2P"
+msgstr "P2P"
+
+msgctxt "Overlay_P2P_LearnMore"
+msgid "What is P2P?"
+msgstr "Cosa è il P2P?"
+
+msgctxt "Overlay_P2P_Bullet1_Header"
+msgid "What is P2P VPN?"
+msgstr "Cos’è la VPN P2P?"
+
+msgctxt "Overlay_P2P_Bullet1_Description"
+msgid "Our P2P (peer-to-peer) servers let you access P2P networks while still protecting your IP address and online activity."
+msgstr "I nostri server P2P (peer-to-peer) ti consentono di accedere alle reti P2P proteggendo allo stesso tempo il tuo indirizzo IP e la tua attività online."
+
+msgctxt "Overlay_P2P_Bullet2_Header"
+msgid "What is a P2P network?"
+msgstr "Cos'è una rete P2P?"
+
+msgctxt "Overlay_P2P_Bullet2_Description"
+msgid "P2P networks allow two devices to connect and transfer data without passing through a central server. "
+msgstr "Le reti P2P consentono a due dispositivi di connettersi e trasferire dati senza passare attraverso un server centrale. "
+
+msgctxt "Overlay_P2P_Bullet3_Header"
+msgid "What are P2P networks used for?"
+msgstr "A cosa servono le reti P2P?"
+
+msgctxt "Overlay_P2P_Bullet3_Description"
+msgid "  •  Downloading torrent files\n"
+"  •  Improving online gaming and video call performance\n"
+"  •  Connecting to local area network (LAN) devices"
+msgstr "  • Download di file torrent\n"
+"  • Miglioramento delle prestazioni dei giochi online e delle videochiamate\n"
+"  • Connessione a dispositivi di rete locale (LAN)."
+
+msgctxt "Overlay_Tor_Title"
+msgid "Tor"
+msgstr "Tor"
+
+msgctxt "Overlay_Tor_Description"
+msgid "Connect to a Tor server to access hidden services and onion sites using any browser."
+msgstr "Connettiti a un server Tor per accedere a servizi nascosti e siti onion da qualsiasi browser."
+
+msgctxt "Overlay_Tor_LearnMore"
+msgid "How to access the Tor network"
+msgstr "Come accedere alla rete Tor"
+
+msgctxt "Overlay_ServerLoad_Title"
+msgid "Server Load"
+msgstr "Carico del Server"
+
+msgctxt "Overlay_ServerLoad_Description"
+msgid "Server load shows how close a server is to its maximum capacity.\\n\\nA high server load can slow down your connection."
+msgstr "Il carico del server mostra quanto un server è vicino alla sua capacità massima.\n"
+"\n"
+"Un carico elevato può rallentare la connessione."
+
+msgctxt "Overlay_ServerLoad_HighRange_Description"
+msgid "VPN may run slower than normal"
+msgstr "La VPN potrebbe essere più lenta del solito"
+
+msgctxt "Overlay_ServerLoad_HighRange_Title"
+msgid "High (91-100%)"
+msgstr "Elevato (91-100%)"
+
+msgctxt "Overlay_ServerLoad_LowRange_Description"
+msgid "Lightning fast speeds"
+msgstr "Alta velocità"
+
+msgctxt "Overlay_ServerLoad_LowRange_Title"
+msgid "Low (1-75%)"
+msgstr "Basso (1-75%)"
+
+msgctxt "Overlay_ServerLoad_MediumRange_Description"
+msgid "Unlikely to affect VPN speed"
+msgstr "Di solito non influisce sulla velocità della VPN"
+
+msgctxt "Overlay_ServerLoad_MediumRange_Title"
+msgid "Medium (76-90%)"
+msgstr "Medio (76-90%)"
+
+msgctxt "Overlay_ServerLoad_LearnMore"
+msgid "What is server load?"
+msgstr "Cos'è il carico del server?"
+
+msgctxt "Overlay_SmartRouting_Title"
+msgid "Smart Routing"
+msgstr "Smart Routing"
+
+msgctxt "Overlay_SmartRouting_Description1"
+msgid "Smart Routing allows us to provide VPN coverage in hard-to-reach countries."
+msgstr "Smart Routing ci permette di fornire copertura VPN in paesi difficili da raggiungere."
+
+msgctxt "Overlay_SmartRouting_Description2"
+msgid "When you connect to a Smart Routing server, you'll appear to be browsing in your destination country, even though the physical server is located elsewhere."
+msgstr "Quando ti connetti a un server Smart Routing, sembrerà che tu stia navigando nel Paese di destinazione, anche se il server fisico si trova altrove."
+
+msgctxt "Overlay_SmartRouting_Description3"
+msgid "Smart Routing is typically used to get around anti-privacy laws and other forms of censorship."
+msgstr "Smart Routing viene solitamente utilizzato per aggirare le leggi contro la privacy e altre forme di censura."
+
+msgctxt "Overlay_SmartRouting_LearnMore"
+msgid "What is Smart Routing?"
+msgstr "Cos'è lo Smart Routing?"
+
+msgctxt "Overlay_SmartRouting_Header"
+msgid "Connects you to your destination country through servers physically located elsewhere: %1."
+msgstr "Ti connette al Paese di destinazione tramite server fisicamente situati altrove: %1."
+
+msgctxt "Overlay_SecureCore_Title"
+msgid "Secure Core"
+msgstr "Secure Core"
+
+msgctxt "Overlay_SecureCore_Description1"
+msgid "Secure Core connects you to your destination server via a second, maximum security VPN server."
+msgstr "Secure Core ti connette al server di destinazione tramite un secondo server VPN con la massima sicurezza."
+
+msgctxt "Overlay_SecureCore_Description2"
+msgid "This higher level of protection may cause higher latency and slower speeds."
+msgstr "Questo livello di protezione più elevato può causare una latenza maggiore e velocità più basse."
+
+msgctxt "Overlay_SecureCore_LearnMore"
+msgid "What is Secure Core?"
+msgstr "Cos'è Secure Core?"
+
+msgctxt "Overlay_SecureCore_StandardConnection"
+msgid "Standard\\nVPN connection"
+msgstr "Connessione VPN\n"
+"standard"
+
+msgctxt "Overlay_SecureCore_StandardConnection_Privacy"
+msgid "High privacy"
+msgstr "Privacy elevata"
+
+msgctxt "Overlay_SecureCore_StandardConnection_Latency"
+msgid "Lower latency"
+msgstr "Minore latenza"
+
+msgctxt "Overlay_SecureCore_SecureCoreConnection"
+msgid "Secure Core\\nVPN connection"
+msgstr "Connessione VPN\n"
+"Secure Core"
+
+msgctxt "Overlay_SecureCore_SecureCoreConnection_Privacy"
+msgid "Advanced privacy"
+msgstr "Privacy avanzata"
+
+msgctxt "Overlay_SecureCore_SecureCoreConnection_Latency"
+msgid "Higher latency"
+msgstr "Maggiore latenza"
+
+msgctxt "Overlay_OutdatedClient_Title"
+msgid "Update Proton VPN to continue"
+msgstr "Aggiorna Proton VPN per continuare"
+
+msgctxt "Overlay_OutdatedClient_Message"
+msgid "This app version is outdated. You must update the app to continue using Proton VPN."
+msgstr "Questa versione dell'app è obsoleta. È necessario aggiornare l'app per continuare a utilizzare Proton VPN."
+
+msgctxt "Overlay_OutdatedClient_Action"
+msgid "Update now"
+msgstr "Aggiorna ora"
+
+msgctxt "Overlay_Profile_Title"
+msgid "Profiles"
+msgstr "Profili"
+
+msgctxt "Overlay_Profile_Description1"
+msgid "Profiles are custom VPN connections that you can tailor to your needs and save for quick access."
+msgstr "I profili sono connessioni VPN personalizzate che puoi adattare alle tue esigenze e salvare per un accesso rapido."
+
+msgctxt "Overlay_Profile_Description2"
+msgid "Set your preferred location and optimize your settings for security, performance, gaming, or any other scenario."
+msgstr "Imposta la tua posizione preferita e ottimizza le impostazioni per la sicurezza, le prestazioni, il gioco o qualsiasi altro scenario."
+
+msgctxt "Overlay_Profile_LearnMore"
+msgid "What is a VPN profile?"
+msgstr "Cos'è un profilo VPN?"
+
+msgctxt "Overlay_Ipv6Disabled_Title"
+msgid "IPv6 is disabled"
+msgstr "IPv6 è disabilitato"
+
+msgctxt "Overlay_Ipv6Disabled_Description"
+msgid "To include IPv6 addresses, you need to allow IPv6 connections through the VPN tunnel."
+msgstr "Per includere gli indirizzi IPv6, è necessario consentire le connessioni IPv6 attraverso il tunnel VPN."
+
+msgctxt "Overlay_Ipv6Disabled_PrimaryButton"
+msgid "Enable IPv6"
+msgstr "Abilita IPv6"
+
+msgctxt "Overlay_Ipv6Disabled_SecondaryButton"
+msgid "Not now"
+msgstr "Non ora"
+
+msgctxt "Dialogs_DisabledService_Title"
+msgid "Enable Windows Service to continue"
+msgstr "Abilita il servizio Windows per continuare"
+
+msgctxt "Dialogs_DisabledService_Description"
+msgid "Looks like the Proton VPN Service is disabled. You'll need to re-enable the service to connect."
+msgstr "Sembra che il servizio Proton VPN sia disabilitato. Per connetterti, abilitalo di nuovo."
+
+msgctxt "Connections_Fastest"
+msgid "Fastest"
+msgstr "Più veloce"
+
+msgctxt "Server"
+msgid "Server"
+msgstr "Server"
+
+msgctxt "Servers"
+msgid "Servers"
+msgstr "Server"
+
+msgctxt "Countries_ServerLoad"
+msgid "Server load"
+msgstr "Carico del server"
+
+msgctxt "Countries_SmartRouting"
+msgid "Smart routing"
+msgstr "Smart routing"
+
+msgctxt "Countries_SmartRouting_RoutedThrough"
+msgid "Smart routed through %1"
+msgstr "Smart ha attraversato %1"
+
+msgctxt "Login_Error_SessionExpired"
+msgid "Your session has expired. Please sign in again."
+msgstr "La tua sessione è scaduta. Effettua nuovamente l'accesso."
+
+msgctxt "Notifications_PortForwarding_Description"
+msgid "Go to your torrent client or P2P app and enter this number."
+msgstr "Vai al tuo client torrent o app P2P e inserisci questo numero."
+
+msgctxt "Notifications_PortForwarding_CopyPortNumber"
+msgid "Copy port number"
+msgstr "Copia il numero della porta"
+
+msgctxt "Notifications_KillSwitch_Description"
+msgid "To protect your IP address, kill switch is blocking your internet connection."
+msgstr "Per proteggere il tuo indirizzo IP, il kill switch sta bloccando la connessione Internet."
+
+msgctxt "Notifications_UnsecureWifi_Title"
+msgid "Unsecured Wi-Fi connection detected"
+msgstr "Rilevazione di una connessione Wi-Fi non protetta"
+
+msgctxt "Notifications_UnsecureWifi_Description"
+msgid "Public Wi-Fi networks are more vulnerable to security threats. Connect to VPN to browse safely."
+msgstr "Le reti Wi-Fi pubbliche sono più vulnerabili alle minacce. Connettiti alla VPN per navigare in sicurezza."
+
+msgctxt "Notifications_SessionLimit_Description"
+msgid "You've reached your maximum device limit. To reconnect to VPN, please disconnect from another device."
+msgstr "Hai raggiunto il limite massimo di dispositivi. Per riconnetterti alla VPN, disconnettiti da un altro dispositivo."
+
+msgctxt "VpnProtocol_OpenVPN_Tcp"
+msgid "OpenVPN (TCP)"
+msgstr "OpenVPN (TCP)"
+
+msgctxt "VpnProtocol_OpenVPN_Tcp_Description"
+msgid "Established, well-tested, and secure"
+msgstr "Solida, ben testata e sicura"
+
+msgctxt "VpnProtocol_OpenVPN_Udp"
+msgid "OpenVPN (UDP)"
+msgstr "OpenVPN (UDP)"
+
+msgctxt "VpnProtocol_OpenVPN_Udp_Description"
+msgid "Established, well-tested, and secure"
+msgstr "Solida, ben testata e sicura"
+
+msgctxt "VpnProtocol_Smart"
+msgid "Smart"
+msgstr "Smart"
+
+msgctxt "VpnProtocol_WireGuard_Udp"
+msgid "WireGuard (UDP)"
+msgstr "WireGuard (UDP)"
+
+msgctxt "VpnProtocol_WireGuard_Udp_Description"
+msgid "State-of-the-art protocol for security and performance"
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni"
+
+msgctxt "VpnProtocol_WireGuard_Tcp"
+msgid "WireGuard (TCP)"
+msgstr "WireGuard (TCP)"
+
+msgctxt "VpnProtocol_WireGuard_Tcp_Description"
+msgid "State-of-the-art protocol for security and performance"
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni"
+
+msgctxt "VpnProtocol_WireGuard_Tls"
+msgid "Stealth"
+msgstr "Stealth"
+
+msgctxt "VpnProtocol_WireGuard_Tls_Description"
+msgid "Overcomes VPN blocks by hiding your connection from censors"
+msgstr "Supera i blocchi VPN nascondendo la tua connessione ai censori"
+
+msgctxt "VpnProtocol_ProTun_Udp"
+msgid "Proton WireGuard (UDP)"
+msgstr "Proton WireGuard (UDP)"
+
+msgctxt "VpnProtocol_ProTun_Udp_Description"
+msgid "State-of-the-art protocol for security and performance"
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni"
+
+msgctxt "VpnProtocol_ProTun_Tcp"
+msgid "Proton WireGuard (TCP)"
+msgstr "Proton WireGuard (TCP)"
+
+msgctxt "VpnProtocol_ProTun_Tcp_Description"
+msgid "State-of-the-art protocol for security and performance"
+msgstr "Protocollo all'avanguardia per sicurezza e prestazioni"
+
+msgctxt "VpnProtocol_ProTun_Tls"
+msgid "Proton Stealth"
+msgstr "Proton Stealth"
+
+msgctxt "VpnProtocol_ProTun_Tls_Description"
+msgid "Overcomes VPN blocks by hiding your connection from censors"
+msgstr "Supera i blocchi VPN nascondendo la tua connessione ai censori"
+
+msgctxt "SignIn_Form_Email"
+msgid "Email"
+msgstr "Email"
+
+msgctxt "SignIn_Form_SignInWithSso"
+msgid "Sign in with SSO"
+msgstr "Accedi con SSO"
+
+msgctxt "Login_Error_GetSessionDetailsFailed"
+msgid "An error occured when retrieving the session details. Please try again."
+msgstr "Si è verificato un errore durante il caricamento dei dettagli della sessione. Riprova."
+
+msgctxt "Login_Error_SsoAuthFailed"
+msgid "SSO Authentication failed. Please try again."
+msgstr "Autenticazione SSO non riuscita. Riprova."
+
+msgctxt "Connection_Error_Title"
+msgid "Connection failed"
+msgstr "Connessione non riuscita"
+
+msgctxt "Connection_Error_NoServers"
+msgid "All servers in your selection are unavailable. Please expand your selection or try again later."
+msgstr "I server nella tua selezione non sono disponibili. Espandi la selezione o riprova più tardi."
+
+msgctxt "Connection_Error_NoServers_Profile"
+msgid "Your server selection for '%1' is unavailable. Select a different server or try again later."
+msgstr "La selezione del server per '%1' non è disponibile. Seleziona un server diverso o riprova più tardi."
+
+msgctxt "Connection_Error_AllServersExcluded"
+msgid "Your preferences exclude all available servers. Adjust exclusions to connect."
+msgstr "Le opzioni escludono tutti i server disponibili. Aggiusta gli errori di connessione"
+
+msgctxt "Connection_Error_AllServersExcluded_Action"
+msgid "Excluded locations"
+msgstr "Posizioni escluse"
+
+msgctxt "Connection_Error_TapAdapterInUse"
+msgid "Your network adapter is currently in use."
+msgstr "La tua scheda di rete è attualmente in uso."
+
+msgctxt "Connection_Error_TapRequiresUpdate"
+msgid "The network adapter version is outdated."
+msgstr "La versione dell'adattatore di rete è obsoleta."
+
+msgctxt "Connection_Error_TlsCertificate"
+msgid "There's a problem validating the VPN server certificate, which might indicate that the network connection is being tampered with or the server you are trying to connect to has a configuration problem. Get help from our customer support by sending an Issue Report."
+msgstr "C'è un problema nella convalida del certificato del server VPN, ciò potrebbe indicare che la connessione di rete è stata manomessa o che il server a cui stai tentando di connetterti ha un problema di configurazione. Chiedi aiuto al nostro servizio di assistenza clienti segnalando un problema."
+
+msgctxt "Connection_Error_WireGuardAdapterInUse"
+msgid "Your device's WireGuard adapter is in use. Disconnect from any other VPN running on your device, then try again."
+msgstr "L'adattatore WireGuard del tuo dispositivo è in uso. Esegui la disconnessione da altre VPN attive sul tuo dispositivo e riprova."
+
+msgctxt "Connection_Error_NoTapAdapters"
+msgid "The network adapter is missing."
+msgstr "Adattatore di rete mancante."
+
+msgctxt "Connection_Error_ReportAnIssue"
+msgid "Report an issue"
+msgstr "Segnala un problema"
+
+msgctxt "Connection_Error_EditProfile"
+msgid "Edit profile"
+msgstr "Modifica profilo"
+
+msgctxt "Connection_Error_RpcServerUnavailable"
+msgid "Proton VPN can't connect because the RPC server is unavailable on your system."
+msgstr "Proton VPN non può connettersi perché il server RPC non è disponibile sul tuo sistema."
+
+msgctxt "Connection_Error_ViewPossibleSolutions"
+msgid "View fixes"
+msgstr "Visualizza soluzioni"
+
+msgctxt "Connection_Error_SessionLimitReachedFreeUser"
+msgid "You have reached your maximum device limit. Please disconnect another device to connect this one or upgrade to PLUS to get up to 10 devices connected at the same time."
+msgstr "Hai raggiunto il limite massimo di dispositivi. Disconnetti un dispositivo per connettere questo o effettua l'upgrade a Plus per connettere fino a 10 dispositivi nello stesso momento."
+
+msgctxt "Connection_Error_SessionLimitReachedPaidUser"
+msgid "You have reached your maximum device limit. Please disconnect another device to connect this one."
+msgstr "Hai raggiunto il limite massimo di dispositivi. Disconnetti un dispositivo per connettere questo."
+
+msgctxt "Connection_Error_Unknown"
+msgid "Check your internet connection and try again. If that doesn't work, contact our customer support team.\\n\\nError code: %1"
+msgstr "Controlla la tua connessione internet e riprova. Se non funziona, contatta il nostro team di assistenza clienti.\n"
+"\n"
+"Codice errore: %1"
+
+msgctxt "Connection_Error_TwoFactorRequired_Title"
+msgid "Two-factor authentication (2FA) required"
+msgstr "Autenticazione a due fattori (2FA) richiesta"
+
+msgctxt "Connection_Error_TwoFactorRequired_Description"
+msgid "To connect to VPN, go to your organization's 2FA portal and tap your security key."
+msgstr "Per connetterti alla VPN, vai al portale 2FA della tua organizzazione e premi sulla tua chiave di sicurezza."
+
+msgctxt "Connection_Error_ConflictingAdapter_Title"
+msgid "Another app might be preventing Proton VPN from connecting"
+msgstr "Un'altra app potrebbe impedire la connessione di Proton VPN"
+
+msgctxt "Connection_Error_ConflictingAdapter_Description"
+msgid "To fix it, close or uninstall the app associated with:"
+msgstr "Per risolvere il problema, chiudi o disinstalla l'app associata a:"
+
+msgctxt "Settings_Connection_Advanced_Ipv6LeakProtection"
+msgid "IPv6 leak protection"
+msgstr "Protezione dalle perdite IPv6"
+
+msgctxt "Settings_Connection_Advanced_Ipv6LeakProtection_Description"
+msgid "Prevents data leaks by blocking IPv6 traffic that doesn't pass through the VPN tunnel."
+msgstr "Impedisce le perdite di dati bloccando il traffico IPv6 che non passa attraverso il tunnel VPN."
+
+msgctxt "Settings_General_AutomaticUpdates"
+msgid "Automatic updates"
+msgstr "Aggiornamenti automatici"
+
+msgctxt "Settings_General_AutomaticUpdates_Description"
+msgid "Automatically check and install Proton VPN updates."
+msgstr "Verifica e installa automaticamente gli aggiornamenti di Proton VPN."
+
+msgctxt "Settings_General_OpenVpnNetworkDriver"
+msgid "OpenVPN network driver"
+msgstr "Driver di rete di OpenVPN"
+
+msgctxt "Settings_Connection_Advanced_OpenVpnDriver_Tun_Description"
+msgid "Routes traffic between different networks. TUN can be faster and more stable than TAP."
+msgstr "Traffico tra reti differenti. TUN può essere più veloce e più stabile di TAP."
+
+msgctxt "Settings_Connection_Advanced_OpenVpnDriver_Tap"
+msgid "Bridges network traffic. Slower than TUN, but needed for some legacy or special network setups."
+msgstr "Collega il traffico di rete. Più lento di TUN, ma serve per alcune legacy o per speciali configurazioni di rete."
+
+msgctxt "Gateways_Page_Title"
+msgid "Gateways"
+msgstr "Gateway"
+
+msgctxt "Gateways_Page_Description"
+msgid "Connect to a Gateway to access your organization's VPN."
+msgstr "Connettiti a un gateway per accedere alla VPN della tua organizzazione."
+
+msgctxt "Common_Confirmation_YouWillBeDisconnected_Message"
+msgid "You'll be disconnected from VPN."
+msgstr "La VPN verrà disconnessa."
+
+msgctxt "Common_Confirmation_YouWillBeDisconnectedWithKillSwitch_Message"
+msgid "Advanced kill switch is enabled. If you continue, you will be disconnected from the internet."
+msgstr "Il kill switch avanzato è abilitato. Se continui, verrà effettuata la disconnessione da Internet."
+
+msgctxt "Common_Confirmation_KillSwitch_Message"
+msgid "Advanced kill switch is enabled. To use the internet without VPN, disable advanced kill switch."
+msgstr "Il kill switch avanzato è abilitato. Per utilizzare Internet senza VPN, disabilita il kill switch avanzato."
+
+msgctxt "Home_Account_SignOut_Confirmation_Title"
+msgid "Sign out from %1?"
+msgstr "Vuoi uscire dall'account %1?"
+
+msgctxt "Home_TitleBar_Menu_UpdateNow"
+msgid "Update now"
+msgstr "Aggiorna ora"
+
+msgctxt "Home_TitleBar_Menu_Help"
+msgid "Help"
+msgstr "Aiuto"
+
+msgctxt "Home_TitleBar_Menu_Help_WhatsTheIssue"
+msgid "What's the issue?"
+msgstr "Quale è il problema?"
+
+msgctxt "Home_TitleBar_Menu_Account"
+msgid "Account"
+msgstr "Account"
+
+msgctxt "Home_TitleBar_Menu_Settings"
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgctxt "Home_TitleBar_Menu_About"
+msgid "About"
+msgstr "Informazioni"
+
+msgctxt "Home_TitleBar_Menu_Signout"
+msgid "Sign out"
+msgstr "Esci"
+
+msgctxt "Home_TitleBar_Menu_ExitTheApp"
+msgid "Exit the app"
+msgstr "Esci dall'app"
+
+msgctxt "Tray_Actions_ExitApplication"
+msgid "Exit"
+msgstr "Chiudi"
+
+msgctxt "Tray_Actions_OpenApplication"
+msgid "Open %1"
+msgstr "Apri %1"
+
+msgctxt "Tray_Actions_OpenApplicationToSignIn"
+msgid "Open app to sign in"
+msgstr "Apri l'app per accedere"
+
+msgctxt "System_Tray_Actions_OpenApplication"
+msgid "Open %1"
+msgstr "Apri %1"
+
+msgctxt "System_Tray_Actions_ExitApplication"
+msgid "Exit"
+msgstr "Esci"
+
+msgctxt "System_Tray_Actions_Connect"
+msgid "Connect"
+msgstr "Connetti"
+
+msgctxt "System_Tray_Actions_Disconnect"
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+msgctxt "Exit_Confirmation_Title"
+msgid "Exit Proton VPN?"
+msgstr "Vuoi uscire da Proton VPN?"
+
+msgctxt "Exit_Title"
+msgid "Exit Proton VPN"
+msgstr "Esci da Proton VPN"
+
+msgctxt "Exit_Message"
+msgid "Disconnecting from VPN..."
+msgstr "Disconnessione dalla VPN in corso..."
+
+msgctxt "Common_Actions_Update"
+msgid "Update"
+msgstr "Aggiorna"
+
+msgctxt "Common_Actions_Install"
+msgid "Install"
+msgstr "Installa"
+
+msgctxt "Common_Actions_Restart"
+msgid "Restart"
+msgstr "Riavvia"
+
+msgctxt "Common_Actions_Exit_ProtonVPN"
+msgid "Exit Proton VPN"
+msgstr "Esci da Proton VPN"
+
+msgctxt "Dialogs_UpdateConfirmation_Title_Restart"
+msgid "Restart Proton VPN to complete update"
+msgstr "Per completare l'aggiornamento, riavvia Proton VPN"
+
+msgctxt "Dialogs_UpdateConfirmation_Title_Install"
+msgid "Install update?"
+msgstr "Vuoi installare l'aggiornamento?"
+
+msgctxt "Dialogs_UpdateConfirmation_Message_KillSwitchOff"
+msgid "This will disconnect you from VPN. Any active internet connections will be temporarily unprotected."
+msgstr "Se procedi, ti disconnetterai dalla VPN e tutte le connessioni Internet attive saranno temporaneamente non protette."
+
+msgctxt "Dialogs_UpdateConfirmation_Message_KillSwitchOn"
+msgid "This will disconnect you from VPN and temporarily disable kill switch. Any active internet connections will be temporarily unprotected."
+msgstr "Se procedi, ti disconnetterai dalla VPN e il kill switch verrà temporaneamente disabilitato. Tutte le connessioni Internet attive saranno temporaneamente non protette."
+
+msgctxt "Dialogs_P2PDetection_WindowTitle"
+msgid "Discover VPN Plus"
+msgstr "Scopri VPN Plus"
+
+msgctxt "Dialogs_P2PDetection_Title"
+msgid "P2P is not allowed on free VPN servers"
+msgstr "Il P2P non è consentito sui server VPN gratuiti"
+
+msgctxt "Dialogs_P2PDetection_Description"
+msgid "Upgrade to unlock P2P (peer-to-peer) servers for fast online gaming and torrenting, or end your P2P activity to restore your connection."
+msgstr "Effettua l'upgrade per sbloccare i server P2P (peer-to-peer) per il gaming online veloce e il torrenting, oppure interrompi la tua attività P2P per ripristinare la tua connessione."
+
+msgctxt "Dialogs_StreamingDetection_WindowTitle"
+msgid "Discover VPN Plus"
+msgstr "Scopri VPN Plus"
+
+msgctxt "Dialogs_StreamingWarning_Title"
+msgid "Upgrade to bypass VPN blocks"
+msgstr "Effettua l'upgrade per aggirare i blocchi VPN"
+
+msgctxt "Dialogs_StreamingWarning_Description"
+msgid "VPN Plus servers let you enjoy your favorite movies and TV shows from around the world."
+msgstr "I server VPN Plus ti permettono di goderti i tuoi film e programmi TV preferiti da tutto il mondo."
+
+msgctxt "Connection_Error_MissingConnectionCertificate"
+msgid "Proton VPN failed to fetch authentication certificate due to network issue."
+msgstr "Proton VPN non è riuscito a recuperare il certificato di autenticazione a causa di un problema di rete."
+
+msgctxt "Connection_Error_MobileHotspotEnabled"
+msgid "The connection was blocked by network settings on your device. This may be caused by a mobile hotspot, another VPN application, or virtual machine software. Please review your network configuration or contact support for assistance."
+msgstr "La connessione è stata bloccata dalle impostazioni di rete sul tuo dispositivo. Questo potrebbe essere causato da un hotspot mobile, un'altra applicazione VPN o un software di macchina virtuale. Rivedi la tua configurazione di rete o contatta il supporto per assistenza."
+
+msgctxt "Connection_Error_ServerValidation"
+msgid "The server details couldn't be verified. Try another server, or report the issue to our Customer Support team."
+msgstr "Non è stato possibile verificare i dettagli del server. Prova con un altro server oppure segnala il problema al nostro team di assistenza clienti."
+
+msgctxt "Connection_Intent_AutoSelected"
+msgid "Auto-selected from"
+msgstr "Selezionato automaticamente tra"
+
+msgctxt "Server_Fastest_Free"
+msgid "Fastest free server"
+msgstr "Server gratuito più veloce"
+
+msgctxt "Server_Free"
+msgid "Free server"
+msgstr "Server gratuito"
+
+msgctxt "Home_FreeConnections_About"
+msgid "More information about free connections"
+msgstr "Scopri di più sulle connessioni gratuite"
+
+msgctxt "Home_ConnectionCard_ChangeServer"
+msgid "Change server"
+msgstr "Cambia server"
+
+msgctxt "Dialogs_FreeConnections_Description_One"
+msgid "Proton Free automatically connects you to the fastest available free server from our %1 free country. This will normally be the closest server to your location."
+msgstr "Proton Free ti connette automaticamente al server gratuito più veloce disponibile in %1 Paese gratuito. Solitamente è il server più vicino alla tua posizione."
+
+msgctxt "Dialogs_FreeConnections_Description_Other"
+msgid "Proton Free automatically connects you to the fastest available free server from our %1 free countries. This will normally be the closest server to your location."
+msgstr "Proton Free ti connette automaticamente al server gratuito più veloce disponibile in %1 Paesi gratuiti. Solitamente è il server più vicino alla tua posizione."
+
+msgctxt "Dialogs_FreeConnections_Header_One"
+msgid "Free server country (%1)"
+msgstr "Paese con server gratuiti (%1)"
+
+msgctxt "Dialogs_FreeConnections_Header_Other"
+msgid "Free server countries (%1)"
+msgstr "Paesi con server gratuiti (%1)"
+
+msgctxt "Dialogs_FreeConnections_Title"
+msgid "Free connections"
+msgstr "Connessioni gratuite"
+
+msgctxt "FreeConnections_WorldwideCoverageUpsell"
+msgid "Get worldwide coverage with VPN Plus"
+msgstr "Ottieni una copertura globale con VPN Plus"
+
+msgctxt "Dialogs_ChangeServer_MaximumServerChangesReached"
+msgid "You've reached the maximum number of free server changes for now"
+msgstr "Hai raggiunto il numero massimo di cambi gratuiti del server per ora"
+
+msgctxt "Dialogs_ChangeServer_GetUnlimitedServerChanges"
+msgid "Get unlimited server changes with VPN Plus."
+msgstr "Ottieni cambi illimitati del server con VPN Plus."
+
+msgctxt "Settings_About_CurrentVersion"
+msgid "Current version"
+msgstr "Versione attuale"
+
+msgctxt "Settings_About_Licensing"
+msgid "Licensing"
+msgstr "Licenza"
+
+msgctxt "Settings_About_LearnMore"
+msgid "Learn more"
+msgstr "Scopri di più"
+
+msgctxt "Settings_About_Changelog"
+msgid "Changelog"
+msgstr "Changelog"
+
+msgctxt "Components_Update_UpdateAvailable"
+msgid "Update available"
+msgstr "Aggiornamento disponibile"
+
+msgctxt "Components_Update_UpdateProtonVpn"
+msgid "Update Proton VPN"
+msgstr "Aggiorna Proton VPN"
+
+msgctxt "Components_Update_MoreLikelyIssues"
+msgid "You're more likely to have issues on older versions of Proton VPN."
+msgstr "Se mantieni una delle versioni precedenti di Proton VPN, sarà più probabile riscontrare problemi."
+
+msgctxt "Components_Update_GetMostFromYourVpn"
+msgid "Get the most from your VPN by updating to the latest version of the app."
+msgstr "Per ottenere il massimo dalla tua VPN, aggiorna l'app all'ultima versione."
+
+msgctxt "Settings_About_Title"
+msgid "About"
+msgstr "Informazioni"
+
+msgctxt "Settings_About_Loading"
+msgid "Loading"
+msgstr "Caricamento in corso"
+
+msgctxt "Settings_About_FailedToFetch"
+msgid "Failed to load changelog information."
+msgstr "Caricamento del changelog non riuscito"
+
+msgctxt "Settings_Reconnection_Title"
+msgid "Reconnect to apply changes"
+msgstr "Riconnettiti per applicare le modifiche"
+
+msgctxt "FreeConnections_SecureCoreUpsell"
+msgid "Add another layer of encryption to your VPN connection"
+msgstr "Aggiungi un ulteriore livello di crittografia alla tua connessione VPN"
+
+msgctxt "FreeConnections_P2PUpsell"
+msgid "Download files through BitTorrent and other file sharing protocols"
+msgstr "Scarica i file tramite BitTorrent e altri protocolli di condivisione dei file"
+
+msgctxt "FreeConnections_TorUpsell"
+msgid "Use the Tor network over your VPN connection for extra privacy"
+msgstr "Utilizza la rete Tor tramite la tua connessione VPN per una maggiore privacy"
+
+msgctxt "Common_Actions_TryAgain"
+msgid "Try again"
+msgstr "Riprova"
+
+msgctxt "SystemNotification_Connected"
+msgid "You are now protected"
+msgstr "La protezione ora è attiva"
+
+msgctxt "SystemNotification_Disconnected"
+msgid "Disconnected"
+msgstr "Disconnesso"
+
+msgctxt "SystemNotification_ConnectedTo"
+msgid "Connected to %1."
+msgstr "Connesso a %1."
+
+msgctxt "SystemNotification_P2PWarning_Title"
+msgid "P2P not available with VPN Free"
+msgstr "P2P non disponibile con VPN Free"
+
+msgctxt "SystemNotification_P2PWarning_Description"
+msgid "Unlock torrenting and online gaming over P2P (peer-to-peer) protocols with paid VPN servers."
+msgstr "Sblocca il torrenting e il gaming online tramite protocolli P2P (peer-to-peer) con i server VPN a pagamento."
+
+msgctxt "SystemNotification_StreamingWarning_Title"
+msgid "Blocked website?"
+msgstr "Sito web bloccato?"
+
+msgctxt "SystemNotification_StreamingWarning_Description"
+msgid "Some websites and streaming services block free VPN users. Upgrade to Proton VPN Plus to bypass these blocks."
+msgstr "Alcuni siti web e servizi di streaming bloccano gli utenti di VPN gratuite. Effettua l'upgrade a Proton VPN Plus per aggirare questi blocchi."
+
+msgctxt "UpsellBanner_WrongCountry_Description"
+msgid "Upgrade to choose any server."
+msgstr "Effettua l'upgrade per scegliere qualsiasi server."
+
+msgctxt "UpsellBanner_WrongCountry_Title"
+msgid "Not the country you wanted?"
+msgstr "Non è il Paese che cercavi?"
+
+msgctxt "UpsellBanner_P2P_Title"
+msgid "P2P support"
+msgstr "Supporto P2P"
+
+msgctxt "UpsellBanner_P2P_Description"
+msgid "Download files through BitTorrent and other file sharing protocols."
+msgstr "Scarica i file tramite BitTorrent e altri protocolli di condivisione dei file."
+
+msgctxt "Settings_Common_Apply"
+msgid "Apply"
+msgstr "Applica"
+
+msgctxt "Upsell_Carousel_Title"
+msgid "Discover VPN Plus"
+msgstr "Scopri VPN Plus"
+
+msgctxt "Upsell_Carousel_AdvancedSettings"
+msgid "Unlock advanced VPN customization"
+msgstr "Sblocca la personalizzazione VPN avanzata"
+
+msgctxt "Upsell_Carousel_AdvancedSettings_DNS"
+msgid "Connect to VPN with your custom Domain Name System (DNS)"
+msgstr "Connettiti a una VPN con il tuo sistema dei nomi di domino (DNS) personalizzato"
+
+msgctxt "Upsell_Carousel_AdvancedSettings_LAN"
+msgid "Access devices on your local area network (LAN) while connected"
+msgstr "Accedi ai dispositivi sulla tua rete locale (LAN) durante la connessione"
+
+msgctxt "Upsell_Carousel_AdvancedSettings_ModerateNAT"
+msgid "Level up your gaming experience by switching to NAT type 2 (moderate)"
+msgstr "Migliora la tua esperienza di gioco passando al NAT di tipo 2 (moderato)"
+
+msgctxt "Upsell_Carousel_MultipleDevices"
+msgid "Connect up to 10 devices at once"
+msgstr "Connetti fino a 10 dispositivi contemporaneamente"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms"
+msgid "Use Proton VPN on different platforms"
+msgstr "Utilizza Proton VPN su diverse piattaforme"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_Android"
+msgid "Android and Android TV"
+msgstr "Android e Android TV"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_Browser"
+msgid "Browser"
+msgstr "Browser"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_iOS"
+msgid "iOS"
+msgstr "iOS"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_Linux"
+msgid "Linux"
+msgstr "Linux"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_MacOS"
+msgid "macOS"
+msgstr "macOS"
+
+msgctxt "Upsell_Carousel_Platforms_More"
+msgid "+ more"
+msgstr "+ altre"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Platforms_Windows"
+msgid "Windows"
+msgstr "Windows"
+
+msgctxt "Upsell_Carousel_MultipleDevices_Privacy"
+msgid "Security and privacy on all of your devices"
+msgstr "Sicurezza e privacy su tutti i tuoi dispositivi"
+
+msgctxt "Upsell_Carousel_NetShield"
+msgid "Enjoy ad-free browsing"
+msgstr "Goditi una navigazione senza annunci"
+
+msgctxt "Upsell_Carousel_NetShield_Block"
+msgid "Block ads and trackers with NetShield"
+msgstr "Blocca annunci e tracker con NetShield"
+
+msgctxt "Upsell_Carousel_NetShield_Protection"
+msgid "Protect your device from malware"
+msgstr "Proteggi il tuo dispositivo dai malware"
+
+msgctxt "Upsell_Carousel_P2P"
+msgid "Unlock peer-to-peer downloads and file sharing (P2P)"
+msgstr "Sblocca i download peer-to-peer e la condivisione dei file (P2P)"
+
+msgctxt "Upsell_Carousel_P2P_Discretion"
+msgid "Hide your IP address from your service provider and peers"
+msgstr "Nascondi il tuo indirizzo IP al fornitore di servizi Internet e agli altri utenti"
+
+msgctxt "Upsell_Carousel_P2P_PortForwarding"
+msgid "Supercharge P2P speeds with port forwarding"
+msgstr "Aumenta la velocità P2P con il port forwarding"
+
+msgctxt "Upsell_Carousel_P2P_Speed"
+msgid "Increased upload and download speeds"
+msgstr "Velocità di upload e download aumentate"
+
+msgctxt "Upsell_Carousel_Profiles"
+msgid "Get quick access to frequent connections"
+msgstr "Ottieni un accesso rapido alle connessioni frequenti"
+
+msgctxt "Upsell_Carousel_Profiles_Creation"
+msgid "Create and save your own VPN configurations with Profiles"
+msgstr "Crea e salva le tue configurazioni VPN con Profili"
+
+msgctxt "Upsell_Carousel_Profiles_Customization"
+msgid "Customize your location, protocol, and settings"
+msgstr "Personalizza la tua posizione, il protocollo e le impostazioni"
+
+msgctxt "Upsell_Carousel_Profiles_Convenience"
+msgid "Set a profile as your default connection and connect in 1 click"
+msgstr "Imposta un profilo come connessione predefinita e connettiti con un clic"
+
+msgctxt "Upsell_Carousel_SecureCore"
+msgid "Add another layer of protection to your connection"
+msgstr "Aggiungi un ulteriore livello di protezione alla tua connessione"
+
+msgctxt "Upsell_Carousel_SecureCore_Encryption"
+msgid "Double your encryption with Secure Core"
+msgstr "Raddoppia la crittografia con Secure Core"
+
+msgctxt "Upsell_Carousel_SecureCore_Protection"
+msgid "Protect yourself from network attacks"
+msgstr "Proteggiti dagli attacchi di rete"
+
+msgctxt "Upsell_Carousel_SecureCore_Routing"
+msgid "Route through ultra secure servers in Switzerland, Sweden, and Iceland"
+msgstr "Passa attraverso server ultra sicuri in Svizzera, Svezia e Islanda"
+
+msgctxt "Upsell_Carousel_Speed"
+msgid "Browse at even higher speeds"
+msgstr "Naviga ad altissima velocità"
+
+msgctxt "Upsell_Carousel_Speed_Traffic"
+msgid "Get connection speeds of up to 10 Gbps"
+msgstr "Ottieni velocità di connessione fino a 10 Gbps"
+
+msgctxt "Upsell_Carousel_Speed_Access"
+msgid "Access faster, less crowded servers"
+msgstr "Accedi a server più veloci e meno affollati"
+
+msgctxt "Upsell_Carousel_Speed_Acceleration"
+msgid "Browse up to 400% faster with VPN Accelerator"
+msgstr "Naviga fino a 400% più velocemente con VPN Accelerator"
+
+msgctxt "Upsell_Carousel_SplitTunneling"
+msgid "Get the best of both worlds"
+msgstr "Raddoppia i vantaggi"
+
+msgctxt "Upsell_Carousel_SplitTunneling_Browsing"
+msgid "Browse from two locations at once with split tunneling"
+msgstr "Naviga da due località contemporaneamente con lo split tunneling"
+
+msgctxt "Upsell_Carousel_SplitTunneling_Configuration"
+msgid "Allow trusted apps and IP addresses to connect directly to the internet, while protecting everything else with your VPN"
+msgstr "Consenti ad app e indirizzi IP attendibili di connettersi direttamente a Internet, proteggendo tutto il resto con la tua VPN"
+
+msgctxt "Upsell_Carousel_Streaming"
+msgid "Stream your favorite movies and TV shows"
+msgstr "Guarda in streaming i tuoi film e programmi TV preferiti"
+
+msgctxt "Upsell_Carousel_Streaming_Access"
+msgid "Access geoblocked TV and movies from anywhere in the world"
+msgstr "Accedi a TV e film con restrizioni geografiche da qualsiasi parte del mondo"
+
+msgctxt "Upsell_Carousel_Streaming_Platforms_BBC"
+msgid "BBC iPlayer"
+msgstr "BBC iPlayer"
+
+msgctxt "Upsell_Carousel_Streaming_Platforms_Disney"
+msgid "Disney+"
+msgstr "Disney+"
+
+msgctxt "Upsell_Carousel_Streaming_Platforms_HBO"
+msgid "HBO Max"
+msgstr "HBO Max"
+
+msgctxt "Upsell_Carousel_Streaming_Platforms_Netflix"
+msgid "Netflix"
+msgstr "Netflix"
+
+msgctxt "Upsell_Carousel_Streaming_Platforms_PrimeVideo"
+msgid "Amazon Prime Video"
+msgstr "Amazon Prime Video"
+
+msgctxt "Upsell_Carousel_Streaming_Speed"
+msgid "Watch in 4K without buffering, slowdowns, or throttling"
+msgstr "Guarda in 4K senza buffering, rallentamenti o limitazioni"
+
+msgctxt "Upsell_Carousel_Tor"
+msgid "Access the Tor network for extra privacy"
+msgstr "Accedi alla rete Tor per una maggiore privacy"
+
+msgctxt "Upsell_Carousel_Tor_Access"
+msgid "Access hidden sites and onion sites"
+msgstr "Accedi a siti nascosti e siti onion"
+
+msgctxt "Upsell_Carousel_Tor_Browsing"
+msgid "Browse the Tor network using your regular browser"
+msgstr "Naviga nella rete Tor utilizzando il tuo browser abituale"
+
+msgctxt "Upsell_Carousel_Tor_Protection"
+msgid "Protect your personal data while browsing"
+msgstr "Proteggi i tuoi dati personali durante la navigazione"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage"
+msgid "Access over %1 in %2"
+msgstr "Accedi a oltre %1 in %2"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Selection"
+msgid "Select any country from our worldwide network"
+msgstr "Seleziona un paese qualsiasi dalla nostra rete mondiale"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Censorship"
+msgid "Bypass censorship with advanced security features"
+msgstr "Evita la censura con funzionalità di sicurezza avanzate"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Features"
+msgid "Secure streaming, torrenting, and more"
+msgstr "Streaming , torrenting e altro ancora, il tutto sicuro!"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Countries_One"
+msgid "%1 country"
+msgstr "%1 Paese"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Countries_Other"
+msgid "%1 countries"
+msgstr "%1 Paesi"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Servers_One"
+msgid "%1 secure server"
+msgstr "%1 server sicuro"
+
+msgctxt "Upsell_Carousel_WorldwideCoverage_Servers_Other"
+msgid "%1 secure servers"
+msgstr "%1 server sicuri"
+
+msgctxt "Notifications_SubscriptionExpired_Description_Connected"
+msgid "Your plan has been downgraded to Proton Free, and we're reconnecting you to the fastest free server."
+msgstr "Il tuo piano è stato riportato a Proton Free, ti stiamo ricollegando al server gratuito più veloce."
+
+msgctxt "Dialogs_SubscriptionExpired_MaybeLater"
+msgid "Maybe later"
+msgstr "Forse più tardi"
+
+msgctxt "Dialogs_Common_UpgradeToGetPlusFeatures"
+msgid "Upgrade to get access to Plus servers and features again."
+msgstr "Effettua l'upgrade per accedere nuovamente ai server e alle funzionalità Plus."
+
+msgctxt "Dialogs_Common_SubscriptionExpired"
+msgid "Subscription expired"
+msgstr "Abbonamento scaduto"
+
+msgctxt "Dialogs_Troubleshooting_Title"
+msgid "Connection help"
+msgstr "Aiuto per la connessione"
+
+msgctxt "Dialogs_Troubleshooting_Description"
+msgid "These quick fixes may help you connect to Proton."
+msgstr "Queste soluzioni rapide possono aiutarti a connetterti a Proton."
+
+msgctxt "Dialogs_Troubleshooting_CheckInternet"
+msgid "Check your internet connection"
+msgstr "Verifica la tua connessione Internet"
+
+msgctxt "Dialogs_Troubleshooting_CheckInternet_Description"
+msgid "Make sure you're online, and that your connection is stable."
+msgstr "Assicurati di essere online e che la connessione sia stabile."
+
+msgctxt "Dialogs_Troubleshooting_DifferentNetwork"
+msgid "Use a different network"
+msgstr "Utilizza una rete diversa"
+
+msgctxt "Dialogs_Troubleshooting_DifferentNetwork_Description"
+msgid "Try switching Wi-Fi networks, or use mobile data instead."
+msgstr "Prova a cambiare rete Wi-Fi oppure utilizza i dati mobili."
+
+msgctxt "Dialogs_Troubleshooting_Antivirus"
+msgid "Turn off antivirus or firewall software"
+msgstr "Disattiva il software antivirus o il firewall"
+
+msgctxt "Dialogs_Troubleshooting_Antivirus_Description"
+msgid "These programs can interfere with VPN connections."
+msgstr "Questi programmi possono interferire con le connessioni VPN."
+
+msgctxt "Dialogs_Troubleshooting_StatusPage"
+msgid "Check our status page"
+msgstr "Controlla la nostra pagina di stato"
+
+msgctxt "Dialogs_Troubleshooting_StatusPage_Description"
+msgid "Just to be sure that Proton services are running as normal."
+msgstr "Giusto per assicurarti che i servizi Proton funzionino normalmente."
+
+msgctxt "Dialogs_WelcomeToVpnPlus_Title"
+msgid "Welcome to VPN Plus"
+msgstr "Ti diamo il benvenuto in VPN Plus"
+
+msgctxt "Dialogs_WelcomeToVpnPlus_BrowseFreely"
+msgid "Browse freely from anywhere"
+msgstr "Naviga liberamente da qualsiasi luogo"
+
+msgctxt "Dialogs_WelcomeToVpnPlus_BrowseFreely_Description_One"
+msgid "Hide your virtual location and experience the internet from any one of our %1 available country."
+msgstr "Nascondi la tua posizione virtuale e naviga su Internet dal Paese disponibile (%1). "
+
+msgctxt "Dialogs_WelcomeToVpnPlus_BrowseFreely_Description_Other"
+msgid "Hide your virtual location and experience the internet from any one of our %1 available countries."
+msgstr "Nascondi la tua posizione virtuale e naviga su Internet da uno qualsiasi dei Paesi disponibili (%1)."
+
+msgctxt "Dialogs_WelcomeToVpnPlus_ProtectDevices"
+msgid "Protect 10 devices at once"
+msgstr "Proteggi 10 dispositivi contemporaneamente"
+
+msgctxt "Dialogs_WelcomeToVpnPlus_ProtectDevices_Description"
+msgid "Extend VPN protection to your desktop, mobile, browser, TV, and more. "
+msgstr "Estendi la protezione VPN a desktop, dispositivi mobili, browser, TV e altro ancora. "
+
+msgctxt "Dialogs_WelcomeToVpnPlus_Stream"
+msgid "Stream in high resolution"
+msgstr "Streaming in alta risoluzione"
+
+msgctxt "Dialogs_WelcomeToVpnPlus_Stream_Description"
+msgid "Watch movies and TV shows from around the world, without compromising on speed or quality."
+msgstr "Guarda film e programmi TV da tutto il mondo, senza compromettere la velocità o la qualità."
+
+msgctxt "Dialogs_Common_GetStarted"
+msgid "Get started"
+msgstr "Inizia"
+
+msgctxt "Dialogs_WelcomeToProton_Title"
+msgid "Welcome to Proton VPN"
+msgstr "Ti diamo il benvenuto in Proton VPN"
+
+msgctxt "Dialogs_WelcomeToVpnFree_Description"
+msgid "Browse privately, access blocked content, and enjoy digital freedom with no data or speed limits."
+msgstr "Naviga in privato, accedi ai contenuti bloccati e goditi la libertà digitale senza limiti di dati o velocità."
+
+msgctxt "Dialogs_WelcomeToVpnFree_NoLogs"
+msgid "Certified no-logs VPN"
+msgstr "VPN no-log certificata"
+
+msgctxt "Dialogs_WelcomeToVpnFree_NoLogs_Description"
+msgid "Your activity is protected by Swiss privacy laws. We'll never track you online or share your information with third parties."
+msgstr "La tua attività è protetta dalle leggi svizzere sulla privacy. Non tracceremo mai ciò che fai online e non condivideremo le tue informazioni con terze parti."
+
+msgctxt "Dialogs_WelcomeB2B_Description"
+msgid "Simple. Seamless. Secure. Protect yourself online and securely access your organization's sites, software, and files."
+msgstr "Semplice. Senza soluzione di continuità. Sicuro. Proteggiti online e accedi in modo sicuro ai siti, al software e ai file della tua organizzazione."
+
+msgctxt "Dialogs_WelcomeUnlimited_Title"
+msgid "Welcome to %1"
+msgstr "Ti diamo il benvenuto in %1"
+
+msgctxt "Dialogs_WelcomeUnlimited_Description"
+msgid "You unlocked all premium Proton VPN, Mail, Calendar, Drive, and Pass features."
+msgstr "Hai sbloccato tutte le funzionalità premium di Proton VPN, Mail, Calendario, Drive e Pass."
+
+msgctxt "Dialogs_BaseFilteringEngine_Title"
+msgid "Enable Base Filtering Engine to continue"
+msgstr "Abilita Base Filtering Engine per continuare"
+
+msgctxt "Dialogs_BaseFilteringEngine_Description"
+msgid "The Base Filtering Engine (BFE) service on your Windows device is disabled. This service needs to be enabled for Proton VPN to work properly."
+msgstr "Il servizio Base Filtering Engine (BFE) sul tuo dispositivo Windows è disabilitato. Abilitalo per consentire a Proton VPN di funzionare correttamente."
+
+msgctxt "Dialogs_BaseFilteringEngine_HowToEnable"
+msgid "How to enable Base Filtering Engine"
+msgstr "Come abilitare Base Filtering Engine"
+
+msgctxt "Dialogs_NpsSurvey_Title"
+msgid "How likely are you to recommend Proton VPN to a friend?"
+msgstr "Con quale probabilità consiglieresti Proton VPN a un amico?"
+
+msgctxt "Dialogs_NpsSurvey_LowRateDescription"
+msgid "0 is very unlikely"
+msgstr "0 è molto improbabile"
+
+msgctxt "Dialogs_NpsSurvey_HighRateDescription"
+msgid "10 is very likely"
+msgstr "10 è molto probabile"
+
+msgctxt "Dialogs_NpsSurvey_CommentLabel"
+msgid "Please let us know why you gave that rating"
+msgstr "Facci sapere perché hai dato questa valutazione"
+
+msgctxt "Dialogs_NpsSurvey_Optional"
+msgid "Optional"
+msgstr "Opzionale"
+
+msgctxt "Dialogs_NpsSurvey_SuccessTitle"
+msgid "Thanks for your feedback"
+msgstr "Grazie per la tua opinione"
+
+msgctxt "Dialogs_NpsSurvey_SuccessSubtitle"
+msgid "Your feedback helps us improve Proton VPN."
+msgstr "Il tuo feedback ci aiuta a migliorare Proton VPN."
+
+msgctxt "Dialogs_NpsSurvey_ErrorTitle"
+msgid "Something went wrong"
+msgstr "Si è verificato un errore."
+
+msgctxt "Dialogs_NpsSurvey_ErrorSubtitle"
+msgid "We couldn't send your feedback. Please check your connection and try again."
+msgstr "Non siamo riusciti a inviare il tuo feedback. Controlla la connessione e riprova."
+
+msgctxt "Dialogs_NpsSurvey_TryAgain"
+msgid "Try again"
+msgstr "Riprova"
+
+msgctxt "Dialogs_NpsSurvey_ShareAnonymously"
+msgid "Share anonymously"
+msgstr "Condividi in modo anonimo"
+
+msgctxt "Connections_Profiles_Name"
+msgid "Give your profile a name"
+msgstr "Dai un nome al tuo profilo"
+
+msgctxt "Connections_Profiles_Name_Default"
+msgid "Untitled"
+msgstr "Senza nome"
+
+msgctxt "Connections_Profiles_Name_Duplicate"
+msgid "Copy of %1"
+msgstr "Copia di %1"
+
+msgctxt "Connections_Profiles_New"
+msgid "New profile"
+msgstr "Nuovo profilo"
+
+msgctxt "Connections_Profiles_Create"
+msgid "Create profile"
+msgstr "Crea profilo"
+
+msgctxt "Connections_Profiles_Delete"
+msgid "Delete profile"
+msgstr "Elimina profilo"
+
+msgctxt "Connections_Profiles_Delete_Title"
+msgid "Delete profile?"
+msgstr "Eliminare il profilo?"
+
+msgctxt "Connections_Profiles_Delete_Message"
+msgid "'%1' will be permanently removed."
+msgstr "'%1' verrà rimosso definitivamente."
+
+msgctxt "Connections_Profiles_Empty_Title"
+msgid "Create your first profile"
+msgstr "Crea il tuo primo profilo"
+
+msgctxt "Connections_Profiles_Empty_Description"
+msgid "Profiles are saved connections with your choice of location, server, and protocol."
+msgstr "I profili sono connessioni salvate con la tua scelta di posizione, server e protocollo."
+
+msgctxt "Connections_Profiles_One"
+msgid "Profile (%1)"
+msgstr "Profilo (%1)"
+
+msgctxt "Connections_Profiles_Other"
+msgid "Profiles (%1)"
+msgstr "Profili (%1)"
+
+msgctxt "Connections_Profiles_NotAvailable_Tooltip"
+msgid "Profiles are available with VPN Plus"
+msgstr "I profili sono disponibili con VPN Plus"
+
+msgctxt "Connections_Profiles_Location_Header"
+msgid "Select connection type and location"
+msgstr "Selezione il tipo di connessione e posizione"
+
+msgctxt "Connections_Recents_Empty_Title"
+msgid "No recents yet"
+msgstr "Nessun recente ancora"
+
+msgctxt "Connections_Recents_Empty_Description"
+msgid "View your connection history here."
+msgstr "Visualizza la cronologia delle connessioni qui."
+
+msgctxt "Connections_Recents_One"
+msgid "Recent (%1)"
+msgstr "Recente (%1)"
+
+msgctxt "Connections_Recents_Other"
+msgid "Recents (%1)"
+msgstr "Recenti (%1)"
+
+msgctxt "Connections_Recents_Pinned_One"
+msgid "Pinned (%1)"
+msgstr "Fissata (%1)"
+
+msgctxt "Connections_Recents_Pinned_Other"
+msgid "Pinned (%1)"
+msgstr "Fissate (%1)"
+
+msgctxt "Connections_Country"
+msgid "Country"
+msgstr "Paese"
+
+msgctxt "Connections_Country_Middle"
+msgid "Middle country"
+msgstr "Paese di mezzo"
+
+msgctxt "Connections_Countries_One"
+msgid "Country (%1)"
+msgstr "Paese (%1)"
+
+msgctxt "Connections_Countries_Other"
+msgid "Countries (%1)"
+msgstr "Paesi (%1)"
+
+msgctxt "Connections_State"
+msgid "State"
+msgstr "Stato"
+
+msgctxt "Connections_States_One"
+msgid "State (%1)"
+msgstr "Stato (%1)"
+
+msgctxt "Connections_States_Other"
+msgid "States (%1)"
+msgstr "Stati (%1)"
+
+msgctxt "Connections_City"
+msgid "City"
+msgstr "Città"
+
+msgctxt "Connections_Cities_One"
+msgid "City (%1)"
+msgstr "Città (%1)"
+
+msgctxt "Connections_Cities_Other"
+msgid "Cities (%1)"
+msgstr "Città (%1)"
+
+msgctxt "Connections_Servers_One"
+msgid "Server"
+msgstr "Server"
+
+msgctxt "Connections_Servers_Other"
+msgid "Servers"
+msgstr "Server"
+
+msgctxt "Connections_Free_Servers_One"
+msgid "Free server"
+msgstr "Server gratuito"
+
+msgctxt "Connections_Free_Servers_Other"
+msgid "Free servers"
+msgstr "Server gratuiti"
+
+msgctxt "Connections_P2P_Countries_One"
+msgid "P2P country (%1)"
+msgstr "Paese P2P (%1)"
+
+msgctxt "Connections_P2P_Countries_Other"
+msgid "P2P countries (%1)"
+msgstr "Paesi P2P (%1)"
+
+msgctxt "Connections_P2P_States_One"
+msgid "P2P state (%1)"
+msgstr "Stato P2P (%1)"
+
+msgctxt "Connections_P2P_States_Other"
+msgid "P2P states (%1)"
+msgstr "Stati P2P (%1)"
+
+msgctxt "Connections_P2P_Cities_One"
+msgid "P2P city (%1)"
+msgstr "Città P2P (%1)"
+
+msgctxt "Connections_P2P_Cities_Other"
+msgid "P2P cities (%1)"
+msgstr "Città P2P (%1)"
+
+msgctxt "Connections_P2P_Servers_One"
+msgid "P2P server"
+msgstr "Server P2P"
+
+msgctxt "Connections_P2P_Servers_Other"
+msgid "P2P servers"
+msgstr "Server P2P"
+
+msgctxt "Connections_SecureCore_Countries_One"
+msgid "Secure Core country (%1)"
+msgstr "Paese Secure Core (%1)"
+
+msgctxt "Connections_SecureCore_Countries_Other"
+msgid "Secure Core countries (%1)"
+msgstr "Paesi Secure Core (%1)"
+
+msgctxt "Connections_SecureCore_Servers_One"
+msgid "Secure Core server"
+msgstr "Server Secure Core"
+
+msgctxt "Connections_SecureCore_Servers_Other"
+msgid "Secure Core servers"
+msgstr "Server Secure Core"
+
+msgctxt "Connections_Tor_Countries_One"
+msgid "Tor country (%1)"
+msgstr "Paese Tor (%1)"
+
+msgctxt "Connections_Tor_Countries_Other"
+msgid "Tor countries (%1)"
+msgstr "Paesi Tor (%1)"
+
+msgctxt "Connections_Tor_Servers_One"
+msgid "Tor server"
+msgstr "Server Tor"
+
+msgctxt "Connections_Tor_Servers_Other"
+msgid "Tor servers"
+msgstr "Server Tor"
+
+msgctxt "Connections_Gateway"
+msgid "Gateway"
+msgstr "Gateway"
+
+msgctxt "Connections_Gateways_One"
+msgid "Gateway (%1)"
+msgstr "Gateway (%1)"
+
+msgctxt "Connections_Gateways_Other"
+msgid "Gateways (%1)"
+msgstr "Gateway (%1)"
+
+msgctxt "Connections_Gateways_Server"
+msgid "Dedicated server"
+msgstr "Server dedicato"
+
+msgctxt "Connections_Gateways_Servers_One"
+msgid "Dedicated server (%1)"
+msgstr "Server dedicato (%1)"
+
+msgctxt "Connections_Gateways_Servers_Other"
+msgid "Dedicated servers (%1)"
+msgstr "Server dedicati (%1)"
+
+msgctxt "Connections_Country_UnderMaintenance_Title"
+msgid "Unable to connect"
+msgstr "Connessione impossibile"
+
+msgctxt "Connections_Country_UnderMaintenance"
+msgid "All servers in this country are under maintenance"
+msgstr "Tutti i server di questo Paese sono in manutenzione."
+
+msgctxt "Connections_Country_Restricted"
+msgid "Servers in this country are available with VPN Plus"
+msgstr "I server in questo Paese sono disponibili con VPN Plus"
+
+msgctxt "Connections_State_UnderMaintenance"
+msgid "All servers in this state are under maintenance."
+msgstr "Tutti i server in questa nazione sono in manutenzione."
+
+msgctxt "Connections_State_Restricted"
+msgid "Servers in this state are available with VPN Plus."
+msgstr "I server di questa nazione sono disponibili con VPN Plus."
+
+msgctxt "Connections_City_UnderMaintenance"
+msgid "All servers in this city are under maintenance"
+msgstr "Tutti i server in questa città sono in manutenzione"
+
+msgctxt "Connections_City_Restricted"
+msgid "Servers in this city are available with VPN Plus"
+msgstr "I server in questa città sono disponibili con VPN Plus"
+
+msgctxt "Connections_Server_UnderMaintenance"
+msgid "This server is under maintenance"
+msgstr "Server in manutenzione"
+
+msgctxt "Connections_Server_Restricted"
+msgid "Server available with VPN Plus"
+msgstr "Server disponibile con VPN Plus"
+
+msgctxt "Connections_Gateway_UnderMaintenance"
+msgid "All servers in this gateway are under maintenance"
+msgstr "Tutti i server in questo gateway sono in manutenzione"
+
+msgctxt "Connections_Gateway_Restricted"
+msgid "Servers in this gateway are available with VPN Plus"
+msgstr "I server in questo gateway sono disponibili con VPN Plus"
+
+msgctxt "Settings_Theme_Dark"
+msgid "Dark"
+msgstr "Scuro"
+
+msgctxt "Settings_Theme_Default"
+msgid "Default"
+msgstr "Predefinito"
+
+msgctxt "Settings_Theme_Light"
+msgid "Light"
+msgstr "Chiaro"
+
+msgctxt "SignIn_Form_Description"
+msgid "Enter your Proton Account details."
+msgstr "Inserisci i dettagli del tuo account Proton."
+
+msgctxt "SignIn_Form_Title"
+msgid "Sign in"
+msgstr "Accedi"
+
+msgctxt "Automation_Properties_Login_Page"
+msgid "Login page"
+msgstr "Pagina di login"
+
+msgctxt "Automation_Properties_Main_Page"
+msgid "Main page"
+msgstr "Pagina principale"
+
+msgctxt "Automation_Properties_NoServers_Page"
+msgid "No servers page"
+msgstr "Pagina dei server non disponibile"
+
+msgctxt "Automation_Properties_Connection_Card_Component"
+msgid "Connection card"
+msgstr "Scheda di connessione"
+
+msgctxt "Automation_Properties_Sidebar"
+msgid "Sidebar"
+msgstr "Barra laterale"
+
+msgctxt "Automation_Properties_Sidebar_Search_Results_Page"
+msgid "Search results"
+msgstr "Risultati della ricerca"
+
+msgctxt "Automation_Properties_Sidebar_Connections_Page"
+msgid "Connections page"
+msgstr "Pagina delle Connessioni"
+
+msgctxt "Automation_Properties_Sidebar_Connections_Recents_Page"
+msgid "Recents page"
+msgstr "Pagina Recenti"
+
+msgctxt "Automation_Properties_Sidebar_Connections_Countries_Page"
+msgid "Countries page"
+msgstr "Pagina dei Paesi"
+
+msgctxt "Automation_Properties_Sidebar_Connections_Gateways_Page"
+msgid "Gateways page"
+msgstr "Pagina dei Gateway"
+
+msgctxt "Automation_Properties_Sidebar_Connections_Profiles_Page"
+msgid "Profiles page"
+msgstr "Pagina dei Profili"
+
+msgctxt "Automation_Properties_NetShield_Page"
+msgid "NetShield page"
+msgstr "Pagina NetShield"
+
+msgctxt "Automation_Properties_KillSwitch_Page"
+msgid "Kill switch page"
+msgstr "Pagina kill switch"
+
+msgctxt "Automation_Properties_PortForwarding_Page"
+msgid "Port forwarding page"
+msgstr "Pagina di port forwarding"
+
+msgctxt "Automation_Properties_SplitTunneling_Page"
+msgid "Split tunneling page"
+msgstr "Pagina Split tunneling"
+
+msgctxt "Automation_Properties_Profile_Page"
+msgid "Profile page"
+msgstr "Pagina del profilo"
+
+msgctxt "Automation_Properties_Settings_Page"
+msgid "Settings page"
+msgstr "Pagina delle Impostazioni"
+
+msgctxt "Automation_Properties_Settings_Common_Page"
+msgid "Common settings page"
+msgstr "Pagina delle impostazioni comuni"
+
+msgctxt "Automation_Properties_Settings_Advanced_Page"
+msgid "Advanced settings page"
+msgstr "Pagina delle impostazioni avanzate"
+
+msgctxt "Automation_Properties_LocationDetails_Page"
+msgid "Location details page"
+msgstr "Pagina dei dettagli sulla posizione"
+
+msgctxt "Automation_Properties_ConnectionDetails_Page"
+msgid "Connection details page"
+msgstr "Pagina dei dettagli della connessione"
+
+msgctxt "Automation_Properties_ConnectionPreferences_Page"
+msgid "Connection preferences page"
+msgstr "Pagina delle preferenze di connessione"
+
+msgctxt "LoadingPage_Tip"
+msgid "A better world starts with privacy and digital freedom."
+msgstr "Un mondo migliore inizia dalla privacy e dalla libertà digitale."
+
+msgctxt "Flyouts_IpAddress_VpnIp"
+msgid "VPN IP"
+msgstr "IP della VPN"
+
+msgctxt "Flyouts_IpAddress_VpnIpv4"
+msgid "VPN IPv4"
+msgstr "VPN IPv4"
+
+msgctxt "Flyouts_IpAddress_VpnIpv6"
+msgid "VPN IPv6"
+msgstr "VPN IPv6"
+
+msgctxt "Flyouts_IpAddress_YourIp"
+msgid "Your IP"
+msgstr "Il tuo IP"
+
+msgctxt "Flyouts_IpAddress_Title"
+msgid "IP address"
+msgstr "Indirizzo IP"
+
+msgctxt "Flyouts_IpAddress_YourIpIsVisible"
+msgid "Your IP address is visible"
+msgstr "Il tuo indirizzo IP è visibile"
+
+msgctxt "Flyouts_IpAddress_Description_Connected"
+msgid "Your VPN IP masks your real IP address. This makes it look like you're browsing from your VPN location, so your online activity can't be linked to your device."
+msgstr "L'IP della VPN maschera il tuo vero indirizzo IP, così da far sembrare che tu stia navigando dalla posizione della VPN. In questo modo, la tua attività online non può essere collegata al tuo dispositivo."
+
+msgctxt "Flyouts_IpAddress_Description_Disconnected1"
+msgid "This unique code can be used by websites and ISPs (Internet Service Providers) to link your location and browsing history to your device."
+msgstr "Questo codice univoco può essere utilizzato dai siti web e dai fornitori di servizi Internet per collegare la tua posizione e la cronologia di navigazione al tuo dispositivo."
+
+msgctxt "Flyouts_IpAddress_Description_Disconnected2"
+msgid "A VPN masks your IP address, making it harder for your activity to be traced back to you."
+msgstr "Una VPN maschera il tuo indirizzo IP, in modo tale che risalire a te tramite le tue attività risulti più difficile."
+
+msgctxt "Flyouts_IpAddress_KnowledgeBaseLinkTitle"
+msgid "What is an IP address?"
+msgstr "Che cos'è un indirizzo IP?"
+
+msgctxt "Flyouts_Country_Title"
+msgid "Country"
+msgstr "Paese"
+
+msgctxt "Flyouts_Country_Warning"
+msgid "Connect to VPN to change your virtual location"
+msgstr "Connettiti alla VPN per modificare la tua posizione virtuale"
+
+msgctxt "Flyouts_Country_Description1"
+msgid "Browsing without a VPN leaves you vulnerable to location-based internet restrictions."
+msgstr "Navigare senza una VPN ti rende vulnerabile alle restrizioni imposte su Internet in base alla posizione."
+
+msgctxt "Flyouts_Country_Description2"
+msgid "Websites can use geoblocks to restrict content to certain locations. Governments can also instruct ISPs (Internet Service Providers) to block certain websites in their country."
+msgstr "I siti web possono utilizzare blocchi geografici per limitare l'accesso ai contenuti da luoghi specifici e i ​​governi possono persino ordinare ai fornitori di servizi Internet di bloccare determinati siti web nel loro Paese."
+
+msgctxt "Flyouts_Country_Description3"
+msgid "A VPN makes it looks like you're browsing from somewhere else, protecting you from surveillance and censorship."
+msgstr "Una VPN fa sembrare che tu stia navigando da un altro luogo, proteggendoti dalla sorveglianza e dalla censura."
+
+msgctxt "Flyouts_Isp_Title"
+msgid "Provider"
+msgstr "Fornitore"
+
+msgctxt "Flyouts_Isp_Warning"
+msgid "Your provider can see which websites you visit"
+msgstr "Il tuo fornitore può vedere quali siti web visiti"
+
+msgctxt "Flyouts_Isp_Description1"
+msgid "Your ISP (Internet Service Provider) is the company that connects you to the internet."
+msgstr "Il fornitore di servizi Internet (ISP, Internet Service Provider) è la società che ti fornisce una connessione a Internet."
+
+msgctxt "Flyouts_Isp_Description2"
+msgid "They can log your online activity. In some countries, they can sell your data to advertisers. In others, they can be required to hand it over to the government."
+msgstr "Gli ISP possono registrare la tua attività online e, in alcuni Paesi, vendere i dati agli inserzionisti. In altri luoghi, è addirittura possibile che siano tenuti a consegnarli al governo."
+
+msgctxt "Flyouts_Isp_Description3"
+msgid "A VPN hides your IP address, protecting you from ISP interference."
+msgstr "Una VPN nasconde il tuo indirizzo IP, proteggendoti dalle interferenze dell'ISP."
+
+msgctxt "Flyouts_Isp_KnowledgeBaseLinkTitle"
+msgid "What is an Internet Service Provider (ISP)?"
+msgstr "Che cos'è un fornitore di servizi Internet (ISP)?"
+
+msgctxt "Flyouts_ServerLoad_Title"
+msgid "Server load"
+msgstr "Carico del server"
+
+msgctxt "Flyouts_ServerLoad_Description"
+msgid "Server load shows how close a server is to its maximum capacity. A high server load can slow down your connection."
+msgstr "Il carico del server mostra quanto un server è vicino alla sua capacità massima. Un carico elevato può rallentare la connessione."
+
+msgctxt "Flyouts_ServerLoad_Low"
+msgid "Low (1-75%)"
+msgstr "Basso (1-75%)"
+
+msgctxt "Flyouts_ServerLoad_Low_Description"
+msgid "Lightning fast speeds"
+msgstr "Alta velocità"
+
+msgctxt "Flyouts_ServerLoad_Medium"
+msgid "Medium (76-90%)"
+msgstr "Medio (76-90%)"
+
+msgctxt "Flyouts_ServerLoad_Medium_Description"
+msgid "Unlikely to affect connection speed"
+msgstr "Di solito non influisce sulla velocità della connessione"
+
+msgctxt "Flyouts_ServerLoad_High"
+msgid "High (91-100%)"
+msgstr "Elevato (91-100%)"
+
+msgctxt "Flyouts_ServerLoad_High_Description"
+msgid "VPN may run slower than normal"
+msgstr "La VPN potrebbe essere più lenta del solito"
+
+msgctxt "Flyouts_ServerLoad_KnowledgeBaseLinkTitle"
+msgid "What is server load?"
+msgstr "Cos'è il carico del server?"
+
+msgctxt "Flyouts_Protocol_Title"
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgctxt "Flyouts_Protocol_Description"
+msgid "A VPN protocol determines how traffic is encrypted and transmitted over the VPN."
+msgstr "Il protocollo VPN determina il modo in cui il traffico viene crittografato e trasmesso tramite la VPN."
+
+msgctxt "Flyouts_Protocol_KnowledgeBaseLinkTitle"
+msgid "Which VPN protocol is the best?"
+msgstr "Qual è il protocollo VPN migliore?"
+
+msgctxt "Flyouts_Volume_Title"
+msgid "Total traffic"
+msgstr "Traffico totale"
+
+msgctxt "Flyouts_Volume_Download"
+msgid "Download"
+msgstr "Download"
+
+msgctxt "Flyouts_Volume_Upload"
+msgid "Upload"
+msgstr "Upload"
+
+msgctxt "Flyouts_Volume_Description"
+msgid "Shows the total amount of data passed through the VPN tunnel since you connected."
+msgstr "Mostra la quantità totale di dati passati attraverso il tunnel VPN da quando ti sei connesso."
+
+msgctxt "Flyouts_Speed_Title"
+msgid "Current traffic"
+msgstr "Traffico attuale"
+
+msgctxt "Flyouts_Speed_Download"
+msgid "Download"
+msgstr "Download"
+
+msgctxt "Flyouts_Speed_Upload"
+msgid "Upload"
+msgstr "Upload"
+
+msgctxt "Flyouts_Speed_Description1"
+msgid "Shows how much data goes through the VPN tunnel in real time."
+msgstr "Mostra quanti dati passano attraverso il tunnel VPN in tempo reale."
+
+msgctxt "Flyouts_Speed_Description2"
+msgid "This is based on your device's current activity. In most cases, it doesn't represent the VPN's maximum speed."
+msgstr "La velocità si basa sull'attività attuale del dispositivo. Nella maggior parte dei casi, non rappresenta la velocità massima della VPN."
+
+msgctxt "Flyouts_Speed_KnowledgeBaseLinkTitle"
+msgid "VPN speed and traffic explained"
+msgstr "Velocità e traffico VPN spiegati"
+
+msgctxt "Search_NoInput_TrySearchingFor"
+msgid "Try searching for..."
+msgstr "Prova a cercare..."
+
+msgctxt "Search_InputBox_Placeholder"
+msgid "Browse from..."
+msgstr "Sfoglia da..."
+
+msgctxt "Search_NoInput_Country"
+msgid "Country"
+msgstr "Paese"
+
+msgctxt "Search_NoInput_CityOrState"
+msgid "City or US state"
+msgstr "Città o stato degli Stati Uniti"
+
+msgctxt "Search_NoInput_Server"
+msgid "Server"
+msgstr "Server"
+
+msgctxt "Search_NoResults_Title"
+msgid "No results found"
+msgstr "Nessun risultato trovato"
+
+msgctxt "Search_NoResults_Description"
+msgid "Try a different keyword."
+msgstr "Prova una parola chiave diversa."
+
+msgctxt "Dialogs_UpdateSystemClock_Title"
+msgid "Update system clock"
+msgstr "Aggiorna l'orologio di sistema"
+
+msgctxt "Dialogs_UpdateSystemClock_Description"
+msgid "Looks like your system clock is out of sync. This may cause issues when connecting to VPN."
+msgstr "Sembra che l'orologio del tuo sistema non sia sincronizzato. Ciò potrebbe causare problemi durante la connessione alla VPN."
+
+msgctxt "Dialogs_UpdateSystemClock_PrimaryButton"
+msgid "How to update system clock"
+msgstr "Come aggiornare l'orologio di sistema"
+
+msgctxt "Flyouts_KillSwitch_Info"
+msgid "Your IP address could be exposed if your VPN connection drops"
+msgstr "Se la connessione VPN si interrompe, il tuo indirizzo IP potrebbe essere esposto"
+
+msgctxt "Flyouts_KillSwitch_Advanced_Success"
+msgid "Blocks all internet access when you're not connected to Proton VPN"
+msgstr "Blocca tutti gli accessi a Internet quando la connessione a Proton VPN non è attiva"
+
+msgctxt "Flyouts_KillSwitch_Standard_Success"
+msgid "If your VPN connection drops, you'll be disconnected from the internet until VPN is restored"
+msgstr "Se la connessione VPN si interrompe, Internet verrà disconnesso finché la VPN non sarà ripristinata"
+
+msgctxt "Flyouts_KillSwitch_Warning_Disconnected"
+msgid "To get back online, connect to VPN or disable advanced kill switch"
+msgstr "Per tornare online, connettiti alla VPN o disattiva il kill switch avanzato"
+
+msgctxt "Flyouts_KillSwitch_Warning_Connected"
+msgid "Advanced kill switch applies even if you intentionally disconnect from VPN"
+msgstr "Il kill switch avanzato entra in azione anche se ti disconnetti dalla VPN intenzionalmente"
+
+msgctxt "Flyouts_KillSwitch_Info_Disconnected"
+msgid "Advanced kill switch disables your internet to protect your IP address while you're not connected to Proton VPN."
+msgstr "La funzione Kill switch avanzato disattiva la tua connessione internet per proteggere il tuo indirizzo IP mentre non sei connesso a Proton VPN."
+
+msgctxt "Flyouts_NetShield_Info"
+msgid "Protect your browsing on websites and apps."
+msgstr "Proteggi la tua navigazione su siti web e app."
+
+msgctxt "Flyouts_NetShield_MalwareOnly_Success"
+msgid "You're protected from malware only."
+msgstr "Protezione da malware attivata."
+
+msgctxt "Flyouts_NetShield_AdsMalwareTrackers_Success"
+msgid "You're protected from ads, trackers, and malware."
+msgstr "Protezione da pubblicità, tracker e malware attivata."
+
+msgctxt "Flyouts_NetShield_AdsMalwareTrackersAdultContent_Success"
+msgid "You're protected from ads, trackers, malware, and adult content."
+msgstr "Sei protetto da pubblicità, tracker, malware e contenuti per adulti."
+
+msgctxt "Flyouts_NetShield_Upsell_Title"
+msgid "Enjoy ad-free browsing"
+msgstr "Goditi una navigazione senza annunci"
+
+msgctxt "Flyouts_NetShield_Upsell_Description"
+msgid "Block ads, trackers, malware, and adult content with VPN Plus."
+msgstr "Blocca annunci pubblicitari, tracker, malware e contenuti per adulti con VPN Plus."
+
+msgctxt "Flyouts_PortForwarding_Info"
+msgid "Improves peer-to-peer download speeds"
+msgstr "Migliora le velocità di download peer-to-peer"
+
+msgctxt "Flyouts_PortForwarding_ActivePort"
+msgid "Active port number"
+msgstr "Numero di porta attiva"
+
+msgctxt "Flyouts_PortForwarding_ActivePort_Info"
+msgid "Enter the active port number into your torrent client or P2P app for enhanced performance."
+msgstr "Inserisci il numero di porta attivo nel tuo client torrent o app P2P per prestazioni migliori."
+
+msgctxt "Flyouts_PortForwarding_ActivePort_Error"
+msgid "Cannot retrieve active port number. Restart your connection and try again."
+msgstr "Impossibile recuperare il numero di porta attivo. Riavvia la tua connessione e riprova."
+
+msgctxt "Flyouts_PortForwarding_Warning"
+msgid "Connect to a P2P server to improve torrenting speeds"
+msgstr "Connettiti a un server P2P per aumentare la velocità dei torrent"
+
+msgctxt "Flyouts_PortForwarding_Upsell_Title"
+msgid "Improve P2P speed"
+msgstr "Migliora la velocità P2P"
+
+msgctxt "Flyouts_PortForwarding_Upsell_Description"
+msgid "Supercharge peer-to-peer (P2P) file sharing performance with VPN Plus."
+msgstr "Potenzia le prestazioni di condivisione dei file peer-to-peer (P2P) con VPN Plus."
+
+msgctxt "Flyouts_SplitTunneling_Info"
+msgid "Allows trusted apps and IP addresses to connect without VPN protection"
+msgstr "Consente alle app e agli indirizzi IP attendibili di connettersi senza protezione VPN"
+
+msgctxt "Flyouts_SplitTunneling_Standard_Info"
+msgid "These apps and IP addresses connect without VPN protection. All other traffic is protected."
+msgstr "Queste app e indirizzi IP si connettono senza protezione VPN. Tutto il resto del traffico è protetto."
+
+msgctxt "Flyouts_SplitTunneling_Inverse_Info"
+msgid "Only these apps and IP addresses connect through VPN. All other traffic is unprotected."
+msgstr "Solo queste app e indirizzi IP si connettono tramite VPN. Tutto il resto del traffico non è protetto."
+
+msgctxt "Flyouts_SplitTunneling_Upsell_Title"
+msgid "Get the best of both worlds"
+msgstr "Raddoppia i vantaggi"
+
+msgctxt "Flyouts_SplitTunneling_Upsell_Description"
+msgid "Divide your traffic into VPN and non-VPN tunnels with VPN Plus."
+msgstr "Separa il tuo traffico in tunnel VPN e non-VPN con VPN Plus."
+
+msgctxt "Flyouts_SplitTunneling_Protected_Apps_One"
+msgid "Protected app (%1)"
+msgstr "App protetta (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Protected_Apps_Other"
+msgid "Protected apps (%1)"
+msgstr "App protette (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Protected_Ips_One"
+msgid "Protected IP address (%1)"
+msgstr "Indirizzo IP protetto (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Protected_Ips_Other"
+msgid "Protected IP addresses (%1)"
+msgstr "Indirizzi IP protetti (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Excluded_Apps_One"
+msgid "Excluded app (%1)"
+msgstr "App esclusa (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Excluded_Apps_Other"
+msgid "Excluded apps (%1)"
+msgstr "App escluse (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Excluded_Ips_One"
+msgid "Excluded IP address (%1)"
+msgstr "Indirizzo IP escluso (%1)"
+
+msgctxt "Flyouts_SplitTunneling_Excluded_Ips_Other"
+msgid "Excluded IP addresses (%1)"
+msgstr "Indirizzi IP esclusi (%1)"
+
+msgctxt "Map_ConnectTo"
+msgid "Connect - %1"
+msgstr "Connetti - %1"
+
+msgctxt "NpsSurvey_Title"
+msgid "Proton VPN - Survey"
+msgstr "Sondaggio per Proton VPN"
+
+msgctxt "NoServers_Title"
+msgid "No VPN connections available"
+msgstr "Nessuna connessione VPN disponibile"
+
+msgctxt "NoServers_Tip"
+msgid "Ask your administrator to enable VPN access for your account."
+msgstr "Chiedi al tuo amministratore di abilitare l’accesso VPN per il tuo account."
+
+msgctxt "NoServers_UnderMaintenance_Tip"
+msgid "We couldn't load any servers. Click Refresh to update the server list."
+msgstr "Impossibile caricare alcun server. Fai clic su Aggiorna per aggiornare l'elenco dei server."
+
+msgctxt "NoServers_FailedToLoad"
+msgid "We couldn't load the server list."
+msgstr "Non è stato possibile caricare l’elenco dei server."
+
+msgctxt "NoServers_SignOut"
+msgid "Sign out"
+msgstr "Disconnetti"
+
+msgctxt "NoServers_ContactUs"
+msgid "Contact us"
+msgstr "Contattaci"
+
+msgctxt "NoServers_NeedHelp"
+msgid "Need help?"
+msgstr "Hai bisogno di aiuto?"
+
+msgctxt "ExcludedLocations_SmartDiscovery_Prompt_Title"
+msgid "Not the country you wanted?"
+msgstr "Non é il paese giusto?"
+
+msgctxt "ExcludedLocations_SmartDiscovery_Prompt_Message"
+msgid "If there are locations you don't want to be automatically connected to, you can exclude them from Fastest and Random country."
+msgstr "Se ci sono posizioni che non vuoi automaticamente connettere, puoi ometterle i paesi piú veloci e aleatori."
+
+msgctxt "ExcludedLocations_SmartDiscovery_Prompt_ExcludeLocations"
+msgid "Exclude locations"
+msgstr "Escludi posizioni"
+
+msgctxt "ExcludedLocations_SmartDiscovery_Prompt_Skip"
+msgid "Skip"
+msgstr "Salta"
+
+msgctxt "ExcludedLocations_TeachingTip_Title"
+msgid "Avoid unwanted locations"
+msgstr "Evita le posizione non ricercate"
+
+msgctxt "ExcludedLocations_TeachingTip_Subtitle"
+msgid "You can now exclude countries or cities from Fastest and Random connections."
+msgstr "Ora puoi escludere i paesi o le cittá delle connessioni piú rapide e aleatorie."
+
+msgctxt "ExcludedLocations_TeachingTip_ActionButton"
+msgid "Exclude locations"
+msgstr "Escludi posizioni"
+
+msgctxt "ExcludedLocations_TeachingTip_CloseButton"
+msgid "Maybe later"
+msgstr "Forse più tardi"
+
+msgctxt "Settings_Protocols_ProtonProtocols_Title"
+msgid "Proton protocols"
+msgstr "Protocolli Proton"
+
+msgctxt "Settings_Protocols_ProtonProtocols_Description"
+msgid "Use Proton VPN's own implementation of WireGuard. This is an experimental feature, so you may experience some instability."
+msgstr "Usa l'implementazione WireGuard di Proton VPN. Questa è una funzionalità sperimentale, quindi potresti riscontrare qualche instabilità."
+
+msgctxt "Connection_Feedback_Question"
+msgid "How is your connection?"
+msgstr "Come è la tua connessione?"

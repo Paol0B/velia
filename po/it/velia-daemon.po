@@ -1,0 +1,10 @@
+# Italian texts of velia-daemon (notifications, tray). Filled in by task 7 of
+# stage 5; the texts of the daemon are marked with t! and tn!.
+msgid ""
+msgstr ""
+"Project-Id-Version: velia-daemon\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"

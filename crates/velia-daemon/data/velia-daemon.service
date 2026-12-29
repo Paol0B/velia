@@ -1,0 +1,24 @@
+# User unit of velia-daemon. @bindir@ is replaced at install time.
+[Unit]
+Description=Velia VPN service
+
+[Service]
+Type=dbus
+BusName=io.github.paol0b.Velia.Daemon1
+ExecStart=@bindir@/velia-daemon
+# A crash restarts the daemon; the tunnel stays up and is taken over.
+Restart=on-failure
+# A stop waits up to 75 s for a token refresh and the session store; the
+# distribution's default (45 s on Fedora, less on some) would cut it short.
+TimeoutStopSec=90
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+SystemCallArchitectures=native
+MemoryDenyWriteExecute=yes
+UMask=0077
+# No core dump: it would write the tokens and the VPN key to disk in clear.
+LimitCORE=0
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,11 @@
+<!DOCTYPE RCC>
+<!-- The JavaScript of the QML, next to the QML files of the module (qml/logic/): a qml module lists .qml files only. -->
+<RCC version="1.0">
+  <qresource prefix="/qt/qml/Velia/qml/logic">
+    <file>ErrorCatalog.js</file>
+    <file>Format.js</file>
+    <file>Flags.js</file>
+    <file>HeaderState.js</file>
+    <file>SettingsText.js</file>
+  </qresource>
+</RCC>

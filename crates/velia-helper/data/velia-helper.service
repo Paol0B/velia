@@ -1,0 +1,75 @@
+# velia-helper: the privileged service of Velia (kill switch and split
+# tunneling), started by D-Bus activation of io.github.paol0b.Velia.Helper1.
+# It exits after 30 s without calls while split tunneling is off; the rules
+# stay in the kernel. @libexecdir@ is replaced at install time.
+[Unit]
+Description=Velia privileged helper (kill switch and split tunneling)
+After=velia-helper-boot.service
+# The bpffs instance of the pinned split tunneling guard.
+RequiresMountsFor=/run/velia/bpf
+# No start limit: a kill under a flood restarts the service (with
+# the backoff below) for as long as it lasts, instead of start-limit-hit refusing D-Bus
+# activation, and the owner's calls work again as soon as it stops. The
+# rules stay in the kernel across every restart.
+StartLimitIntervalSec=0
+
+[Service]
+Type=dbus
+BusName=io.github.paol0b.Velia.Helper1
+# The bpffs root is made by root (mode 0700): hand it to the service. "+"
+# runs this one line with full privileges, outside the limits below.
+ExecStartPre=+/usr/bin/chown velia-helper:velia-helper /run/velia/bpf
+ExecStart=@libexecdir@/velia-helper
+User=velia-helper
+Group=velia-helper
+AmbientCapabilities=CAP_NET_ADMIN CAP_BPF
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_BPF
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+IPAddressDeny=any
+SystemCallArchitectures=native
+SystemCallFilter=@system-service bpf
+SystemCallErrorNumber=EPERM
+StateDirectory=velia
+StateDirectoryMode=0700
+UMask=0077
+# The guard's pins. systemd 262 leaves /run writable under
+# ProtectSystem=strict, but its documentation does not promise it.
+ReadWritePaths=/run/velia/bpf
+# The lock shared with --boot and --recover: the directory itself, open to
+# velia-helper (and root) only; kept when one of them stops.
+RuntimeDirectory=velia-helper
+RuntimeDirectoryMode=0700
+RuntimeDirectoryPreserve=yes
+Restart=on-failure
+RestartSec=1
+# Backoff from 1 s up to 30 s between tries (systemd 254 or later), so
+# that a failure at start is not a loop every second. With no start limit
+# it never gives up, and a flood that stops is followed within 30 s.
+RestartSteps=5
+RestartMaxDelaySec=30s
+# Backstops. At rest the service uses about 6.5 MB
+# (PSS), 10 MB at most with split tunneling, and a 30 MB message
+# took it to 36 MB once read. zbus reads a whole message before the
+# service can refuse it, and the bus allows 128 MiB per message: 576M
+# holds four such messages (512 MiB) and the service's own 64 MiB. Past
+# it the kernel stops only this service; the rules stay in place and
+# systemd starts it again. Messages with file descriptors are refused at
+# once, and fds are cheap: 4096 leave the attacker nothing to exhaust.
+MemoryMax=576M
+LimitNOFILE=4096

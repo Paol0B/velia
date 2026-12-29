@@ -1,0 +1,6 @@
+/target/
+/vm/images/
+/third_party/
+*.qcow2
+*.iso
+.qmlls.ini

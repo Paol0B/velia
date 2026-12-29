@@ -1,0 +1,12 @@
+[package]
+name = "velia-mapgen"
+description = "Development tool: turns win-app's GeoJSON land into the SVG path of the app's map"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+serde_json = "1.0.154"
+velia-core = { path = "../velia-core" }

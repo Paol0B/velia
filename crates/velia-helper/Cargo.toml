@@ -1,0 +1,51 @@
+[package]
+name = "velia-helper"
+description = "Velia's privileged service: kill switch and split tunneling behind the Helper1 D-Bus contract"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "velia-helper"
+path = "src/main.rs"
+
+[features]
+# The fakes (`RecordingKernel`, `FakeAuthority`, `FakeCallers`,
+# `MemoryStore`) for tests. Off in the installed binary; this crate's own
+# tests turn it on through the dev-dependency on itself below.
+test-support = []
+
+[dependencies]
+aya = { version = "=0.16.0", default-features = false }
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+inotify = "=0.11.5"
+ipnet = { version = "2.12.2", default-features = false, features = ["std"] }
+# `process` and `event`: the caller's pidfd, polled to know it still lives.
+# `fs`: the lock file shared by the service, `--boot` and `--recover`.
+rustix = { version = "1.1.6", default-features = false, features = ["std", "net", "process", "event", "fs"] }
+# The state file (`store.rs`).
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["io-util", "macros", "process", "rt", "rt-multi-thread", "signal", "sync", "time"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "std"] }
+velia-dbus = { path = "../velia-dbus" }
+# `service` for the `Helper1` object.
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service"] }
+zbus_polkit = { version = "6.0.0", default-features = false, features = ["tokio"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+# `test-util`: the paused clock of the idle-exit tests.
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "test-util"] }
+velia-helper = { path = ".", features = ["test-support"] }
+velia-net = { path = "../velia-net" }
+velia-testkit = { path = "../velia-testkit" }
+# `p2p`: an Apply over a peer-to-peer connection, which no bus checks.
+zbus = { version = "6.2.1", default-features = false, features = ["tokio", "proxy", "service", "p2p"] }
